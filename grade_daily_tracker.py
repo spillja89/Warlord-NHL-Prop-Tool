@@ -315,7 +315,10 @@ def move_results(graded: pd.DataFrame) -> pd.DataFrame:
             if not isinstance(tag, dict) or tag.get("market") not in MOVE_MARKETS or not tag.get("name"):
                 raise ValueError("Frozen move tag has an invalid market or name")
             market = tag["market"]
-            identity = (market, tag["name"])
+            # Names are display labels shared by distinct approved routes.
+            # Match the frozen summary identity; an exact repeated route still fails.
+            identity = (market, tag["name"], tag.get("kind", ""),
+                        tag.get("rule", ""), tag.get("kit_version", ""))
             if identity in seen:
                 raise ValueError(f"Duplicate frozen move: {identity}")
             seen.add(identity)
