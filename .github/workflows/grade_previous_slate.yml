@@ -143,11 +143,12 @@ jobs:
         run: |
           set -euo pipefail
           python - <<'PY'
-          import json
+          import hashlib, json
           from datetime import datetime, timedelta
           from pathlib import Path
           from zoneinfo import ZoneInfo
-          from grade_daily_tracker import _source_path, _session, schedule_for_day
+          import pandas as pd
+          from grade_daily_tracker import _source_path, _session, schedule_for_day, _game_id
 
           root = Path('.')
           day = (datetime.now(ZoneInfo('America/Chicago')).date() - timedelta(days=1)).isoformat()
@@ -158,15 +159,40 @@ jobs:
               source = _source_path(root, day)
               if source is None:
                   raise SystemExit(f'{day}: NHL games exist but the frozen pregame tracker is missing; returns cannot be invented.')
-              path = root / 'output/graded' / f'tracker_{day}_summary.json'
-              if not path.is_file():
-                  raise SystemExit(f'{day}: frozen slate exists but grading summary is missing.')
-              summary = json.loads(path.read_text(encoding='utf-8'))
-              status = summary.get('grade_status', {})
+              destination = root / 'output/graded'
+              summary_path = destination / f'tracker_{day}_summary.json'
+              graded_path = destination / f'tracker_{day}_GRADED.csv'
+              if not summary_path.is_file() or not graded_path.is_file():
+                  raise SystemExit(f'{day}: frozen slate exists but grading output is missing.')
+              summary = json.loads(summary_path.read_text(encoding='utf-8'))
+              if summary.get('source_sha256') != hashlib.sha256(source.read_bytes()).hexdigest():
+                  raise SystemExit(f'{day}: grades do not match the current frozen source; another grading pass is required.')
+              frame = pd.read_csv(source, low_memory=False)
+              graded = pd.read_csv(graded_path, low_memory=False)
+              if len(frame) != len(graded):
+                  raise SystemExit(f'{day}: graded rows do not cover all frozen rows.')
+              if set(frame['Date'].astype(str)) != {day}:
+                  raise SystemExit(f'{day}: frozen tracker has the wrong slate date.')
+              starts = pd.to_datetime(frame['StartTimeUTC'], utc=True, errors='coerce')
+              frozen = pd.to_datetime(frame['Frozen_At_UTC'], utc=True, errors='coerce')
+              if starts.isna().any() or frozen.isna().any() or not (frozen < starts).all():
+                  raise SystemExit(f'{day}: frozen source has invalid pregame provenance.')
+              expected = set(games.values())
+              captured = {_game_id(row, games) for row in frame.to_dict('records')}
+              missing = expected - captured
+              if missing:
+                  names = ['@'.join(pair) for pair, gid in games.items() if gid in missing]
+                  raise SystemExit(f'{day}: PARTIAL SLATE: {len(captured & expected)}/{len(expected)} games captured; missing {", ".join(sorted(names))}. Available grades were saved, but the slate is not complete.')
+              final = graded.loc[graded['Grade_Status'].eq('FINAL')]
+              settled_games = set(pd.to_numeric(final['Resolved_Game_ID'], errors='coerce').dropna().astype(int))
+              if expected - settled_games:
+                  raise SystemExit(f'{day}: not every scheduled game has final player results; another grading pass is required.')
+              pending = graded.loc[~graded['Grade_Status'].isin(['FINAL', 'NO_PLAYER'])]
+              if not pending.empty:
+                  raise SystemExit(f'{day}: {len(pending)} rows are not final or unmatched; grading needs another pass.')
               through = json.loads((root/'output/card_returns/status.json').read_text(encoding='utf-8'))['through']
-              if status.get('FINAL', 0) and through < day:
+              if through < day:
                   raise SystemExit(f'{day}: final results exist but published card returns stop at {through}.')
-              if not status.get('FINAL', 0):
-                  raise SystemExit(f'{day}: no final player results yet; grading needs another pass.')
-              print(f'{day}: {status.get("FINAL", 0)} final player rows; card returns through {through}; unresolved rows remain ungraded.')
+              unresolved = int(graded['Grade_Status'].eq('NO_PLAYER').sum())
+              print(f'{day}: COMPLETE {len(expected)}/{len(expected)} games; {len(final)} final player rows; {unresolved} unmatched rows remain ungraded; card returns through {through}.')
           PY
