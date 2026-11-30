@@ -2,7 +2,7 @@
   "manifest": {
     "version": "card-return-tracking-2026-11-10-v1",
     "seed_version": "card-return-seed-2026-11-08-v1-sog-v2-added-2026-11-10-goals-v2-2026-11-11-points15-v2-2026-11-14-assist-v2-2026-11-15-assist-all-v2-baseline-2026-11-15-points15-iron-cadence-v3-2026-11-17-points15-backbone-v4-2026-11-18-points-v5-baseline-2026-11-18-points05-v6-2026-11-18-pp-v2-2026-11-19-sog-v3-2026-11-19-pp-v3-2026-11-21+goal-v3-2026-11-23-assist-v3-2026-11-24-goal-v4-buffs-2026-11-25",
-    "through": "2026-11-28",
+    "through": "2026-11-29",
     "source_files": {
       "2026-11-11": "98a20468268ef10f34cb1fe570e318c6980c32fb42cc7291f96597fec7eee555",
       "2026-11-12": "1b9dc353de2948627c7f2abf7160dc3c75a22b010aa26bb7d45764527834c31e",
@@ -19,32 +19,33 @@
       "2026-11-24": "80304964757f467e5ed033dc82b36672ecfb87606f7fc418a9ac5417326c4e55",
       "2026-11-25": "b0f4c8cfccb28dad5e1553d2ed73873936e2977ddc2c883d88bddb68df8825d6",
       "2026-11-27": "96bde454ee43c9a9ad2254f58f46f335c7ba9e05ebebd2160112ca66489ae86d",
-      "2026-11-28": "7cd19fbddf9c74de6c351e1f6cc87f0bea4d98ac396e82ed04f39c16711348da"
+      "2026-11-28": "7cd19fbddf9c74de6c351e1f6cc87f0bea4d98ac396e82ed04f39c16711348da",
+      "2026-11-29": "e0cb32b60b3e3c36684591d0f776e3d560330b531a164eba94b90350539090d8"
     },
     "counts": {
       "seed_outcomes_checked": 591,
-      "new_memberships": 13474,
-      "unsettled_rows": 524,
+      "new_memberships": 13528,
+      "unsettled_rows": 530,
       "other_kit_tags": 71,
       "noncurrent_rows": 4
     },
-    "memberships": 51373,
+    "memberships": 51427,
     "V1_fixed": true,
     "rules_unchanged": true,
-    "generation": "495081a474b921ab18780fe6e81292de0c2c75c70d1199bb3b1b266509be642c",
-    "generated_utc": "2026-11-29T15:36:13.055053+00:00"
+    "generation": "c8f99924f81a402e1a9e779e76168d9e1e04a7afeb7451fb9ca6e1bfcd6ffe20",
+    "generated_utc": "2026-11-30T13:33:07.527389+00:00"
   },
   "records": {
     "goal_return_records.json": {
-      "version": "goal-returns-v2-2026-11-11+graded-through-2026-11-28",
+      "version": "goal-returns-v2-2026-11-11+graded-through-2026-11-29",
       "kit": "goal-2026-27-moves-v2-2026-11-11",
       "move_version_label": "Moves V2",
       "wired_on": "2026-11-11",
       "full_from": "2026-10-13",
-      "full_through": "2026-11-28",
+      "full_through": "2026-11-29",
       "previous_through": "2026-11-10",
       "since_from": "2026-11-11",
-      "since_through": "2026-11-28",
+      "since_through": "2026-11-29",
       "units_policy": "Flat1u at actual saved pregame Goal0.5 prices; overlapping rule records are not an independent portfolio.",
       "baseline_provenance": "Approved Oct13-Nov10 current-season strictly-prior research replay. Baseline is not live sinceV2 performance.",
       "research_recent_window": [
@@ -4761,12 +4762,12 @@
       "baseline_record_version": "goal-returns-v2-2026-11-11"
     },
     "assist_return_records.json": {
-      "version": "assist-record-baseline-v2-2026-11-15+graded-through-2026-11-28",
+      "version": "assist-record-baseline-v2-2026-11-15+graded-through-2026-11-29",
       "full_from": "2026-10-13",
-      "full_through": "2026-11-28",
+      "full_through": "2026-11-29",
       "previous_through": "2026-11-13",
       "since_from": "2026-11-14",
-      "since_through": "2026-11-28",
+      "since_through": "2026-11-29",
       "units_policy": "Flat1u at saved pregame Assist0.5 prices; separate overlapping move records, not summed portfolio.",
       "moves": [
         {
@@ -10252,16 +10253,16 @@
           "since_from": "2026-11-24",
           "capture_from": "2026-11-24",
           "full": {
-            "hits": 275,
-            "plays": 459,
-            "hit_rate": 59.91285403050109,
-            "be": 52.32334681442642,
-            "gap": 7.589507216074665,
-            "players": 65,
-            "dates": 43,
-            "games": 227,
-            "units": 65.80876211280354,
-            "roi": 14.337420939608615
+            "hits": 276,
+            "plays": 460,
+            "hit_rate": 60.0,
+            "be": 52.304118366720196,
+            "gap": 7.695881633279804,
+            "players": 66,
+            "dates": 44,
+            "games": 228,
+            "units": 67.10876211280355,
+            "roi": 14.588861328870335
           },
           "previous": {
             "hits": 251,
@@ -10276,16 +10277,16 @@
             "roi": 16.137823979826567
           },
           "since_check": {
-            "hits": 24,
-            "plays": 48,
-            "hit_rate": 50.0,
-            "be": 51.57601012681446,
-            "gap": -1.5760101268144595,
-            "players": 28,
-            "dates": 4,
-            "games": 23,
-            "units": -0.5176944442836496,
-            "roi": -1.0785300922576035
+            "hits": 25,
+            "plays": 49,
+            "hit_rate": 51.02040816326531,
+            "be": 51.410749937891005,
+            "gap": -0.3903417746256963,
+            "players": 29,
+            "dates": 5,
+            "games": 24,
+            "units": 0.7823055557163503,
+            "roi": 1.5965419504415312
           },
           "move_version_label": "Moves V3",
           "wired_on": "2026-11-24",
@@ -10318,16 +10319,16 @@
             "roi": 16.137823979826567
           },
           "health_since_check": {
-            "hits": 99,
-            "plays": 173,
-            "hit_rate": 57.225433526011564,
-            "be": 51.852024605579494,
-            "gap": 5.37340892043207,
-            "players": 44,
-            "dates": 13,
-            "games": 82,
-            "units": 19.599261489885887,
-            "roi": 11.329052884327101
+            "hits": 100,
+            "plays": 174,
+            "hit_rate": 57.47126436781609,
+            "be": 51.80389952663688,
+            "gap": 5.667364841179207,
+            "players": 45,
+            "dates": 14,
+            "games": 83,
+            "units": 20.899261489885884,
+            "roi": 12.011069821773498
           },
           "health_since_from": "2026-11-14",
           "full_from": "2026-10-13",
@@ -11487,16 +11488,16 @@
           "since_from": "2026-11-24",
           "capture_from": "2026-11-24",
           "full": {
-            "hits": 49,
-            "plays": 74,
-            "hit_rate": 66.21621621621621,
-            "be": 51.832795682613096,
-            "gap": 14.383420533603115,
-            "players": 40,
-            "dates": 14,
-            "games": 41,
-            "units": 21.88642108337982,
-            "roi": 29.57624470727003
+            "hits": 50,
+            "plays": 75,
+            "hit_rate": 66.66666666666667,
+            "be": 51.72140188510579,
+            "gap": 14.94526478156088,
+            "players": 41,
+            "dates": 15,
+            "games": 42,
+            "units": 23.18642108337982,
+            "roi": 30.915228111173093
           },
           "previous": {
             "hits": 40,
@@ -11511,16 +11512,16 @@
             "roi": 38.48248071307473
           },
           "since_check": {
-            "hits": 9,
-            "plays": 18,
-            "hit_rate": 50.0,
-            "be": 50.345731105088504,
-            "gap": -0.3457311050885039,
-            "players": 16,
-            "dates": 3,
-            "games": 12,
-            "units": 0.336231884057971,
-            "roi": 1.8679549114331724
+            "hits": 10,
+            "plays": 19,
+            "hit_rate": 52.63157894736842,
+            "be": 49.98428530321886,
+            "gap": 2.6472936441495563,
+            "players": 17,
+            "dates": 4,
+            "games": 13,
+            "units": 1.636231884057971,
+            "roi": 8.611746758199848
           },
           "move_version_label": "Moves V3",
           "wired_on": "2026-11-24",
@@ -11553,16 +11554,16 @@
             "roi": 38.48248071307473
           },
           "health_since_check": {
-            "hits": 43,
-            "plays": 68,
-            "hit_rate": 63.23529411764706,
-            "be": 51.55593158961478,
-            "gap": 11.679362528032279,
-            "players": 38,
-            "dates": 12,
-            "games": 38,
-            "units": 16.768532520329966,
-            "roi": 24.659606647544067
+            "hits": 44,
+            "plays": 69,
+            "hit_rate": 63.768115942028984,
+            "be": 51.43886389801986,
+            "gap": 12.329252044009124,
+            "players": 39,
+            "dates": 13,
+            "games": 39,
+            "units": 18.068532520329967,
+            "roi": 26.186279014970964
           },
           "health_since_from": "2026-11-14",
           "full_from": "2026-10-13",
@@ -11582,16 +11583,16 @@
           "since_from": "2026-11-24",
           "capture_from": "2026-11-24",
           "full": {
-            "hits": 45,
-            "plays": 66,
-            "hit_rate": 68.18181818181819,
-            "be": 53.77418689672912,
-            "gap": 14.407631285089067,
-            "players": 31,
-            "dates": 14,
-            "games": 33,
-            "units": 17.425530105560654,
-            "roi": 26.402318341758566
+            "hits": 46,
+            "plays": 67,
+            "hit_rate": 68.65671641791045,
+            "be": 53.62051635901025,
+            "gap": 15.036200058900192,
+            "players": 32,
+            "dates": 15,
+            "games": 34,
+            "units": 18.725530105560654,
+            "roi": 27.948552396359183
           },
           "previous": {
             "hits": 34,
@@ -11606,16 +11607,16 @@
             "roi": 37.33505532770697
           },
           "since_check": {
-            "hits": 11,
-            "plays": 20,
-            "hit_rate": 55.0,
-            "be": 53.668055789559304,
-            "gap": 1.331944210440696,
-            "players": 13,
-            "dates": 3,
-            "games": 12,
-            "units": 0.25140465481544944,
-            "roi": 1.2570232740772471
+            "hits": 12,
+            "plays": 21,
+            "hit_rate": 57.142857142857146,
+            "be": 53.18282746003578,
+            "gap": 3.9600296828213644,
+            "players": 14,
+            "dates": 4,
+            "games": 13,
+            "units": 1.5514046548154494,
+            "roi": 7.387641213406902
           },
           "move_version_label": "Moves V3",
           "wired_on": "2026-11-24",
@@ -11648,16 +11649,16 @@
             "roi": 37.33505532770697
           },
           "health_since_check": {
-            "hits": 39,
-            "plays": 58,
-            "hit_rate": 67.24137931034483,
-            "be": 53.98692599181583,
-            "gap": 13.254453318528995,
-            "players": 30,
-            "dates": 11,
-            "games": 30,
-            "units": 14.104178339047596,
-            "roi": 24.31754886042689
+            "hits": 40,
+            "plays": 59,
+            "hit_rate": 67.79661016949153,
+            "be": 53.808813023642095,
+            "gap": 13.987797145849434,
+            "players": 31,
+            "dates": 12,
+            "games": 31,
+            "units": 15.404178339047597,
+            "roi": 26.108776845843384
           },
           "health_since_from": "2026-11-14",
           "full_from": "2026-10-13",
@@ -13099,10 +13100,10 @@
       "baseline_note": "Combined settled record through Nov 13; V2 display wired Nov 15. Earlier replay is not live V2 performance."
     },
     "points_return_records.json": {
-      "version": "points05-v6-records-2026-11-18+graded-through-2026-11-28",
+      "version": "points05-v6-records-2026-11-18+graded-through-2026-11-29",
       "full_from": "2026-10-13",
-      "full_through": "2026-11-28",
-      "since_through": "2026-11-28",
+      "full_through": "2026-11-29",
+      "since_through": "2026-11-29",
       "quote_policy05": "Saved main Points0.5 pregame prices.",
       "quote_policy15": "Best saved exact Points1.5 primary or alternate price per player-game, matching the original approved research. Primary-line-only live card selection remains unchanged.",
       "moves": [
@@ -37803,10 +37804,10 @@
       "record_generation": "Points V5"
     },
     "special_return_records.json": {
-      "version": "special-returns-2026-11-09-v1+graded-through-2026-11-09-sog-v2-added-2026-11-10-pp-v2-2026-11-19+graded-through-2026-11-18-sog-v3-2026-11-19-pp-v3-2026-11-21+graded-through-2026-11-28",
+      "version": "special-returns-2026-11-09-v1+graded-through-2026-11-09-sog-v2-added-2026-11-10-pp-v2-2026-11-19+graded-through-2026-11-18-sog-v3-2026-11-19-pp-v3-2026-11-21+graded-through-2026-11-29",
       "full_from": "2026-10-13",
-      "full_through": "2026-11-28",
-      "since_through": "2026-11-28",
+      "full_through": "2026-11-29",
+      "since_through": "2026-11-29",
       "moves": [
         {
           "key": "SOG|Berserker Swipe",
@@ -40728,28 +40729,28 @@
             "roi": 35.48560675414505
           },
           "full": {
-            "hits": 93,
-            "plays": 224,
-            "hit_rate": 41.517857142857146,
-            "be": 29.915181836270303,
-            "gap": 11.602675306586843,
+            "hits": 95,
+            "plays": 227,
+            "hit_rate": 41.85022026431718,
+            "be": 29.921089966569337,
+            "gap": 11.929130297747843,
             "players": 111,
-            "dates": 29,
-            "games": 64,
-            "units": 84.34495575221239,
-            "roi": 37.65399810366625
+            "dates": 30,
+            "games": 65,
+            "units": 87.74495575221239,
+            "roi": 38.65416552960898
           },
           "since_check": {
-            "hits": 23,
-            "plays": 50,
-            "hit_rate": 46.0,
-            "be": 30.939511398536293,
-            "gap": 15.060488601463707,
-            "players": 37,
-            "dates": 6,
-            "games": 15,
-            "units": 22.6,
-            "roi": 45.2
+            "hits": 25,
+            "plays": 53,
+            "hit_rate": 47.16981132075472,
+            "be": 30.90683511346237,
+            "gap": 16.262976207292347,
+            "players": 40,
+            "dates": 7,
+            "games": 16,
+            "units": 26.0,
+            "roi": 49.056603773584904
           },
           "health_since_from": "2026-11-01",
           "health_previous": {
@@ -40765,16 +40766,16 @@
             "roi": 35.48560675414505
           },
           "health_since_check": {
-            "hits": 66,
-            "plays": 159,
-            "hit_rate": 41.509433962264154,
-            "be": 30.239782165572834,
-            "gap": 11.26965179669132,
-            "players": 85,
-            "dates": 21,
-            "games": 45,
-            "units": 50.31495575221239,
-            "roi": 31.644626259253076
+            "hits": 68,
+            "plays": 162,
+            "hit_rate": 41.97530864197531,
+            "be": 30.242049724770197,
+            "gap": 11.733258917205113,
+            "players": 88,
+            "dates": 22,
+            "games": 46,
+            "units": 53.71495575221239,
+            "roi": 33.15738009395827
           },
           "research_recent": {
             "hits": 43,
@@ -40818,28 +40819,28 @@
             "roi": 44.129886419064874
           },
           "full": {
-            "hits": 76,
-            "plays": 167,
-            "hit_rate": 45.50898203592814,
-            "be": 30.872188748170213,
-            "gap": 14.636793287757929,
-            "players": 89,
-            "dates": 28,
-            "games": 62,
-            "units": 78.59495575221239,
-            "roi": 47.0628477558158
+            "hits": 78,
+            "plays": 170,
+            "hit_rate": 45.88235294117647,
+            "be": 30.863189482535983,
+            "gap": 15.019163458640488,
+            "players": 90,
+            "dates": 29,
+            "games": 63,
+            "units": 81.99495575221239,
+            "roi": 48.23232691306611
           },
           "since_check": {
-            "hits": 20,
-            "plays": 40,
-            "hit_rate": 50.0,
-            "be": 32.175359990093646,
-            "gap": 17.824640009906354,
-            "players": 30,
-            "dates": 6,
-            "games": 15,
-            "units": 22.55,
-            "roi": 56.375
+            "hits": 22,
+            "plays": 43,
+            "hit_rate": 51.16279069767442,
+            "be": 32.04886257419621,
+            "gap": 19.11392812347821,
+            "players": 33,
+            "dates": 7,
+            "games": 16,
+            "units": 25.95,
+            "roi": 60.348837209302324
           },
           "health_since_from": "2026-11-01",
           "health_previous": {
@@ -40855,16 +40856,16 @@
             "roi": 44.129886419064874
           },
           "health_since_check": {
-            "hits": 53,
-            "plays": 113,
-            "hit_rate": 46.902654867256636,
-            "be": 31.361539750397274,
-            "gap": 15.541115116859363,
-            "players": 63,
-            "dates": 20,
-            "games": 44,
-            "units": 53.66495575221239,
-            "roi": 47.49111128514371
+            "hits": 55,
+            "plays": 116,
+            "hit_rate": 47.41379310344828,
+            "be": 31.335695542082615,
+            "gap": 16.078097561365663,
+            "players": 66,
+            "dates": 21,
+            "games": 45,
+            "units": 57.06495575221239,
+            "roi": 49.19392737259689
           },
           "research_recent": {
             "hits": 33,
@@ -40908,28 +40909,28 @@
             "roi": 59.15615781710915
           },
           "full": {
-            "hits": 38,
-            "plays": 72,
-            "hit_rate": 52.77777777777778,
-            "be": 33.930859165922186,
-            "gap": 18.846918611855592,
-            "players": 42,
-            "dates": 23,
-            "games": 41,
-            "units": 41.09495575221239,
-            "roi": 57.07632743362832
+            "hits": 39,
+            "plays": 73,
+            "hit_rate": 53.42465753424658,
+            "be": 33.90093002318396,
+            "gap": 19.523727511062617,
+            "players": 43,
+            "dates": 24,
+            "games": 42,
+            "units": 43.24495575221239,
+            "roi": 59.23966541398958
           },
           "since_check": {
-            "hits": 12,
-            "plays": 24,
-            "hit_rate": 50.0,
-            "be": 34.315820552651275,
-            "gap": 15.684179447348725,
-            "players": 17,
-            "dates": 5,
-            "games": 12,
-            "units": 12.7,
-            "roi": 52.916666666666664
+            "hits": 13,
+            "plays": 25,
+            "hit_rate": 52.0,
+            "be": 34.21302900038649,
+            "gap": 17.78697099961351,
+            "players": 18,
+            "dates": 6,
+            "games": 13,
+            "units": 14.85,
+            "roi": 59.4
           },
           "health_since_from": "2026-11-01",
           "health_previous": {
@@ -40945,16 +40946,16 @@
             "roi": 59.15615781710915
           },
           "health_since_check": {
-            "hits": 28,
-            "plays": 51,
-            "hit_rate": 54.90196078431372,
-            "be": 34.32391189445995,
-            "gap": 20.578048889853775,
-            "players": 31,
-            "dates": 15,
-            "games": 27,
-            "units": 33.01495575221239,
-            "roi": 64.7352073572792
+            "hits": 29,
+            "plays": 52,
+            "hit_rate": 55.76923076923077,
+            "be": 34.27433727622095,
+            "gap": 21.49489349300982,
+            "players": 32,
+            "dates": 16,
+            "games": 28,
+            "units": 35.16495575221239,
+            "roi": 67.62491490810075
           },
           "research_recent": {
             "hits": 16,
@@ -40998,28 +40999,28 @@
             "roi": 37.92898503222987
           },
           "full": {
-            "hits": 89,
-            "plays": 210,
-            "hit_rate": 42.38095238095238,
-            "be": 30.45235523438871,
-            "gap": 11.928597146563671,
+            "hits": 92,
+            "plays": 213,
+            "hit_rate": 43.1924882629108,
+            "be": 30.484620410568905,
+            "gap": 12.707867852341895,
             "players": 105,
-            "dates": 29,
-            "games": 64,
-            "units": 79.39495575221238,
-            "roi": 37.8071217867678
+            "dates": 30,
+            "games": 65,
+            "units": 85.59495575221239,
+            "roi": 40.185425235780464
           },
           "since_check": {
-            "hits": 21,
-            "plays": 48,
-            "hit_rate": 43.75,
-            "be": 30.95136999049201,
-            "gap": 12.798630009507988,
-            "players": 36,
-            "dates": 6,
-            "games": 15,
-            "units": 17.95,
-            "roi": 37.395833333333336
+            "hits": 24,
+            "plays": 51,
+            "hit_rate": 47.05882352941177,
+            "be": 31.05677074065029,
+            "gap": 16.00205278876148,
+            "players": 39,
+            "dates": 7,
+            "games": 16,
+            "units": 24.15,
+            "roi": 47.35294117647059
           },
           "health_since_from": "2026-11-01",
           "health_previous": {
@@ -41035,16 +41036,16 @@
             "roi": 37.92898503222987
           },
           "health_since_check": {
-            "hits": 61,
-            "plays": 141,
-            "hit_rate": 43.262411347517734,
-            "be": 30.93650991380935,
-            "gap": 12.325901433708385,
-            "players": 78,
-            "dates": 21,
-            "games": 45,
-            "units": 50.31495575221239,
-            "roi": 35.684365781710916
+            "hits": 64,
+            "plays": 144,
+            "hit_rate": 44.44444444444444,
+            "be": 30.97414893108796,
+            "gap": 13.470295513356483,
+            "players": 81,
+            "dates": 22,
+            "games": 46,
+            "units": 56.51495575221239,
+            "roi": 39.24649705014749
           },
           "research_recent": {
             "hits": 40,
@@ -41088,28 +41089,28 @@
             "roi": 59.36495575221239
           },
           "full": {
-            "hits": 62,
-            "plays": 132,
-            "hit_rate": 46.96969696969697,
-            "be": 30.504672381180384,
-            "gap": 16.465024588516584,
+            "hits": 63,
+            "plays": 134,
+            "hit_rate": 47.014925373134325,
+            "be": 30.499509064427397,
+            "gap": 16.51541630870693,
             "players": 71,
-            "dates": 28,
-            "games": 60,
-            "units": 67.91495575221239,
-            "roi": 51.450724054706356
+            "dates": 29,
+            "games": 61,
+            "units": 69.06495575221238,
+            "roi": 51.54101175538238
           },
           "since_check": {
-            "hits": 14,
-            "plays": 32,
-            "hit_rate": 43.75,
-            "be": 32.40271007926077,
-            "gap": 11.347289920739229,
-            "players": 24,
-            "dates": 6,
-            "games": 15,
-            "units": 8.55,
-            "roi": 26.71875
+            "hits": 15,
+            "plays": 34,
+            "hit_rate": 44.11764705882353,
+            "be": 32.270711260406024,
+            "gap": 11.846935798417505,
+            "players": 26,
+            "dates": 7,
+            "games": 16,
+            "units": 9.7,
+            "roi": 28.529411764705884
           },
           "health_since_from": "2026-11-01",
           "health_previous": {
@@ -41125,16 +41126,16 @@
             "roi": 59.36495575221239
           },
           "health_since_check": {
-            "hits": 46,
-            "plays": 91,
-            "hit_rate": 50.54945054945055,
-            "be": 31.472443814769377,
-            "gap": 19.07700673468117,
-            "players": 52,
-            "dates": 20,
-            "games": 43,
-            "units": 49.76495575221239,
-            "roi": 54.686764562870756
+            "hits": 47,
+            "plays": 93,
+            "hit_rate": 50.53763440860215,
+            "be": 31.44419190818789,
+            "gap": 19.093442500414262,
+            "players": 54,
+            "dates": 21,
+            "games": 44,
+            "units": 50.91495575221239,
+            "roi": 54.747264249690744
           },
           "research_recent": {
             "hits": 32,
@@ -41178,28 +41179,28 @@
             "roi": 70.39369469026549
           },
           "full": {
-            "hits": 57,
-            "plays": 112,
-            "hit_rate": 50.892857142857146,
-            "be": 31.356953580371297,
-            "gap": 19.53590356248585,
-            "players": 59,
-            "dates": 28,
-            "games": 56,
-            "units": 64.8649557522124,
-            "roi": 57.91513906447535
+            "hits": 58,
+            "plays": 114,
+            "hit_rate": 50.87719298245614,
+            "be": 31.33593211683373,
+            "gap": 19.541260865622405,
+            "players": 60,
+            "dates": 29,
+            "games": 57,
+            "units": 66.01495575221239,
+            "roi": 57.90785592299332
           },
           "since_check": {
-            "hits": 14,
-            "plays": 32,
-            "hit_rate": 43.75,
-            "be": 32.40271007926077,
-            "gap": 11.347289920739229,
-            "players": 24,
-            "dates": 6,
-            "games": 15,
-            "units": 8.55,
-            "roi": 26.71875
+            "hits": 15,
+            "plays": 34,
+            "hit_rate": 44.11764705882353,
+            "be": 32.270711260406024,
+            "gap": 11.846935798417505,
+            "players": 26,
+            "dates": 7,
+            "games": 16,
+            "units": 9.7,
+            "roi": 28.529411764705884
           },
           "health_since_from": "2026-11-01",
           "health_previous": {
@@ -41215,16 +41216,16 @@
             "roi": 70.39369469026549
           },
           "health_since_check": {
-            "hits": 45,
-            "plays": 87,
-            "hit_rate": 51.724137931034484,
-            "be": 31.79125189918312,
-            "gap": 19.932886031851364,
-            "players": 48,
-            "dates": 20,
-            "games": 42,
-            "units": 49.51495575221239,
-            "roi": 56.913742243922286
+            "hits": 46,
+            "plays": 89,
+            "hit_rate": 51.68539325842696,
+            "be": 31.75456601737519,
+            "gap": 19.930827241051773,
+            "players": 50,
+            "dates": 21,
+            "games": 43,
+            "units": 50.66495575221239,
+            "roi": 56.92691657551954
           },
           "research_recent": {
             "hits": 31,
@@ -41268,28 +41269,28 @@
             "roi": 87.31804773397694
           },
           "full": {
-            "hits": 33,
-            "plays": 56,
-            "hit_rate": 58.92857142857143,
-            "be": 35.47597707108553,
-            "gap": 23.4525943574859,
-            "players": 34,
-            "dates": 16,
-            "games": 33,
-            "units": 36.16495575221239,
-            "roi": 64.5802781289507
+            "hits": 34,
+            "plays": 58,
+            "hit_rate": 58.62068965517241,
+            "be": 35.29262372928017,
+            "gap": 23.32806592589224,
+            "players": 36,
+            "dates": 17,
+            "games": 34,
+            "units": 37.31495575221239,
+            "roi": 64.33613060726275
           },
           "since_check": {
-            "hits": 11,
-            "plays": 23,
-            "hit_rate": 47.82608695652174,
-            "be": 35.1190537970073,
-            "gap": 12.707033159514445,
-            "players": 16,
-            "dates": 5,
-            "games": 13,
-            "units": 7.35,
-            "roi": 31.956521739130434
+            "hits": 12,
+            "plays": 25,
+            "hit_rate": 48.0,
+            "be": 34.722227905945125,
+            "gap": 13.277772094054875,
+            "players": 18,
+            "dates": 6,
+            "games": 14,
+            "units": 8.5,
+            "roi": 34.0
           },
           "health_since_from": "2026-11-01",
           "health_previous": {
@@ -41305,16 +41306,16 @@
             "roi": 87.31804773397694
           },
           "health_since_check": {
-            "hits": 30,
-            "plays": 52,
-            "hit_rate": 57.69230769230769,
-            "be": 35.699622316843765,
-            "gap": 21.992685375463928,
-            "players": 31,
-            "dates": 14,
-            "games": 29,
-            "units": 31.21495575221239,
-            "roi": 60.0287610619469
+            "hits": 31,
+            "plays": 54,
+            "hit_rate": 57.407407407407405,
+            "be": 35.494404088765485,
+            "gap": 21.91300331864192,
+            "players": 33,
+            "dates": 15,
+            "games": 30,
+            "units": 32.36495575221239,
+            "roi": 59.935103244837755
           },
           "research_recent": {
             "hits": 19,
@@ -41358,28 +41359,28 @@
             "roi": 43.65122332118688
           },
           "full": {
-            "hits": 73,
-            "plays": 159,
-            "hit_rate": 45.911949685534594,
-            "be": 32.05020703599877,
-            "gap": 13.861742649535827,
-            "players": 76,
-            "dates": 29,
-            "games": 61,
-            "units": 73.39495575221238,
-            "roi": 46.16034952969333
+            "hits": 75,
+            "plays": 162,
+            "hit_rate": 46.2962962962963,
+            "be": 32.01894820870676,
+            "gap": 14.277348087589537,
+            "players": 78,
+            "dates": 30,
+            "games": 62,
+            "units": 76.79495575221239,
+            "roi": 47.40429367420518
           },
           "since_check": {
-            "hits": 20,
-            "plays": 40,
-            "hit_rate": 50.0,
-            "be": 32.7457729381141,
-            "gap": 17.2542270618859,
-            "players": 29,
-            "dates": 6,
-            "games": 15,
-            "units": 21.45,
-            "roi": 53.625
+            "hits": 22,
+            "plays": 43,
+            "hit_rate": 51.16279069767442,
+            "be": 32.57947927002919,
+            "gap": 18.583311427645228,
+            "players": 32,
+            "dates": 7,
+            "games": 16,
+            "units": 24.85,
+            "roi": 57.7906976744186
           },
           "health_since_from": "2026-11-01",
           "health_previous": {
@@ -41395,16 +41396,16 @@
             "roi": 43.65122332118688
           },
           "health_since_check": {
-            "hits": 52,
-            "plays": 110,
-            "hit_rate": 47.27272727272727,
-            "be": 32.81226699173678,
-            "gap": 14.460460280990496,
-            "players": 59,
-            "dates": 21,
-            "games": 42,
-            "units": 46.11495575221239,
-            "roi": 41.92268704746581
+            "hits": 54,
+            "plays": 113,
+            "hit_rate": 47.78761061946903,
+            "be": 32.7472217714844,
+            "gap": 15.04038884798463,
+            "players": 62,
+            "dates": 22,
+            "games": 43,
+            "units": 49.51495575221239,
+            "roi": 43.81854491346229
           },
           "research_recent": {
             "hits": 32,
@@ -41448,28 +41449,28 @@
             "roi": 57.45515783912297
           },
           "full": {
-            "hits": 49,
-            "plays": 94,
-            "hit_rate": 52.12765957446808,
-            "be": 34.47248540521969,
-            "gap": 17.65517416924839,
-            "players": 44,
-            "dates": 24,
-            "games": 46,
-            "units": 46.49495575221239,
-            "roi": 49.46271888533233
+            "hits": 50,
+            "plays": 95,
+            "hit_rate": 52.63157894736842,
+            "be": 34.43350377747244,
+            "gap": 18.19807516989598,
+            "players": 45,
+            "dates": 25,
+            "games": 47,
+            "units": 48.74495575221239,
+            "roi": 51.31047973917094
           },
           "since_check": {
-            "hits": 12,
-            "plays": 27,
-            "hit_rate": 44.44444444444444,
-            "be": 34.196509381878116,
-            "gap": 10.247935062566327,
-            "players": 19,
-            "dates": 5,
-            "games": 12,
-            "units": 8.0,
-            "roi": 29.62962962962963
+            "hits": 13,
+            "plays": 28,
+            "hit_rate": 46.42857142857143,
+            "be": 34.07410657428357,
+            "gap": 12.354464854287862,
+            "players": 20,
+            "dates": 6,
+            "games": 13,
+            "units": 10.25,
+            "roi": 36.607142857142854
           },
           "health_since_from": "2026-11-01",
           "health_previous": {
@@ -41485,16 +41486,16 @@
             "roi": 57.45515783912297
           },
           "health_since_check": {
-            "hits": 36,
-            "plays": 69,
-            "hit_rate": 52.17391304347826,
-            "be": 34.86818029044876,
-            "gap": 17.305732753029496,
-            "players": 33,
-            "dates": 16,
-            "games": 30,
-            "units": 33.71495575221239,
-            "roi": 48.86225471335129
+            "hits": 37,
+            "plays": 70,
+            "hit_rate": 52.857142857142854,
+            "be": 34.809623868717075,
+            "gap": 18.04751898842578,
+            "players": 34,
+            "dates": 17,
+            "games": 31,
+            "units": 35.96495575221239,
+            "roi": 51.37850821744627
           },
           "research_recent": {
             "hits": 24,
@@ -41628,28 +41629,28 @@
             "roi": 58.41956384323641
           },
           "full": {
-            "hits": 47,
-            "plays": 90,
-            "hit_rate": 52.22222222222222,
-            "be": 34.50265288855199,
-            "gap": 17.71956933367023,
-            "players": 49,
-            "dates": 21,
-            "games": 41,
-            "units": 45.81495575221239,
-            "roi": 50.905506391347096
+            "hits": 49,
+            "plays": 93,
+            "hit_rate": 52.68817204301075,
+            "be": 34.369090871573874,
+            "gap": 18.319081171436878,
+            "players": 52,
+            "dates": 22,
+            "games": 42,
+            "units": 49.21495575221239,
+            "roi": 52.91930726044343
           },
           "since_check": {
-            "hits": 16,
-            "plays": 34,
-            "hit_rate": 47.05882352941177,
-            "be": 33.90916544073212,
-            "gap": 13.14965808867965,
-            "players": 25,
-            "dates": 5,
-            "games": 14,
-            "units": 13.1,
-            "roi": 38.529411764705884
+            "hits": 18,
+            "plays": 37,
+            "hit_rate": 48.648648648648646,
+            "be": 33.62157611004279,
+            "gap": 15.027072538605857,
+            "players": 28,
+            "dates": 6,
+            "games": 15,
+            "units": 16.5,
+            "roi": 44.5945945945946
           },
           "health_since_from": "2026-11-01",
           "health_previous": {
@@ -41665,16 +41666,16 @@
             "roi": 58.41956384323641
           },
           "health_since_check": {
-            "hits": 43,
-            "plays": 84,
-            "hit_rate": 51.19047619047619,
-            "be": 34.578500405885656,
-            "gap": 16.611975784590534,
-            "players": 46,
-            "dates": 19,
-            "games": 37,
-            "units": 40.16495575221239,
-            "roi": 47.81542351453856
+            "hits": 45,
+            "plays": 87,
+            "hit_rate": 51.724137931034484,
+            "be": 34.43311178369065,
+            "gap": 17.291026147343835,
+            "players": 49,
+            "dates": 20,
+            "games": 38,
+            "units": 43.56495575221239,
+            "roi": 50.07466178415217
           },
           "research_recent": {
             "hits": 27,
@@ -41718,28 +41719,28 @@
             "roi": 85.81571184598664
           },
           "full": {
-            "hits": 48,
-            "plays": 84,
-            "hit_rate": 57.142857142857146,
-            "be": 32.51739389053978,
-            "gap": 24.625463252317367,
-            "players": 49,
-            "dates": 26,
-            "games": 41,
-            "units": 62.46495575221239,
-            "roi": 74.3630425621576
+            "hits": 49,
+            "plays": 86,
+            "hit_rate": 56.97674418604651,
+            "be": 32.46254124561397,
+            "gap": 24.51420294043254,
+            "players": 51,
+            "dates": 27,
+            "games": 42,
+            "units": 63.61495575221239,
+            "roi": 73.97087878164231
           },
           "since_check": {
-            "hits": 14,
-            "plays": 27,
-            "hit_rate": 51.851851851851855,
-            "be": 32.69760515322723,
-            "gap": 19.154246698624625,
-            "players": 21,
-            "dates": 6,
-            "games": 13,
-            "units": 13.55,
-            "roi": 50.18518518518518
+            "hits": 15,
+            "plays": 29,
+            "hit_rate": 51.724137931034484,
+            "be": 32.52251032602053,
+            "gap": 19.201627605013954,
+            "players": 23,
+            "dates": 7,
+            "games": 14,
+            "units": 14.7,
+            "roi": 50.689655172413794
           },
           "health_since_from": "2026-11-01",
           "health_previous": {
@@ -41755,16 +41756,16 @@
             "roi": 85.81571184598664
           },
           "health_since_check": {
-            "hits": 42,
-            "plays": 70,
-            "hit_rate": 60.0,
-            "be": 32.994271691800634,
-            "gap": 27.005728308199366,
-            "players": 42,
-            "dates": 19,
-            "games": 32,
-            "units": 55.56495575221239,
-            "roi": 79.37850821744627
+            "hits": 43,
+            "plays": 72,
+            "hit_rate": 59.72222222222222,
+            "be": 32.91550664921534,
+            "gap": 26.806715573006883,
+            "players": 44,
+            "dates": 20,
+            "games": 33,
+            "units": 56.71495575221239,
+            "roi": 78.77077187807276
           },
           "research_recent": {
             "hits": 28,
@@ -41808,28 +41809,28 @@
             "roi": 165.18043264503441
           },
           "full": {
-            "hits": 45,
-            "plays": 60,
-            "hit_rate": 75.0,
-            "be": 33.27135020102688,
-            "gap": 41.72864979897312,
-            "players": 41,
-            "dates": 20,
-            "games": 29,
-            "units": 76.01495575221239,
-            "roi": 126.69159292035398
+            "hits": 46,
+            "plays": 62,
+            "hit_rate": 74.19354838709677,
+            "be": 33.17094310288827,
+            "gap": 41.022605284208495,
+            "players": 43,
+            "dates": 21,
+            "games": 30,
+            "units": 77.16495575221239,
+            "roi": 124.45960605195546
           },
           "since_check": {
-            "hits": 14,
-            "plays": 24,
-            "hit_rate": 58.333333333333336,
-            "be": 33.58665279022932,
-            "gap": 24.746680543104013,
-            "players": 18,
-            "dates": 6,
-            "games": 12,
-            "units": 16.55,
-            "roi": 68.95833333333333
+            "hits": 15,
+            "plays": 26,
+            "hit_rate": 57.69230769230769,
+            "be": 33.322966433960154,
+            "gap": 24.36934125834754,
+            "players": 20,
+            "dates": 7,
+            "games": 13,
+            "units": 17.7,
+            "roi": 68.07692307692308
           },
           "health_since_from": "2026-11-01",
           "health_previous": {
@@ -41845,16 +41846,16 @@
             "roi": 165.18043264503441
           },
           "health_since_check": {
-            "hits": 41,
-            "plays": 55,
-            "hit_rate": 74.54545454545455,
-            "be": 33.55103822918976,
-            "gap": 40.99441631626479,
-            "players": 39,
-            "dates": 16,
-            "games": 25,
-            "units": 67.51495575221239,
-            "roi": 122.75446500402252
+            "hits": 42,
+            "plays": 57,
+            "hit_rate": 73.6842105263158,
+            "be": 33.4320098758403,
+            "gap": 40.252200650475494,
+            "players": 41,
+            "dates": 17,
+            "games": 26,
+            "units": 68.66495575221239,
+            "roi": 120.46483465300419
           },
           "research_recent": {
             "hits": 27,
@@ -41898,28 +41899,28 @@
             "roi": 93.27492625368731
           },
           "full": {
-            "hits": 50,
-            "plays": 90,
-            "hit_rate": 55.55555555555556,
-            "be": 32.12461945967257,
-            "gap": 23.430936095882984,
-            "players": 54,
-            "dates": 25,
-            "games": 43,
-            "units": 63.71495575221239,
-            "roi": 70.79439528023599
+            "hits": 51,
+            "plays": 92,
+            "hit_rate": 55.43478260869565,
+            "be": 32.08188273573904,
+            "gap": 23.352899872956606,
+            "players": 56,
+            "dates": 26,
+            "games": 44,
+            "units": 64.8649557522124,
+            "roi": 70.50538668718738
           },
           "since_check": {
-            "hits": 13,
-            "plays": 30,
-            "hit_rate": 43.333333333333336,
-            "be": 32.47151365983439,
-            "gap": 10.861819673498943,
-            "players": 22,
-            "dates": 6,
-            "games": 14,
-            "units": 7.75,
-            "roi": 25.833333333333332
+            "hits": 14,
+            "plays": 32,
+            "hit_rate": 43.75,
+            "be": 32.326964691015384,
+            "gap": 11.423035308984616,
+            "players": 24,
+            "dates": 7,
+            "games": 15,
+            "units": 8.9,
+            "roi": 27.8125
           },
           "health_since_from": "2026-11-01",
           "health_previous": {
@@ -41935,16 +41936,16 @@
             "roi": 93.27492625368731
           },
           "health_since_check": {
-            "hits": 41,
-            "plays": 76,
-            "hit_rate": 53.94736842105263,
-            "be": 32.669475154957496,
-            "gap": 21.277893266095134,
-            "players": 43,
-            "dates": 20,
-            "games": 36,
-            "units": 46.76495575221239,
-            "roi": 61.53283651606893
+            "hits": 42,
+            "plays": 78,
+            "hit_rate": 53.84615384615385,
+            "be": 32.60509707813115,
+            "gap": 21.241056768022695,
+            "players": 45,
+            "dates": 21,
+            "games": 37,
+            "units": 47.91495575221239,
+            "roi": 61.429430451554346
           },
           "research_recent": {
             "hits": 28,
@@ -41988,28 +41989,28 @@
             "roi": 133.47767944936086
           },
           "full": {
-            "hits": 47,
-            "plays": 73,
-            "hit_rate": 64.38356164383562,
-            "be": 32.106752981566125,
-            "gap": 32.276808662269495,
-            "players": 47,
-            "dates": 21,
-            "games": 33,
-            "units": 69.81495575221238,
-            "roi": 95.63692568796218
+            "hits": 48,
+            "plays": 75,
+            "hit_rate": 64.0,
+            "be": 32.054805706290495,
+            "gap": 31.945194293709505,
+            "players": 49,
+            "dates": 22,
+            "games": 34,
+            "units": 70.96495575221239,
+            "roi": 94.61994100294986
           },
           "since_check": {
-            "hits": 13,
-            "plays": 28,
-            "hit_rate": 46.42857142857143,
-            "be": 31.614735838247185,
-            "gap": 14.813835590324246,
-            "players": 22,
-            "dates": 6,
-            "games": 13,
-            "units": 9.75,
-            "roi": 34.82142857142857
+            "hits": 14,
+            "plays": 30,
+            "hit_rate": 46.666666666666664,
+            "be": 31.51766879294605,
+            "gap": 15.148997873720614,
+            "players": 24,
+            "dates": 7,
+            "games": 14,
+            "units": 10.9,
+            "roi": 36.333333333333336
           },
           "health_since_from": "2026-11-01",
           "health_previous": {
@@ -42025,16 +42026,16 @@
             "roi": 133.47767944936086
           },
           "health_since_check": {
-            "hits": 39,
-            "plays": 63,
-            "hit_rate": 61.904761904761905,
-            "be": 32.31071628797731,
-            "gap": 29.594045616784598,
-            "players": 40,
-            "dates": 16,
-            "games": 28,
-            "units": 52.96495575221239,
-            "roi": 84.07135833684507
+            "hits": 40,
+            "plays": 65,
+            "hit_rate": 61.53846153846154,
+            "be": 32.244501330154314,
+            "gap": 29.293960208307226,
+            "players": 42,
+            "dates": 17,
+            "games": 29,
+            "units": 54.11495575221239,
+            "roi": 83.25377808032675
           },
           "research_recent": {
             "hits": 26,
@@ -42078,28 +42079,28 @@
             "roi": 175.0
           },
           "full": {
-            "hits": 39,
-            "plays": 55,
-            "hit_rate": 70.9090909090909,
-            "be": 32.227593226825725,
-            "gap": 38.68149768226518,
-            "players": 41,
-            "dates": 16,
-            "games": 24,
-            "units": 65.25,
-            "roi": 118.63636363636364
+            "hits": 40,
+            "plays": 57,
+            "hit_rate": 70.17543859649123,
+            "be": 32.15500154022588,
+            "gap": 38.02043705626535,
+            "players": 43,
+            "dates": 17,
+            "games": 25,
+            "units": 66.4,
+            "roi": 116.49122807017544
           },
           "since_check": {
-            "hits": 13,
-            "plays": 25,
-            "hit_rate": 52.0,
-            "be": 32.33827725197159,
-            "gap": 19.66172274802841,
-            "players": 19,
-            "dates": 6,
-            "games": 12,
-            "units": 12.75,
-            "roi": 51.0
+            "hits": 14,
+            "plays": 27,
+            "hit_rate": 51.851851851851855,
+            "be": 32.17682931913889,
+            "gap": 19.675022532712966,
+            "players": 21,
+            "dates": 7,
+            "games": 13,
+            "units": 13.9,
+            "roi": 51.48148148148148
           },
           "health_since_from": "2026-11-01",
           "health_previous": {
@@ -42115,16 +42116,16 @@
             "roi": 175.0
           },
           "health_since_check": {
-            "hits": 33,
-            "plays": 47,
-            "hit_rate": 70.2127659574468,
-            "be": 32.43646554302315,
-            "gap": 37.77630041442366,
-            "players": 36,
-            "dates": 12,
-            "games": 20,
-            "units": 53.15,
-            "roi": 113.08510638297872
+            "hits": 34,
+            "plays": 49,
+            "hit_rate": 69.38775510204081,
+            "be": 32.343496751827516,
+            "gap": 37.0442583502133,
+            "players": 38,
+            "dates": 13,
+            "games": 21,
+            "units": 54.3,
+            "roi": 110.81632653061224
           },
           "research_recent": {
             "hits": 20,
@@ -42618,28 +42619,28 @@
             "roi": 101.1249349297241
           },
           "full": {
-            "hits": 66,
-            "plays": 106,
-            "hit_rate": 62.264150943396224,
-            "be": 31.655479043002686,
-            "gap": 30.60867190039354,
-            "players": 71,
-            "dates": 21,
-            "games": 31,
-            "units": 103.3649557522124,
-            "roi": 97.51410920020037
+            "hits": 68,
+            "plays": 109,
+            "hit_rate": 62.38532110091743,
+            "be": 31.619885042614456,
+            "gap": 30.765436058302974,
+            "players": 74,
+            "dates": 22,
+            "games": 32,
+            "units": 106.76495575221239,
+            "roi": 97.94950069010311
           },
           "since_check": {
-            "hits": 23,
-            "plays": 38,
-            "hit_rate": 60.526315789473685,
-            "be": 31.846169033847612,
-            "gap": 28.680146755626073,
-            "players": 29,
-            "dates": 6,
-            "games": 12,
-            "units": 34.6,
-            "roi": 91.05263157894737
+            "hits": 25,
+            "plays": 41,
+            "hit_rate": 60.97560975609756,
+            "be": 31.737588155436594,
+            "gap": 29.238021600660968,
+            "players": 32,
+            "dates": 7,
+            "games": 13,
+            "units": 38.0,
+            "roi": 92.6829268292683
           },
           "health_since_from": "2026-11-01",
           "health_previous": {
@@ -42655,16 +42656,16 @@
             "roi": 101.1249349297241
           },
           "health_since_check": {
-            "hits": 56,
-            "plays": 89,
-            "hit_rate": 62.92134831460674,
-            "be": 31.868189215735843,
-            "gap": 31.053159098870896,
-            "players": 62,
-            "dates": 16,
-            "games": 26,
-            "units": 86.16495575221239,
-            "roi": 96.81455702495774
+            "hits": 58,
+            "plays": 92,
+            "hit_rate": 63.04347826086956,
+            "be": 31.819081861817185,
+            "gap": 31.224396399052377,
+            "players": 65,
+            "dates": 17,
+            "games": 27,
+            "units": 89.56495575221238,
+            "roi": 97.3532127741439
           },
           "research_recent": {
             "hits": 33,
@@ -42708,28 +42709,28 @@
             "roi": 113.7074636834196
           },
           "full": {
-            "hits": 56,
-            "plays": 84,
+            "hits": 58,
+            "plays": 87,
             "hit_rate": 66.66666666666667,
-            "be": 32.18853522091345,
-            "gap": 34.47813144575322,
-            "players": 58,
-            "dates": 20,
-            "games": 30,
-            "units": 91.81495575221238,
-            "roi": 109.30351875263379
+            "be": 32.125559191303694,
+            "gap": 34.54110747536298,
+            "players": 61,
+            "dates": 21,
+            "games": 31,
+            "units": 95.21495575221239,
+            "roi": 109.4424778761062
           },
           "since_check": {
-            "hits": 20,
-            "plays": 31,
-            "hit_rate": 64.51612903225806,
-            "be": 32.696730592926805,
-            "gap": 31.81939843933126,
-            "players": 24,
-            "dates": 6,
-            "games": 12,
-            "units": 31.55,
-            "roi": 101.7741935483871
+            "hits": 22,
+            "plays": 34,
+            "hit_rate": 64.70588235294117,
+            "be": 32.49074527845359,
+            "gap": 32.215137074487586,
+            "players": 27,
+            "dates": 7,
+            "games": 13,
+            "units": 34.95,
+            "roi": 102.79411764705883
           },
           "health_since_from": "2026-11-01",
           "health_previous": {
@@ -42745,16 +42746,16 @@
             "roi": 113.7074636834196
           },
           "health_since_check": {
-            "hits": 47,
-            "plays": 70,
-            "hit_rate": 67.14285714285714,
-            "be": 32.41361564606692,
-            "gap": 34.729241496790216,
-            "players": 49,
-            "dates": 15,
-            "games": 25,
-            "units": 75.91495575221239,
-            "roi": 108.44993678887484
+            "hits": 49,
+            "plays": 73,
+            "hit_rate": 67.12328767123287,
+            "be": 32.32931214125172,
+            "gap": 34.793975529981154,
+            "players": 52,
+            "dates": 16,
+            "games": 26,
+            "units": 79.31495575221238,
+            "roi": 108.65062431809916
           },
           "research_recent": {
             "hits": 27,
@@ -42798,28 +42799,28 @@
             "roi": 101.19524336283186
           },
           "full": {
-            "hits": 62,
-            "plays": 99,
-            "hit_rate": 62.62626262626262,
-            "be": 31.81562173199012,
-            "gap": 30.810640894272503,
-            "players": 67,
-            "dates": 21,
-            "games": 31,
-            "units": 95.71495575221239,
-            "roi": 96.68177348708322
+            "hits": 65,
+            "plays": 102,
+            "hit_rate": 63.72549019607843,
+            "be": 31.842902938201668,
+            "gap": 31.882587257876764,
+            "players": 70,
+            "dates": 22,
+            "games": 32,
+            "units": 101.91495575221239,
+            "roi": 99.91662328648273
           },
           "since_check": {
-            "hits": 21,
-            "plays": 35,
-            "hit_rate": 60.0,
-            "be": 32.17478114787824,
-            "gap": 27.825218852121758,
-            "players": 27,
-            "dates": 6,
-            "games": 12,
-            "units": 30.95,
-            "roi": 88.42857142857143
+            "hits": 24,
+            "plays": 38,
+            "hit_rate": 63.1578947368421,
+            "be": 32.219654958033864,
+            "gap": 30.93823977880824,
+            "players": 30,
+            "dates": 7,
+            "games": 13,
+            "units": 37.15,
+            "roi": 97.76315789473684
           },
           "health_since_from": "2026-11-01",
           "health_previous": {
@@ -42835,16 +42836,16 @@
             "roi": 101.19524336283186
           },
           "health_since_check": {
-            "hits": 51,
-            "plays": 79,
-            "hit_rate": 64.55696202531645,
-            "be": 32.28098199170257,
-            "gap": 32.275980033613884,
-            "players": 57,
-            "dates": 16,
-            "games": 26,
-            "units": 77.96495575221239,
-            "roi": 98.68981740786379
+            "hits": 54,
+            "plays": 82,
+            "hit_rate": 65.85365853658537,
+            "be": 32.29789177529331,
+            "gap": 33.55576676129206,
+            "players": 60,
+            "dates": 17,
+            "games": 27,
+            "units": 84.16495575221239,
+            "roi": 102.64018994172243
           },
           "research_recent": {
             "hits": 30,
@@ -42888,28 +42889,28 @@
             "roi": 158.78738938053098
           },
           "full": {
-            "hits": 47,
-            "plays": 64,
-            "hit_rate": 73.4375,
-            "be": 32.96278557487604,
-            "gap": 40.47471442512396,
-            "players": 45,
-            "dates": 20,
-            "games": 30,
-            "units": 80.06495575221238,
-            "roi": 125.10149336283186
+            "hits": 48,
+            "plays": 66,
+            "hit_rate": 72.72727272727273,
+            "be": 32.87781419862919,
+            "gap": 39.849458528643545,
+            "players": 47,
+            "dates": 21,
+            "games": 31,
+            "units": 81.21495575221239,
+            "roi": 123.05296326092787
           },
           "since_check": {
-            "hits": 14,
-            "plays": 24,
-            "hit_rate": 58.333333333333336,
-            "be": 33.58665279022932,
-            "gap": 24.746680543104013,
-            "players": 18,
-            "dates": 6,
-            "games": 12,
-            "units": 16.55,
-            "roi": 68.95833333333333
+            "hits": 15,
+            "plays": 26,
+            "hit_rate": 57.69230769230769,
+            "be": 33.322966433960154,
+            "gap": 24.36934125834754,
+            "players": 20,
+            "dates": 7,
+            "games": 13,
+            "units": 17.7,
+            "roi": 68.07692307692308
           },
           "health_since_from": "2026-11-01",
           "health_previous": {
@@ -42925,16 +42926,16 @@
             "roi": 158.78738938053098
           },
           "health_since_check": {
-            "hits": 42,
-            "plays": 56,
-            "hit_rate": 75.0,
-            "be": 33.372080613752544,
-            "gap": 41.627919386247456,
-            "players": 40,
-            "dates": 16,
-            "games": 26,
-            "units": 70.76495575221239,
-            "roi": 126.36599241466499
+            "hits": 43,
+            "plays": 58,
+            "hit_rate": 74.13793103448276,
+            "be": 33.26127542564833,
+            "gap": 40.87665560883443,
+            "players": 42,
+            "dates": 17,
+            "games": 27,
+            "units": 71.91495575221239,
+            "roi": 123.99130302105584
           },
           "research_recent": {
             "hits": 28,
@@ -42978,28 +42979,28 @@
             "roi": 104.92699115044248
           },
           "full": {
-            "hits": 53,
-            "plays": 80,
-            "hit_rate": 66.25,
-            "be": 33.64265503916544,
-            "gap": 32.60734496083456,
-            "players": 53,
-            "dates": 21,
-            "games": 30,
-            "units": 79.81495575221238,
-            "roi": 99.76869469026549
+            "hits": 55,
+            "plays": 83,
+            "hit_rate": 66.26506024096386,
+            "be": 33.52408547252923,
+            "gap": 32.74097476843463,
+            "players": 56,
+            "dates": 22,
+            "games": 31,
+            "units": 83.21495575221239,
+            "roi": 100.25898283399083
           },
           "since_check": {
-            "hits": 20,
-            "plays": 32,
-            "hit_rate": 62.5,
-            "be": 33.073147246024824,
-            "gap": 29.426852753975176,
-            "players": 24,
-            "dates": 6,
-            "games": 12,
-            "units": 29.45,
-            "roi": 92.03125
+            "hits": 22,
+            "plays": 35,
+            "hit_rate": 62.857142857142854,
+            "be": 32.84078294169959,
+            "gap": 30.016359915443267,
+            "players": 27,
+            "dates": 7,
+            "games": 13,
+            "units": 32.85,
+            "roi": 93.85714285714286
           },
           "health_since_from": "2026-11-01",
           "health_previous": {
@@ -43015,16 +43016,16 @@
             "roi": 104.92699115044248
           },
           "health_since_check": {
-            "hits": 46,
-            "plays": 68,
-            "hit_rate": 67.6470588235294,
-            "be": 33.89322048738167,
-            "gap": 33.75383833614774,
-            "players": 46,
-            "dates": 16,
-            "games": 25,
-            "units": 69.31495575221238,
-            "roi": 101.93375845913587
+            "hits": 48,
+            "plays": 71,
+            "hit_rate": 67.6056338028169,
+            "be": 33.744023721530205,
+            "gap": 33.86161008128669,
+            "players": 49,
+            "dates": 17,
+            "games": 26,
+            "units": 72.71495575221239,
+            "roi": 102.41543063691886
           },
           "research_recent": {
             "hits": 26,
@@ -43068,28 +43069,28 @@
             "roi": 124.08050242649158
           },
           "full": {
-            "hits": 37,
-            "plays": 50,
-            "hit_rate": 74.0,
-            "be": 36.06149081838361,
-            "gap": 37.93850918161639,
-            "players": 33,
-            "dates": 17,
-            "games": 24,
-            "units": 54.46495575221239,
-            "roi": 108.92991150442478
+            "hits": 38,
+            "plays": 51,
+            "hit_rate": 74.50980392156863,
+            "be": 35.95772101349826,
+            "gap": 38.552082908070375,
+            "players": 34,
+            "dates": 18,
+            "games": 25,
+            "units": 56.71495575221239,
+            "roi": 111.20579559257331
           },
           "since_check": {
-            "hits": 12,
-            "plays": 19,
-            "hit_rate": 63.1578947368421,
-            "be": 35.35871303468103,
-            "gap": 27.79918170216107,
-            "players": 14,
-            "dates": 5,
-            "games": 9,
-            "units": 16.0,
-            "roi": 84.21052631578948
+            "hits": 13,
+            "plays": 20,
+            "hit_rate": 65.0,
+            "be": 35.129238921408515,
+            "gap": 29.870761078591485,
+            "players": 15,
+            "dates": 6,
+            "games": 10,
+            "units": 18.25,
+            "roi": 91.25
           },
           "health_since_from": "2026-11-01",
           "health_previous": {
@@ -43105,16 +43106,16 @@
             "roi": 124.08050242649158
           },
           "health_since_check": {
-            "hits": 33,
-            "plays": 44,
-            "hit_rate": 75.0,
-            "be": 36.20323973106796,
-            "gap": 38.79676026893204,
-            "players": 29,
-            "dates": 13,
-            "games": 20,
-            "units": 48.71495575221239,
-            "roi": 110.71580852775543
+            "hits": 34,
+            "plays": 45,
+            "hit_rate": 75.55555555555556,
+            "be": 36.082483976360464,
+            "gap": 39.47307157919509,
+            "players": 30,
+            "dates": 14,
+            "games": 21,
+            "units": 50.96495575221239,
+            "roi": 113.25545722713865
           },
           "research_recent": {
             "hits": 21,
@@ -43158,28 +43159,28 @@
             "roi": 107.30630887810449
           },
           "full": {
-            "hits": 39,
-            "plays": 58,
-            "hit_rate": 67.24137931034483,
-            "be": 35.034594729107056,
-            "gap": 32.20678458123777,
-            "players": 39,
-            "dates": 15,
-            "games": 24,
-            "units": 53.36495575221239,
-            "roi": 92.00854440036619
+            "hits": 41,
+            "plays": 61,
+            "hit_rate": 67.21311475409836,
+            "be": 34.80480631762132,
+            "gap": 32.408308436477036,
+            "players": 42,
+            "dates": 16,
+            "games": 25,
+            "units": 56.76495575221239,
+            "roi": 93.05730451182359
           },
           "since_check": {
-            "hits": 16,
-            "plays": 27,
-            "hit_rate": 59.25925925925926,
-            "be": 34.05937916722002,
-            "gap": 25.199880092039237,
-            "players": 21,
-            "dates": 5,
-            "games": 11,
-            "units": 20.1,
-            "roi": 74.44444444444444
+            "hits": 18,
+            "plays": 30,
+            "hit_rate": 60.0,
+            "be": 33.689664286721055,
+            "gap": 26.310335713278945,
+            "players": 24,
+            "dates": 6,
+            "games": 12,
+            "units": 23.5,
+            "roi": 78.33333333333333
           },
           "health_since_from": "2026-11-01",
           "health_previous": {
@@ -43195,16 +43196,16 @@
             "roi": 107.30630887810449
           },
           "health_since_check": {
-            "hits": 38,
-            "plays": 56,
-            "hit_rate": 67.85714285714286,
-            "be": 35.08526528339518,
-            "gap": 32.77187757374768,
-            "players": 39,
-            "dates": 14,
-            "games": 23,
-            "units": 52.41495575221239,
-            "roi": 93.59813527180783
+            "hits": 40,
+            "plays": 59,
+            "hit_rate": 67.79661016949153,
+            "be": 34.84511096536985,
+            "gap": 32.95149920412168,
+            "players": 42,
+            "dates": 15,
+            "games": 24,
+            "units": 55.81495575221239,
+            "roi": 94.60161991900405
           },
           "research_recent": {
             "hits": 22,
