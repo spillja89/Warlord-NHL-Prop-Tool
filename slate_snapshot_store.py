@@ -92,11 +92,13 @@ class SnapshotStore:
     def __init__(self,database_url,connect=None):
         self._connect=connect or (lambda:_connect(database_url))
 
-    def save(self,snapshot):
+    def save(self,snapshot,*,local_frozen=None):
         """Per-day monotonic upsert: a late older refresh cannot replace newer data."""
         payload=gzip.compress(snapshot.content,mtime=0)
         with self._connect() as conn,conn.cursor() as cur:
             _ensure(cur)
+            from pregame_archive import save_capture
+            self.capture_info=save_capture(cur,snapshot,local_frozen=local_frozen)
             cur.execute('''INSERT INTO warlord_slate_snapshots
                 (slate_date,model_season,built_at,quoted_at,sha256,row_count,payload)
                 VALUES (%s,%s,%s,%s,%s,%s,%s)
@@ -197,8 +199,13 @@ def backup_completed(path,database_url,store=None):
     if not database_url:return dict(ok=False,message='Backup storage is not connected.')
     try:
         snap=inspect_snapshot(Path(path).read_bytes())
-        ok=(store or SnapshotStore(database_url)).save(snap)
-        return dict(ok=ok,info=snap.public_info(),message='Saved securely; survives reboot.' if ok else 'A different newer snapshot is already saved. Current run was not substituted.')
+        # The engine freezes locally at completion. Transfer that immutable
+        # archive too, so a retried backup can rescue earlier games after start.
+        frozen_path=Path(path).parent/'slates'/f'tracker_{snap.slate_date}.csv'
+        frozen=frozen_path.read_bytes() if frozen_path.is_file() else None
+        target=store or SnapshotStore(database_url)
+        ok=target.save(snap,local_frozen=frozen)
+        return dict(ok=ok,info=snap.public_info(),pregame=getattr(target,'capture_info',None),message='Saved securely; survives reboot.' if ok else 'A different newer snapshot is already saved. Current run was not substituted.')
     except Exception:
         # Never echo a database URL, database exception or raw payload into the UI/log.
-        return dict(ok=False,message='The slate loaded, but its secure backup was not confirmed. Retry backup before rebooting.')
+        return dict(ok=False,message='The slate loaded, but its secure board/pregame backup was not confirmed. Retry slate backup before rebooting; later refreshes cannot recreate missed pregame rows.')

@@ -6039,6 +6039,10 @@ def build_tracker(today_local: date, debug: bool = False, api_key: str | None = 
     from slate_snapshot_store import atomic_tracker_csv
     tracker["Snapshot_Built_UTC"] = datetime.now(timezone.utc).isoformat()
     atomic_tracker_csv(tracker, out_path)
+    # Preserve every eligible row before a later run can replace the board.
+    # This uses the already evaluated tags/quotes; it never evaluates moves.
+    from pregame_archive import capture_local
+    capture_local(out_path)
     print(f"CSV saved to: {out_path}")
     print(f"Cache saved to: {cache_path_today(today_local)}\n")
 

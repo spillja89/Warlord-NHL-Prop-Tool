@@ -4326,6 +4326,7 @@ else:
                 # The model is complete before this write. A failed backup is
                 # reported separately and never replaces the fresh board.
                 _snapshot_backup_status=backup_completed(latest_path,_snapshot_backup_url)
+                st.session_state['pregame_backup_receipt']=_snapshot_backup_status
                 _active_snapshot=inspect_snapshot(Path(latest_path).read_bytes())
                 _snapshot_source="fresh run"
                 if _snapshot_backup_status.get("ok"):_durable_tracker_snapshot.clear()
@@ -4355,12 +4356,17 @@ if source=="latest" and _active_snapshot is not None:
     _snap_when=pd.to_datetime(_snap_info["built_at"],utc=True).tz_convert("America/Chicago")
     if _snapshot_backup_status and _snapshot_backup_status.get("ok"):
         st.caption(f"✓ Slate backed up securely · {_snap_info['date']} · generated {_snap_when:%I:%M %p} CT · survives reboot")
+        _receipt=st.session_state.get('pregame_backup_receipt',{})
+        _pregame=_receipt.get('pregame') if _receipt.get('info',{}).get('sha')==_snap_info['sha'] else None
+        if _pregame and _pregame.get('ok'):
+            st.caption(f"✓ Pregame archive saved · {len(_pregame['games'])} games · {_pregame['rows']} player rows · earlier games preserved")
     elif owner_access:
         st.warning((_snapshot_backup_status or {}).get("message") or
                    "This slate is loaded locally, but its secure backup is not confirmed. Save a backup before rebooting.")
         if st.button("Retry slate backup",key="retry_completed_slate_backup",
                      help="Saves the already generated tracker. Does not fetch odds or run the model."):
             _snapshot_backup_status=backup_completed(latest_path,_snapshot_backup_url)
+            st.session_state['pregame_backup_receipt']=_snapshot_backup_status
             if _snapshot_backup_status.get("ok"):
                 _durable_tracker_snapshot.clear()
                 st.success("Slate backed up securely ✓ — no model rerun needed.")
