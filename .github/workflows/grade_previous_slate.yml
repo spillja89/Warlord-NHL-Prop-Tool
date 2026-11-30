@@ -48,6 +48,19 @@ jobs:
       - name: Install dependencies
         run: python -m pip install -r requirements.txt
 
+      - name: Restore durable pregame captures
+        id: pregame_archive
+        continue-on-error: true
+        env:
+          WARLORD_LEDGER_DATABASE_URL: ${{ secrets.WARLORD_LEDGER_DATABASE_URL }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          for days_ago in 1 2 3; do
+            slate_date="$(date -d "$days_ago days ago" +%F)"
+            python pregame_archive.py --date "$slate_date"
+          done
+
       - name: Preserve move identities and the current slate
         shell: bash
         run: |
@@ -126,7 +139,7 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email 'github-actions[bot]@users.noreply.github.com'
           shopt -s nullglob
-          results=(output/graded/tracker_*_GRADED.csv output/graded/tracker_*_summary.json output/graded/moves_*.csv output/card_returns/*.json goal_return_records.json assist_return_records.json points_return_records.json special_return_records.json)
+          results=(output/slates/tracker_*.csv output/graded/tracker_*_GRADED.csv output/graded/tracker_*_summary.json output/graded/moves_*.csv output/card_returns/*.json goal_return_records.json assist_return_records.json points_return_records.json special_return_records.json)
           if (( ${#results[@]} )); then
             git add -f "${results[@]}"
           fi
@@ -196,3 +209,9 @@ jobs:
               unresolved = int(graded['Grade_Status'].eq('NO_PLAYER').sum())
               print(f'{day}: COMPLETE {len(expected)}/{len(expected)} games; {len(final)} final player rows; {unresolved} unmatched rows remain ungraded; card returns through {through}.')
           PY
+
+      - name: Report unavailable pregame storage
+        if: always() && steps.pregame_archive.outcome == 'failure'
+        run: |
+          echo "::error::Secure pregame archive recovery was not confirmed; available Git captures were still processed. Check the pregame recovery step."
+          exit 1
