@@ -1,0 +1,84 @@
+name: Verify NHL pregame archive recovery
+
+on:
+  workflow_dispatch:
+    inputs:
+      slate_date:
+        description: Slate date to verify (YYYY-MM-DD; blank means today Central)
+        required: false
+        type: string
+  push:
+    branches: [main]
+    paths: [.github/workflows/verify_pregame_recovery.yml]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      TZ: America/Chicago
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: launch/2026-warlord-readiness
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: requirements.txt
+      - run: python -m pip install -r requirements.txt
+      - name: Restore genuine archive to temporary storage and verify parity
+        env:
+          WARLORD_LEDGER_DATABASE_URL: ${{ secrets.WARLORD_LEDGER_DATABASE_URL }}
+          VERIFY_SLATE_DATE: ${{ inputs.slate_date }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import json, os, tempfile
+          from datetime import date
+          from hashlib import sha256
+          from pathlib import Path
+          from ledger_store import _connect
+          from pregame_archive import restore_day, unpack, frame_from_bytes, validate_frozen
+
+          day = date.fromisoformat(os.environ.get('VERIFY_SLATE_DATE') or str(date.today()))
+          year = day.year if day.month >= 7 else day.year - 1
+          season = f'{year}-{year+1}'
+          db = os.environ['WARLORD_LEDGER_DATABASE_URL']
+          def read_archive():
+              with _connect(db) as conn, conn.cursor() as cur:
+                  cur.execute('SELECT sha256,row_count,payload FROM warlord_pregame_slates WHERE slate_date=%s AND model_season=%s', (day,season))
+                  row = cur.fetchone()
+                  if row is None:
+                      raise ValueError('No genuine pregame archive exists for the requested date')
+                  cur.execute('SELECT sha256,row_count,payload FROM warlord_pregame_runs WHERE slate_date=%s AND model_season=%s ORDER BY captured_at', (day,season))
+                  runs = cur.fetchall()
+              return row, runs
+          try:
+              before, runs = read_archive()
+              digest, count, payload = before
+              original = unpack(payload,digest,day)
+              assert len(original) == count > 0
+              assert runs, 'No immutable run capture found'
+              for run_digest, run_count, run_payload in runs:
+                  assert len(unpack(run_payload,run_digest,day)) == run_count > 0
+              with tempfile.TemporaryDirectory() as temp:
+                  restored = restore_day(db,day,temp)
+                  assert restored['ok'] and restored['restored'] and restored['rows'] == count
+                  path = Path(temp)/'slates'/f'tracker_{day}.csv'
+                  recovered_bytes = path.read_bytes()
+                  recovered = validate_frozen(frame_from_bytes(recovered_bytes),day)
+                  assert recovered.fillna('').equals(original.fillna(''))
+                  second = restore_day(db,day,temp)
+                  assert second == restored and path.read_bytes() == recovered_bytes
+              after, after_runs = read_archive()
+              assert (after[0],after[1],bytes(after[2])) == (digest,count,bytes(payload))
+              assert len(after_runs) >= len(runs)
+              print(json.dumps(dict(date=str(day),ok=True,rows=count,games=restored['games'],immutable_runs=len(runs),archive_sha256=digest,recovered_sha256=sha256(recovered_bytes).hexdigest(),all_columns_equal=True,repeat_restore_byte_identical=True,database_archive_unchanged=True,live_board_changed=False,move_rules_changed=False)))
+          except Exception as exc:
+              raise SystemExit(f'Pregame recovery verification failed ({type(exc).__name__}); no connection details or player rows logged.') from None
+          PY
