@@ -3538,7 +3538,7 @@ def filter_common(df: pd.DataFrame) -> pd.DataFrame:
 
     st.sidebar.subheader("Filters")
 
-    if page in {"⚔️ Warlords of the Night", "Scout Board", "Points", "Assists", "SOG", "GOALS (0.5)", "Power Play"}:
+    if page in {"⚔️ Warlords of the Night", "Scout Board", "🔥 Hot Players", "Points", "Assists", "SOG", "GOALS (0.5)", "Power Play"}:
         slots = frame_slots(out)
         labels = slot_options(slots)
         selected = st.sidebar.multiselect(
@@ -3595,7 +3595,7 @@ def filter_common(df: pd.DataFrame) -> pd.DataFrame:
             if sel_games:
                 out = out[out["Game"].astype(str).isin(sel_games)]
     # Only flagged plays
-    only_fire = st.sidebar.checkbox("Only 🔥 plays", value=False)
+    only_fire = st.sidebar.checkbox("Only 🔥 plays", value=False) if page != "🔥 Hot Players" else False
     if only_fire and "🔥" in out.columns:
         out = out[out["🔥"] == "🔥"]
 
@@ -5326,7 +5326,7 @@ def _render_season_skater_form(df_f: pd.DataFrame, slate_day: str) -> None:
 # Navigation
 page = st.sidebar.radio(
     "Page",
-    ["⚔️ Warlords of the Night", "Scout Board", "Points", "Assists", "SOG", "GOALS (0.5)", "Power Play", "✓ My Played picks", "📣 Tail list", "📊 Results", "🧪 Dagger Lab", "🪜 Ladder Alerts", "Guide", "Ledger", "Raw CSV", "📟 Calculator", "🧾 Log Bet"],
+    ["⚔️ Warlords of the Night", "Scout Board", "🔥 Hot Players", "Points", "Assists", "SOG", "GOALS (0.5)", "Power Play", "✓ My Played picks", "📣 Tail list", "📊 Results", "🧪 Dagger Lab", "🪜 Ladder Alerts", "Guide", "Ledger", "Raw CSV", "📟 Calculator", "🧾 Log Bet"],
     index=0,
     format_func=lambda x: {
         "Points": "Points (🛡️ Tank)",
@@ -5355,7 +5355,7 @@ if page in {"✓ My Played picks", "📣 Tail list"}:
 # Saved odds are a pregame snapshot. Keep historical pages intact, but remove
 # games more than 10 minutes past their listed start from today's betting boards.
 pregame_pages = {
-    "⚔️ Warlords of the Night", "Scout Board", "Points", "Assists", "SOG",
+    "⚔️ Warlords of the Night", "Scout Board", "🔥 Hot Players", "Points", "Assists", "SOG",
     "GOALS (0.5)", "Power Play", "🧪 Dagger Lab", "🪜 Ladder Alerts",
 }
 if source == "latest" and page in pregame_pages and "StartTimeUTC" in df_f.columns:
@@ -5387,6 +5387,13 @@ if page == "⚔️ Warlords of the Night":
     filtered_dates = pd.to_datetime(df_f.get("Date", pd.Series(index=df_f.index, dtype=str)), errors="coerce").dt.date
     night_df = df_f.loc[filtered_dates.eq(night)] if night is not None else df_f
     slate_day = night.isoformat() if night is not None else datetime.now(ZoneInfo("America/Chicago")).date().isoformat()
+    from hot_players_ui import render_banner as hot_players_banner
+    _hot_dates = pd.to_datetime(df.get("Date", pd.Series(index=df.index, dtype=str)), errors="coerce").dt.date
+    _hot_frame = df.loc[_hot_dates.eq(night)].copy() if night is not None else df.copy()
+    if source == "latest" and "StartTimeUTC" in _hot_frame:
+        _hot_starts = pd.to_datetime(_hot_frame["StartTimeUTC"], utc=True, errors="coerce")
+        _hot_frame = _hot_frame.loc[~(_hot_starts.notna() & _hot_starts.add(pd.Timedelta(minutes=10)).le(pd.Timestamp.now(tz="UTC")))].copy()
+    hot_players_banner(_hot_frame)
     priced_boards = rank_priced_slate(night_df)
     position_data, _position_error = _position_sog_for_day(slate_day)
     _add_position_sog_to_cards(priced_boards["Jungle"], position_data)
@@ -5467,6 +5474,10 @@ if page == "⚔️ Warlords of the Night":
                                  use_container_width=True)
     with st.expander("By team: priced → supported line → Green → baseline → named move"):
         st.dataframe(by_team, hide_index=True, use_container_width=True)
+
+elif page == "🔥 Hot Players":
+    from hot_players_ui import render as render_hot_players
+    render_hot_players(df_f, allow_official=source == "latest")
 
 elif page == "Scout Board":
 
