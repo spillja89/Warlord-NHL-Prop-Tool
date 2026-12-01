@@ -12,6 +12,8 @@ from datetime import date, datetime
 from zoneinfo import ZoneInfo
 import json
 import time
+import unicodedata
+import re
 from typing import Any
 
 import pandas as pd
@@ -43,6 +45,13 @@ PPP_BOOKMAKERS = ('hardrockbet', 'betmgm', 'betrivers', 'fanduel',
 PPP_MARKETS = frozenset({'player_power_play_points', 'player_power_play_points_alternate'})
 
 
+
+def _book_name(book):
+    # An unsupported foreign key must not be rescued by a generic US title.
+    key = str(book.get("key") or "").strip()
+    return preferred_book(key) if key else preferred_book(book.get("title"))
+
+
 def _recover_ppp_books(books, targeted):
     """Use the explicit-book PPP response while preserving all other markets.
 
@@ -54,14 +63,14 @@ def _recover_ppp_books(books, targeted):
     replacements = []
     returned = {}
     for book in targeted.get('bookmakers', []):
-        name = preferred_book(book.get('key')) or preferred_book(book.get('title'))
+        name = _book_name(book)
         markets = [m for m in book.get('markets', []) if m.get('key') in PPP_MARKETS]
         if name and markets:
             returned.setdefault(name, set()).update(m['key'] for m in markets)
             replacements.append({**book, 'markets': markets})
     kept = []
     for book in books:
-        name = preferred_book(book.get('key')) or preferred_book(book.get('title'))
+        name = _book_name(book)
         markets = [m for m in book.get('markets', []) if m.get('key') not in returned.get(name, set())]
         if markets:
             kept.append({**book, 'markets': markets})
@@ -81,10 +90,35 @@ TEAM_NAMES = {
     "washington capitals": "WSH", "winnipeg jets": "WPG",
 }
 
+def _team_code(name):
+    # Providers can use Montreal/Montréal and St./St. without changing teams.
+    # Exact accent/punctuation-normalized aliases only; no fuzzy team matching.
+    def normalized(value):
+        ascii_name = unicodedata.normalize("NFKD", str(value or "")).encode("ascii", "ignore").decode()
+        return " ".join(re.sub(r"[^a-z0-9 ]", " ", ascii_name.casefold()).split())
+    key = normalized(name)
+    return next((code for alias, code in TEAM_NAMES.items() if normalized(alias) == key), None)
+
+
+def _ppp_payload_count(payload):
+    return sum(1 for book in payload.get("bookmakers", [])
+               if _book_name(book)
+               for market in book.get("markets", []) if market.get("key") in PPP_MARKETS
+               for outcome in market.get("outcomes", [])
+               if (quote := _market_quote(market.get("key"), outcome)) is not None and quote[2] == 0.5)
+
+
+def _request_error(error, key):
+    # Only our sanitized provider errors reach the saved tracker/logs.
+    value = str(error).replace(key, "[redacted]") if key else str(error)
+    return value[:240]
+
+
 
 def _get(path: str, key: str, **params: Any) -> Any:
     """Retry only this GET on temporary feed/transport failures, at most three times."""
-    attempts = 3
+    attempts = max(1, min(3, int(params.pop("_attempts", 3))))
+    request_timeout = max(1, min(35, int(params.pop("_timeout", 35))))
     retryable_http = {408, 500, 502, 503, 504}
     for attempt in range(attempts):
         response = None
@@ -95,7 +129,7 @@ def _get(path: str, key: str, **params: Any) -> Any:
                     f"{BASE}/{path}",
                     params={"apiKey": key, **params},
                     headers={"Accept": "application/json"},
-                    timeout=35,
+                    timeout=request_timeout,
                 )
             except requests.RequestException:
                 # Request exceptions can contain a credential-bearing URL.
@@ -181,37 +215,81 @@ def merge_odds_api_props(
     slate_events = [e for e in events if _event_on_date(e, game_date)]
     if debug:
         print(f"[odds-api] {len(slate_events)} events on {game_date}")
-    if not slate_events:
-        return tracker
 
     quotes: dict[tuple[str, str, float], list[tuple[float, str, frozenset[str]]]] = defaultdict(list)
     points_main_quotes = defaultdict(list)
+    ppp_health = {}
     for event in slate_events:
         teams = frozenset(filter(None, (
-            TEAM_NAMES.get(str(event.get("home_team") or "").strip().casefold()),
-            TEAM_NAMES.get(str(event.get("away_team") or "").strip().casefold()),
+            _team_code(event.get("home_team")),
+            _team_code(event.get("away_team")),
         )))
         if len(teams) != 2:
             if debug:
                 print("[odds-api] skipped event with unknown team mapping")
             continue
-        payload = _get(
-            f"events/{event['id']}/odds", api_key, regions="us,us2",
-            markets=",".join(MARKETS), oddsFormat="american",
-        )
+        health = {"provider": "The Odds API", "event_id": str(event["id"]), "teams": sorted(teams),
+                  "home_name": str(event.get("home_team") or ""),
+                  "away_name": str(event.get("away_team") or ""),
+                  "checked_utc": datetime.now(ZoneInfo("UTC")).isoformat(),
+                  "regional_status": "not_checked", "targeted_status": "not_checked",
+                  "recovery_status": "not_needed", "errors": []}
+        try:
+            payload = _get(
+                f"events/{event['id']}/odds", api_key, regions="us,us2",
+                markets=",".join(MARKETS), oddsFormat="american",
+            )
+            health["regional_status"] = "ok"
+        except RuntimeError as error:
+            payload = {"bookmakers": []}
+            health["regional_status"] = "failed"
+            health["errors"].append(_request_error(error, api_key))
         books = list(payload.get("bookmakers", []))
         try:
             targeted = _get(
                 f"events/{event['id']}/odds", api_key, bookmakers=",".join(PPP_BOOKMAKERS),
                 markets="player_power_play_points,player_power_play_points_alternate",
-                oddsFormat="american",
+                oddsFormat="american", _timeout=12, _attempts=1,
             )
+            health["targeted_status"] = "ok"
             books = _recover_ppp_books(books, targeted)
-        except RuntimeError:
-            if debug:
-                print("[odds-api] targeted PPP check unavailable; using regional quotes")
+        except RuntimeError as error:
+            health["targeted_status"] = "failed"
+            health["errors"].append(_request_error(error, api_key))
+        # Isolate the PPP markets if a multi-market or explicit-book request
+        # omitted them. One bounded recovery request per FUTURE game only.
+        try:
+            starts = datetime.fromisoformat(str(event["commence_time"]).replace("Z", "+00:00"))
+            future = starts > datetime.now(ZoneInfo("UTC"))
+        except (KeyError, ValueError, TypeError):
+            future = False
+        if future and not _ppp_payload_count({"bookmakers": books}):
+            try:
+                recovery = _get(
+                    f"events/{event['id']}/odds", api_key, regions="us,us2",
+                    markets="player_power_play_points,player_power_play_points_alternate",
+                    oddsFormat="american", _timeout=12, _attempts=1,
+                )
+                health["recovery_status"] = "ok"
+                books = _recover_ppp_books(books, recovery)
+            except RuntimeError as error:
+                health["recovery_status"] = "failed"
+                health["errors"].append(_request_error(error, api_key))
+        health["PPP_over05_outcomes"] = _ppp_payload_count({"bookmakers": books})
+        health["PPP_raw_outcomes"] = sum(len(market.get("outcomes", []))
+            for book in books for market in book.get("markets", []) if market.get("key") in PPP_MARKETS)
+        health["PPP_market_keys"] = sorted({market.get("key") for book in books
+            for market in book.get("markets", []) if market.get("key") in PPP_MARKETS})
+        health["PPP_returned_books"] = sorted({
+            _book_name(book)
+            for book in books for market in book.get("markets", [])
+            if market.get("key") in PPP_MARKETS and any(
+                (q := _market_quote(market.get("key"), outcome)) is not None and q[2] == .5
+                for outcome in market.get("outcomes", []))
+        } - {""})
+        ppp_health[teams] = health
         for book in books:
-            book_name = preferred_book(book.get("key")) or preferred_book(book.get("title"))
+            book_name = _book_name(book)
             if not book_name:
                 continue
             for market in book.get("markets", []):
@@ -227,9 +305,6 @@ def merge_odds_api_props(
                         if mkt == "ATG":
                             # Most books call the ordinary 0.5 Goals line "anytime scorer".
                             quotes[(player, "Goal", line)].append((price, book_name, teams))
-    if not quotes:
-        return tracker
-
     df = tracker.copy()
     for idx, row in df.iterrows():
         player = _norm_name(row.get("Player"))
@@ -317,6 +392,34 @@ def merge_odds_api_props(
             }
             known_books.update(str(row.get(f"BDL_{market}_Book_{n}") or "").strip() for n in range(1, 5))
             df.at[idx, f"{market}_Available_Books"] = json.dumps(sorted(known_books - {"", "nan", "None"}))
+    # Report what actually happened, rather than describing every absence as
+    # a book not posting. These diagnostics contain public sports data only.
+    expected_teams = {frozenset((str(row.get("Team") or "").upper(), str(row.get("Opp") or "").upper()))
+                      for row in df.to_dict("records")}
+    for teams in expected_teams:
+        health = ppp_health.get(teams, {"provider": "The Odds API", "teams": sorted(teams), "event_id": "",
+            "status": "event_not_matched", "errors": [], "PPP_over05_outcomes": 0,
+            "PPP_returned_books": [], "matched_players": 0})
+        if teams in ppp_health:
+            matched = 0
+            for row in df.to_dict("records"):
+                if frozenset((str(row.get("Team") or "").upper(), str(row.get("Opp") or "").upper())) != teams:
+                    continue
+                entries = quotes.get((_norm_name(row.get("Player")), "PPP", .5), [])
+                matched += bool(any(t == teams for price, book, t in entries))
+            health["matched_players"] = matched
+            if matched:
+                health["status"] = "quotes_matched"
+            elif health["PPP_over05_outcomes"]:
+                health["status"] = "player_quotes_unmatched"
+            elif health["recovery_status"] == "failed" or health["targeted_status"] == "failed":
+                health["status"] = "request_incomplete"
+            else:
+                health["status"] = "no_over05_quotes_returned"
+        mask = df["Team"].astype(str).str.upper().isin(teams) & df["Opp"].astype(str).str.upper().isin(teams)
+        df.loc[mask, "PPP_Feed_Status"] = health["status"]
+        df.loc[mask, "PPP_Feed_Diagnostics"] = json.dumps(health, ensure_ascii=False)
+        print("[PPP coverage] " + json.dumps(health, ensure_ascii=True))
     return df
 
 

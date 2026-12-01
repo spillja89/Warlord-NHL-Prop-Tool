@@ -5769,8 +5769,12 @@ def build_tracker(today_local: date, debug: bool = False, api_key: str | None = 
                 debug=bool(debug),
             )
         if resolved_odds_key:
-            from odds_api_nhl import merge_odds_api_props
-            tracker = merge_odds_api_props(tracker, today_local, resolved_odds_key, debug=bool(debug))
+            # Run/Refresh reloads the engine; also refresh its odds adapter so
+            # a quote repair does not require restarting the live board.
+            from importlib import reload as _reload_odds_adapter
+            import odds_api_nhl as _odds_adapter
+            _reload_odds_adapter(_odds_adapter)
+            tracker = _odds_adapter.merge_odds_api_props(tracker, today_local, resolved_odds_key, debug=bool(debug))
         from odds_identity import withhold_ambiguous_player_odds
         tracker = withhold_ambiguous_player_odds(tracker)
         # Priced PP players outside the intent-based log pool still need pregame history.

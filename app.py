@@ -6500,6 +6500,29 @@ elif page == "Power Play":
         pp_health.append({"Feed": label, "Available players": int(available), "Total players": len(df_f)})
     with st.expander("Power Play feed coverage"):
         st.dataframe(pd.DataFrame(pp_health), width="stretch", hide_index=True)
+        if "PPP_Feed_Diagnostics" in df_f.columns:
+            quote_health = []
+            for game_name, game_rows in df_f.groupby("Game", sort=False):
+                saved = game_rows["PPP_Feed_Diagnostics"].dropna()
+                if saved.empty:
+                    continue
+                try:
+                    health = json.loads(saved.iloc[0])
+                    if not isinstance(health, dict):
+                        continue
+                    quote_health.append({"Game": game_name, "Status": health.get("status", "unknown"),
+                        "Raw PPP outcomes": health.get("PPP_raw_outcomes", 0),
+                        "Over 0.5 outcomes": health.get("PPP_over05_outcomes", 0),
+                        "Matched players": health.get("matched_players", 0),
+                        "Books": ", ".join(health.get("PPP_returned_books", [])),
+                        "Regional request": health.get("regional_status", "not checked"),
+                        "Explicit-book request": health.get("targeted_status", "not checked"),
+                        "PPP-only recovery": health.get("recovery_status", "not checked")})
+                except (TypeError, ValueError):
+                    continue
+            if quote_health:
+                st.caption("The Odds API PPP coverage · requests and player matching, separate from hockey-stat coverage")
+                st.dataframe(pd.DataFrame(quote_health), width="stretch", hide_index=True)
 
     # Aliases (engine naming -> app naming)
     alias_map = {
@@ -6577,9 +6600,11 @@ elif page == "Power Play":
             except (TypeError, ValueError):
                 continue
         if returned_books and "BetMGM" not in returned_books:
-            st.warning("BetMGM power-play quotes were not returned for this slate. A better price in the BetMGM app will not appear in the feed's best price.")
+            st.warning("No BetMGM power-play quotes are saved for the players in this view. Check Power Play feed coverage for request or matching failures. A better price in the BetMGM app will not appear in the feed's best price.")
     if ppp_quotes.empty:
-        st.info("No matching over 0.5 power-play-point prices are in this view. Check the PP2 switch or refresh after books post them.")
+        stats_count = pd.to_numeric(df_f.get("PP_TOI_per_game", pd.Series(index=df_f.index, dtype=float)), errors="coerce").notna().sum()
+        st.info(f"PP ice-time statistics are loaded for {stats_count} of {len(df_f)} players, but no matching over 0.5 PPP prices are saved in this view. "
+                "Open Power Play feed coverage to distinguish an empty provider response from a failed request or unmatched player quotes.")
     else:
         pp_display_by_team = {str(record.get("Team") or "").upper(): record
                               for record in df_f.to_dict("records")}
