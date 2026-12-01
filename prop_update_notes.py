@@ -21,8 +21,10 @@ def _entries(signature):
   out.append({'Prop':label,'Version':f'V{v}' if v else 'Tracked research','Updated':max(dates) if dates else 'Date unavailable','Update':note,'Results graded through':doc.get('full_through','—')})
  return out
 def render(st):
- st.caption('⚔️ Board display V2 · Nov27 · All prop cards require a current combined hit rate of 50% rounded (49.5% minimum). BE/ROI cannot bypass it. Move rules and records preserved.')
+ st.caption('⚔️ Board display V3 · Dec1 · Stale PPP Assist beta badges retired; player L5/L10 form shown separately from move history. The 49.5% combined-record floor and all move rules remain unchanged.')
+ st.caption('Historical move rates describe matched past selections, not tonight’s player hit probability. Player L5/L10 results are context; no recent-form gate has been added.')
  with st.expander('Version & move updates · all props',expanded=False):
+  st.caption('Dec1 display patch: the old PPP Assist overlap beta is archived after its unchanged-rule replay. Original beta records remain preserved; this does not retire PP V2/V3 moves.')
   rows=entries()
   def day(v):
    try:return date.fromisoformat(v).strftime('%b %d').replace(' 0',' ')

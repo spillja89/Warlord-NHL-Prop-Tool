@@ -1045,7 +1045,7 @@ def render_power_play_quotes_table(rows, signals_by_team, *, row_controls=None):
                 content = pk_window_cell(row,label.split()[2])
             if label == "Game":
                 content = cell(matchup_label(row.get("Game"), row.get("StartTimeUTC"), row.get("StartTimeLocal")))
-            if label == "Player" and row.get("PP Assist beta"):
+            if label == "Player" and beta_summary(row.get("PP Assist beta")):
                 beta = row["PP Assist beta"]
                 content += ('<details class="pp-assist-beta-cell pp-assist-beta-under-player"><summary>'
                             + beta_summary(beta) + '</summary>' + beta_details(beta) + '</details>')

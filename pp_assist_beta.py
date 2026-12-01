@@ -9,7 +9,9 @@ from pathlib import Path
 
 from assist_moves_current import assists_moves
 
-VERSION = "pp-assist-overlap-beta-topmove-2026-11-07-v2"
+VERSION = "pp-assist-overlap-beta-retired-2026-12-01"
+RETIRED = True
+RETIRED_ON = "2026-12-01"
 RECORD_FILE = Path(__file__).resolve().parent / "pp_assist_beta_records.json"
 
 
@@ -32,6 +34,9 @@ def assist_ppp_beta(row):
     Layer1, PP1 and the four old player checks are not added to this parent.
     Missing inputs never count as a failure/zero or create a beta qualifier.
     """
+    # Archived evidence is retained; this overlay is no longer an active signal.
+    if RETIRED:
+        return None
     if row.get("Model_Stats_Season") != "2026-2027":
         return None
     xg = _number(row.get("PP_OnIce_xG_per_game"))
@@ -87,6 +92,8 @@ def top_beta_route(data):
 
 
 def beta_summary(data):
+    if RETIRED:
+        return ""
     if not data or not data.get("routes"):
         return ""
     top = top_beta_route(data)
@@ -101,6 +108,8 @@ def beta_summary(data):
 
 
 def beta_details(data):
+    if RETIRED:
+        return ""
     if not data or not data.get("routes"):
         return ""
     entries = []

@@ -4982,7 +4982,8 @@ if source == "latest":
         st.caption("Odds check time was not recorded in this tracker. Refresh the slate for a timestamped quote snapshot.")
 
 if _card_return_status.get("through"):
-    st.caption("Move returns graded through **" + _card_return_status["through"] + "** · version baselines fixed · totals and return tiers update after grading")
+    st.caption("Move returns graded through **" + _card_return_status["through"] + "** · saved pregame records only · version baselines fixed")
+    st.warning("Known pregame capture gaps, verified Dec 1: Nov 27 (8 games), Nov 29 (MIN@CHI), Nov 30 (OTT@NSH). These missing games are excluded from move returns, not counted as losses. A grading date does not mean complete slate coverage.")
 
 if source == "latest" and "Injury_Reports_Count" in df.columns and not df.empty:
     reported = pd.to_numeric(df["Injury_Reports_Count"], errors="coerce").iloc[0]
