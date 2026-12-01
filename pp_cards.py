@@ -12,6 +12,7 @@ from pp_lower_context import VERSION as LOWER_CONTEXT_VERSION
 from special_return_monitor import pp_return_panel
 from goal_return_monitor import RETURN_CSS
 from move_return_grades import pp_move_rank, move_grade, grade_badges, GRADE_CSS
+from player_recent_form import form_summary_html, CSS as PLAYER_FORM_CSS
 from pp_card_form import ppp_l10_chart, ppp_l10_label, FORM_CSS
 from card_return_store import record_snapshot
 
@@ -286,9 +287,10 @@ def render_pp_cards(cards, portrait_uri='', form_renderer=None, row_controls=Non
             f'PP <b>{_value(quote.get("PP TOI/game"), 1)} min/game</b> · {_h(quote.get("PP unit", "Unit unknown"))}'
             f' · <b>{len(families)}</b> route {"family" if len(families) == 1 else "families"}</p>'
             f'{controls}{combo_html(move, {k:v[0] for k,v in LABELS.items()})}{optional_badges(card)}{_goalie_summary(row)}'
-            f'<p class="pp-w-l10-quick">PPP L10 <b>{_h(ppp_l10_label(row))}</b> · dated chart in Inspect</p>{pp_return_panel(move)}</div>'
+            f'{pp_return_panel(move)}</div>' 
             f'<div class="pp-w-record"><strong>{record["rate"]:.1f}%</strong>'
             f'<b>{record["hits"]}/{record["plays"]}</b><small>{_h(move.get("move_version","V1"))} TOTAL MOVE %</small></div>{image}</div>'
+            f'{form_summary_html(row.get("Form_Log"), "PPP", 0.5, row.get("Date"))}'
             f'<details class="pp-w-inspect"><summary>Inspect · PPP L10, {len(families)} distinct {"route" if len(families) == 1 else "routes"} &amp; matchup</summary>{form}'
             f'<div class="pp-w-info">Move sample book BE <b>{record["BE"]:.1f}%</b> · '
             f'<b>{record["gap"]:+.1f} points</b> historical gap<br>'
@@ -299,7 +301,7 @@ def render_pp_cards(cards, portrait_uri='', form_renderer=None, row_controls=Non
             f'PP V3 environment baseline through Nov19; research health Nov1–19 is included in that baseline. V1/V2 moves keep their own rules, records and dated provenance. {VERSION}. '
             'Historical move results are not tonight’s PPP probabilities. On-ice xG describes team chances while this player is on the ice.</div>'
             '</details></article>')
-    return '<style>' + FORM_CSS + RETURN_CSS + GRADE_CSS + '''</style><style>
+    return '<style>' + PLAYER_FORM_CSS + FORM_CSS + RETURN_CSS + GRADE_CSS + '''</style><style>
     .pp-w{container-type:inline-size;color:#eff6ff;font-family:Arial,sans-serif;background:#0d1525;border:1px solid #71649c;border-radius:14px;padding:12px}
     .pp-w *{box-sizing:border-box}.pp-w-title{color:#e6d0ff;font-size:21px;margin:4px 0 7px}.pp-w-caption{font-size:13px;color:#c8d7f1;line-height:1.5;margin-bottom:12px}
     .pp-w-card{position:relative;border:1px solid #586783;border-left:4px solid #b596ff;border-radius:9px;background:linear-gradient(115deg,#27223e,#1c293c);padding:12px;margin:9px 0;overflow:hidden}

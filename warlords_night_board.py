@@ -22,6 +22,7 @@ from sog_profiles_2026 import profile_values as sog_profile_values, display_move
 from sog_profiles_2026 import inspect_moves as sog_profile_inspect
 from player_availability import is_unavailable
 from player_form import summarize_form
+from player_recent_form import form_summary_html, CSS as PLAYER_FORM_CSS
 from goal_routes_v4 import profile_values as goal_v2_values, LABELS as GOAL_V3_LABELS
 from points05_v6 import goalie_context as points05_goalie_context, goalie_badge as points05_goalie_badge, goalie_inspect as points05_goalie_details, CSS as POINTS05_GOALIE_CSS, LABELS as POINTS05_LABELS
 from points15_research import context as points15_research_context
@@ -584,6 +585,7 @@ def rank_warlords(frame: pd.DataFrame) -> dict[str, list[dict]]:
                 "time": str(_value(row, "Time") or _value(row, "StartTimeLocal") or "").strip(),
                 "market": market, "line": line, "odds": odds, "book": book,
                 "form_log": _value(row, "Form_Log"),
+                "form_date": str(_value(row, "Date") or "")[:10],
                 "form_season": _value(row, "Form_Season"),
                 "model_prob": model_prob, "book_prob": book_prob, "price_gap": price_gap,
                 "tonight_goal_xg": _number(row.get("Tonight_Goal_xG")) if market == "Goal" else None,
@@ -683,6 +685,7 @@ def rank_priced_slate(frame: pd.DataFrame) -> dict[str, list[dict]]:
                 "time": str(_value(row, "Time") or _value(row, "StartTimeLocal") or "").strip(),
                 "market": market, "line": line, "odds": odds, "book": book,
                 "form_log": _value(row, "Form_Log"),
+                "form_date": str(_value(row, "Date") or "")[:10],
                 "form_season": _value(row, "Form_Season"),
                 "model_prob": model_prob, "book_prob": book_prob, "price_gap": price_gap,
                 "tonight_goal_xg": _number(row.get("Tonight_Goal_xG")) if market == "Goal" else None,
@@ -1735,6 +1738,7 @@ def render_warlords(boards: dict[str, list[dict]], limit: int = 5, icon_loader=N
                 {assist_return_panel(move) if role == 'Support' else ''}
                 {points_return_panel(move) if role == 'Tank' else ''}
                 {sog_return_panel(move) if role == 'Jungle' else ''}
+                {form_summary_html(card.get("form_log"), card["market"], card["line"], card.get("form_date"))}
               </div>
               {record_html}
               {_card_quick_summary(role, card)}
@@ -1938,5 +1942,5 @@ def render_warlords(boards: dict[str, list[dict]], limit: int = 5, icon_loader=N
     board_class = "wn-board" if show_hero else "wn-board wn-board--compact"
     goal_return_styles = '<style>' + GOAL_RETURN_CSS + (GOAL_V4_DISPLAY_CSS if any(item[0]=='Carry' for item in selected) else '') + '</style>' if any(item[0] in ('Carry', 'Support', 'Tank') for item in selected) else ''
     assist_goalie_styles = '<style>' + ASSIST_GOALIE_CSS + POINTS05_GOALIE_CSS + (ASSIST_V3_DISPLAY_CSS if any(item[0]=='Support' for item in selected) else '') + '</style>' if selected else ''
-    return BETA_CSS + '<style>' + GRADE_CSS + '</style>' + styles + goal_return_styles + assist_goalie_styles + f'<div class="{board_class}">' + (hero if show_hero else "") + '<div class="wn-grid">' + ''.join(lanes) + '</div></div>'
+    return BETA_CSS + '<style>' + PLAYER_FORM_CSS + GRADE_CSS + '</style>' + styles + goal_return_styles + assist_goalie_styles + f'<div class="{board_class}">' + (hero if show_hero else "") + '<div class="wn-grid">' + ''.join(lanes) + '</div></div>'
 
