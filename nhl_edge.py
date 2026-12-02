@@ -4508,6 +4508,9 @@ def build_tracker(today_local: date, debug: bool = False, api_key: str | None = 
 
     feats_df = pd.DataFrame(feats_rows)
     sk = sk.merge(feats_df, on="playerId", how="left")
+    import importlib
+    import goal_recent_form
+    importlib.reload(goal_recent_form)
     from goal_recent_form import recent_goals_from_log, recent_goal_form_by_player
     try:
         recent_goal_form = recent_goal_form_by_player(sess, season_start, today_local.isoformat())
@@ -6039,6 +6042,10 @@ def build_tracker(today_local: date, debug: bool = False, api_key: str | None = 
     tracker = attach_return_tracking(tracker)
     sess.mark('move evaluation and frozen return tags')
 
+    # Research capture only, after all existing move rules have been evaluated.
+    from individual_xg_windows import attach_capture
+    tracker = attach_capture(tracker, recent_goal_form, today_local.isoformat(), season_start)
+
     out_path = os.path.join(OUTPUT_DIR, f"tracker_{today_local.isoformat()}_{stamp}.csv")
     from slate_snapshot_store import atomic_tracker_csv
     tracker["Snapshot_Built_UTC"] = datetime.now(timezone.utc).isoformat()
@@ -6086,4 +6093,5 @@ def main() -> None:
 if __name__ == "__main__":
 
     main()
+
 

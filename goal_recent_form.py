@@ -4,6 +4,8 @@ from __future__ import annotations
 
 from collections import defaultdict
 from io import BytesIO
+from datetime import datetime, timezone
+from hashlib import sha256
 import json
 from zipfile import ZipFile
 
@@ -34,6 +36,12 @@ def recent_goal_form_by_player(session, season_start: int, slate_date: str) -> d
         with archive.open(f"{season_start}.csv") as source:
             frame = pd.read_csv(source,
                                 usecols=lambda name: name in {"playerId", "gameId", "gameDate", "situation", "I_F_goals", "I_F_xGoals", "OnIce_F_xGoals", "icetime"})
+    from individual_xg_windows import from_game_frame as capture_xg_windows
+    recent_individual_xg = capture_xg_windows(
+        frame, slate_date, season_start,
+        source_sha256=sha256(response.content).hexdigest(),
+        fetched_utc=datetime.now(timezone.utc).isoformat(),
+    )
     from pp_recent_xg import from_game_frame
     recent_pp = from_game_frame(frame, slate_date, season_start)
     frame = frame.loc[frame["situation"].eq("all")].copy()
@@ -52,4 +60,7 @@ def recent_goal_form_by_player(session, season_start: int, slate_date: str) -> d
 
     for player_id, values in recent_pp.items():
         result.setdefault(player_id, {}).update(values)
+    for player_id, values in recent_individual_xg.items():
+        result.setdefault(player_id, {}).update(values)
     return result
+
