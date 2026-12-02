@@ -4284,9 +4284,15 @@ run_now = st.sidebar.button(
     disabled=not owner_access,
 )
 
+st.sidebar.caption("PPP capture V2 · Dec 2 · new runs save hidden matching moves too.")
+
 def _run_model_cached(d: date, code_stamp: float) -> str:
     # Import + reload so Streamlit Cloud picks up new engine code
     import importlib
+    import pp_tracking
+    importlib.reload(pp_tracking)
+    if getattr(pp_tracking, 'CAPTURE_POLICY_VERSION', None) != 'pp-capture-all-matches-2026-12-02-v2':
+        raise RuntimeError('PPP capture V2 has not loaded. Reboot the Streamlit app before running again.')
     import nhl_edge
     importlib.reload(nhl_edge)
     return str(nhl_edge.build_tracker(
