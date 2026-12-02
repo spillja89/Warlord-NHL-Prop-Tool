@@ -6,6 +6,7 @@ import json, math
 import pandas as pd
 
 VERSION = 'pp-tracking-2026-11-08-v1'
+CAPTURE_POLICY_VERSION = 'pp-capture-all-matches-2026-12-02-v2'
 CAPTURED = 'PREGAME_CAPTURED'
 RECONSTRUCTED = 'RECONSTRUCTED_ASOF'
 
@@ -26,7 +27,7 @@ def _rule(move):
 
 def attach_pp_tracking(frame, *, mode=CAPTURED, evaluated_utc=None, source_sha256='', source_file=''):
     """Capture the approved rules and best exact-.5 quote; never change other moves."""
-    from pp_cards import records,rank_pp_cards,VERSION as KIT,onice_xg
+    from pp_cards import records,rank_pp_cards,fired_pp_moves,VERSION as KIT,onice_xg
     from power_play_quotes import priced_ppp_quotes
     if mode not in (CAPTURED,RECONSTRUCTED):raise ValueError('Unknown PP tracking mode')
     out=frame.copy()
@@ -52,10 +53,11 @@ def attach_pp_tracking(frame, *, mode=CAPTURED, evaluated_utc=None, source_sha25
     record_version=KIT+':'+sha256(identity.encode('utf-8')).hexdigest()[:16]
     manifest=json.dumps([dict(id=m['id'],name=m['name'],kind=m['kind'],kit_version=m.get('kit_version',KIT),record_version=record_version) for m in catalog],ensure_ascii=False,separators=(',',':'))
     eligible=out.loc[~ambiguous]
-    cards=rank_pp_cards(eligible,priced_ppp_quotes(eligible,line_filter=.5),display_filter=False)
+    quotes=priced_ppp_quotes(eligible,line_filter=.5)
+    cards=rank_pp_cards(eligible,quotes,display_filter=False)
     frozen={};leaders={}
     for card in cards:
-        row,quote=card['row'],card['quote'];tags=[]
+        row=card['row']
         from pp_v2_display import card_qualified
         from move_return_grades import pp_move_rank,move_grade
         from pp_cards import display_record
@@ -63,7 +65,16 @@ def attach_pp_tracking(frame, *, mode=CAPTURED, evaluated_utc=None, source_sha25
         if candidates:
             lead=max(candidates,key=pp_move_rank);s=display_record(lead);g=move_grade(lead)
             leaders[tuple(str(row.get(k)) for k in keys)]=dict(PP_Attack=lead['name'],PP_Attack_ID=lead['id'],PP_Attack_Hits=s['hits'],PP_Attack_Plays=s['plays'],PP_Attack_Hit_Pct=s['rate'],PP_Attack_Sample_BE=s['BE'],PP_Attack_Historical_Gap=s['gap'],PP_Attack_Tier=g['tier'] if g else '')
-        for m in card['moves']:
+    # Capture follows the approved raw matcher, not card eligibility. Keep the
+    # existing leader path above so board floors, display filters and rank stay
+    # independent of research coverage. Unpriced rows remain unpriced.
+    rows={tuple(str(row.get(k)) for k in keys):row for row in eligible.to_dict('records')}
+    for quote in quotes.to_dict('records'):
+        key=tuple(str(quote.get(k)) for k in keys)
+        row=rows.get(key)
+        if row is None or _num(quote.get('Over odds')) in (None,0):continue
+        tags=[]
+        for m in fired_pp_moves(row,quote.get('PPP line')):
             values={field:(_num(quote['PPP line']) if field=='PPP line' else onice_xg(row) if field=='PP_OnIce_xG_per_game' else _num(row.get(field))) for field,_,_ in m['entry']+m['conditions']}
             if m.get('pp_v3'):
                 from pp_v3_moves import value
@@ -82,6 +93,7 @@ def attach_pp_tracking(frame, *, mode=CAPTURED, evaluated_utc=None, source_sha25
     out['PP_Move_Kit_Version']=KIT
     out['PP_Move_Record_Version']=record_version
     out['PP_Tracking_Version']=VERSION
+    out['PP_Capture_Policy_Version']=CAPTURE_POLICY_VERSION
     out['PP_Tracking_Mode']=mode
     out['PP_Move_Catalog']=manifest
     out['PP_Tracking_Evaluated_UTC']=evaluated_utc or datetime.now(timezone.utc).isoformat()
