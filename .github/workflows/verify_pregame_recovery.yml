@@ -144,6 +144,7 @@ jobs:
                   assert same_run, 'Fresh tracker has no immutable pregame run'
               run_frame=unpack(same_run[2],same_run[0],day)
               assert len(run_frame)==same_run[1]
+              print(json.dumps(dict(storage_schema_check=True,date=str(day),snapshot_built_UTC=snapshot.built_at.isoformat(),odds_checked_UTC=snapshot.quoted_at.isoformat(),snapshot_sha256=snapshot.sha,tracker_rows=len(tracker),tracker_xg_fields=[f for f in FIELDS if f in tracker],tracker_missing_xg_fields=[f for f in FIELDS if f not in tracker],pregame_run_rows=len(run_frame),pregame_run_xg_fields=[f for f in FIELDS if f in run_frame],archive_rows=len(original),archive_xg_fields=[f for f in FIELDS if f in original],recovery_all_columns_equal=True)))
               stage="tracker xG validation"
               tracker_check=inspect_xg_capture(tracker,require_all=True)
               print(json.dumps(dict(stage=stage,tracker=tracker_check)))
