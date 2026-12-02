@@ -106,6 +106,7 @@ jobs:
                   cur.execute('SELECT sha256,row_count,payload FROM warlord_pregame_runs WHERE slate_date=%s AND model_season=%s ORDER BY captured_at', (day,season))
                   runs = cur.fetchall()
               return row, runs
+          stage="read archive"
           try:
               before, runs = read_archive()
               digest, count, payload = before
@@ -114,6 +115,7 @@ jobs:
               assert runs, 'No immutable run capture found'
               for run_digest, run_count, run_payload in runs:
                   assert len(unpack(run_payload,run_digest,day)) == run_count > 0
+              stage="temporary recovery equality"
               with tempfile.TemporaryDirectory() as temp:
                   restored = restore_day(db,day,temp)
                   assert restored['ok'] and restored['restored'] and restored['rows'] == count
@@ -123,6 +125,7 @@ jobs:
                   assert recovered.fillna('').equals(original.fillna(''))
                   second = restore_day(db,day,temp)
                   assert second == restored and path.read_bytes() == recovered_bytes
+              stage="read fresh tracker and matching run"
               # Independently inspect the fresh tracker and its matching immutable pregame run.
               import gzip, io
               from slate_snapshot_store import inspect_snapshot
@@ -141,9 +144,16 @@ jobs:
                   assert same_run, 'Fresh tracker has no immutable pregame run'
               run_frame=unpack(same_run[2],same_run[0],day)
               assert len(run_frame)==same_run[1]
+              stage="tracker xG validation"
               tracker_check=inspect_xg_capture(tracker,require_all=True)
+              print(json.dumps(dict(stage=stage,tracker=tracker_check)))
+              stage="immutable run xG validation"
               run_check=inspect_xg_capture(run_frame,require_all=True)
+              print(json.dumps(dict(stage=stage,pregame_run=run_check)))
+              stage="merged archive xG validation"
               archive_check=inspect_xg_capture(original)
+              print(json.dumps(dict(stage=stage,pregame_archive=archive_check)))
+              stage="tracker run archive field equality"
               left=tracker.set_index(['Game_ID','Player_ID']);right=original.set_index(['Game_ID','Player_ID'])
               fields=list(FIELDS)+['Fired_Moves','Move_Kit_Version','Return_Fired_Moves','PP_Fired_Moves']
               compared=0
@@ -156,11 +166,15 @@ jobs:
                       assert (pd.isna(wanted) and pd.isna(archived) or wanted==archived), field
                       compared+=1
               print(json.dumps(dict(xg_capture_verified=True,date=str(day),snapshot_built_UTC=snapshot.built_at.isoformat(),odds_checked_UTC=snapshot.quoted_at.isoformat(),snapshot_sha256=snapshot.sha,tracker=tracker_check,pregame_run=run_check,pregame_archive=archive_check,tracker_run_archive_field_comparisons=compared,old_started_games_preserved_without_backfill=True)))
+              stage="readback unchanged"
               after, after_runs = read_archive()
               assert (after[0],after[1],bytes(after[2])) == (digest,count,bytes(payload))
               assert len(after_runs) >= len(runs)
               print(json.dumps(dict(date=str(day),ok=True,rows=count,games=restored['games'],immutable_runs=len(runs),archive_sha256=digest,recovered_sha256=sha256(recovered_bytes).hexdigest(),all_columns_equal=True,repeat_restore_byte_identical=True,database_archive_unchanged=True,live_board_changed=False,move_rules_changed=False)))
           except Exception as exc:
-              raise SystemExit(f'Pregame recovery verification failed ({type(exc).__name__}); no connection details or player rows logged.') from None
+              import traceback
+              locations=[dict(file=Path(t.filename).name,line=t.lineno) for t in traceback.extract_tb(exc.__traceback__)]
+              print(json.dumps(dict(verification_failure=True,stage=stage,error_type=type(exc).__name__,locations=locations)))
+              raise SystemExit('Pregame verification failed; no connection details logged.') from None
           PY
 
