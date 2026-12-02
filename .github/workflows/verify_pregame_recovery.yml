@@ -49,6 +49,54 @@ jobs:
           year = day.year if day.month >= 7 else day.year - 1
           season = f'{year}-{year+1}'
           db = os.environ['WARLORD_LEDGER_DATABASE_URL']
+          """Read-only assertions for a downloaded/restored xG capture."""
+          import json, math
+          from decimal import Decimal
+          import pandas as pd
+          from individual_xg_windows import FIELDS, VERSION
+
+          def inspect_xg_capture(frame, *, require_all=False):
+              assert set(FIELDS).issubset(frame), 'New xG columns missing'
+              selected=frame.loc[frame.Pregame_xG_Capture_Version.eq(VERSION)].copy()
+              assert not selected.empty, 'No new-version xG captures'
+              if require_all:assert len(selected)==len(frame), 'Tracker has mixed capture versions'
+              checks=0
+              for row in selected.to_dict('records'):
+                  assert str(row['Pregame_xG_AsOf'])==str(row['Date'])
+                  raw=row['Pregame_xG_Window_Log']
+                  games=json.loads(raw) if isinstance(raw,str) and raw.strip() else []
+                  assert len(games)<=20 and len({g['id'] for g in games})==len(games)
+                  assert all(g['d']<str(row['Date']) for g in games)
+                  if games:
+                      assert str(row['Pregame_xG_SourceDate'])==games[0]['d']
+                      assert len(str(row['Pregame_xG_Source_SHA256']))==64
+                      fetched=pd.to_datetime(row['Pregame_xG_Fetched_UTC'],utc=True)
+                      built=pd.to_datetime(row['Snapshot_Built_UTC'],utc=True)
+                      assert fetched<=built
+                  for window in (10,20):
+                      used=games[:window];valid=[g['xg'] for g in used if g['xg'] is not None]
+                      status=row[f'Pregame_xG_L{window}_Status'];value=row[f'Pregame_xG_L{window}_per_game']
+                      assert int(row[f'Pregame_xG_L{window}_Games'])==len(used)
+                      assert int(row[f'Pregame_xG_L{window}_ValidGames'])==len(valid)
+                      if status=='Ready':
+                          assert len(used)==len(valid)==window
+                          expected=float(sum(Decimal(str(v)) for v in valid)/window)
+                          assert math.isclose(float(value),expected,abs_tol=0.000000501)
+                      else:assert pd.isna(value), 'Incomplete xG window has an aggregate'
+                      checks+=1
+              examples={}
+              for name in ('Artturi Lehkonen','Leon Draisaitl','Tage Thompson'):
+                  matched=selected.loc[selected.Player.eq(name)]
+                  if not matched.empty:
+                      row=matched.iloc[0]
+                      examples[name]={f'L{w}':float(row[f'Pregame_xG_L{w}_per_game']) if pd.notna(row[f'Pregame_xG_L{w}_per_game']) else None for w in (10,20)}
+              return dict(total_rows=len(frame),new_capture_rows=len(selected),window_checks=checks,
+                          ready_L10=int(selected.Pregame_xG_L10_Status.eq('Ready').sum()),
+                          ready_L20=int(selected.Pregame_xG_L20_Status.eq('Ready').sum()),
+                          L10_statuses=selected.Pregame_xG_L10_Status.value_counts().to_dict(),
+                          L20_statuses=selected.Pregame_xG_L20_Status.value_counts().to_dict(),
+                          games=sorted(selected.Game.unique().tolist()),examples=examples)
+
           def read_archive():
               with _connect(db) as conn, conn.cursor() as cur:
                   cur.execute('SELECT sha256,row_count,payload FROM warlord_pregame_slates WHERE slate_date=%s AND model_season=%s', (day,season))
@@ -75,6 +123,39 @@ jobs:
                   assert recovered.fillna('').equals(original.fillna(''))
                   second = restore_day(db,day,temp)
                   assert second == restored and path.read_bytes() == recovered_bytes
+              # Independently inspect the fresh tracker and its matching immutable pregame run.
+              import gzip, io
+              from slate_snapshot_store import inspect_snapshot
+              from individual_xg_windows import FIELDS, VERSION
+              with _connect(db) as conn, conn.cursor() as cur:
+                  cur.execute('SELECT sha256,row_count,payload FROM warlord_slate_snapshots WHERE slate_date=%s AND model_season=%s', (day,season))
+                  saved_snapshot=cur.fetchone()
+                  assert saved_snapshot, 'No saved tracker for requested day'
+                  with gzip.GzipFile(fileobj=io.BytesIO(bytes(saved_snapshot[2]))) as zipped:
+                      snapshot_bytes=zipped.read(25*1024*1024+1)
+                  snapshot=inspect_snapshot(snapshot_bytes)
+                  assert snapshot.sha==saved_snapshot[0] and snapshot.rows==saved_snapshot[1]
+                  tracker=frame_from_bytes(snapshot_bytes)
+                  cur.execute('SELECT sha256,row_count,payload FROM warlord_pregame_runs WHERE source_sha256=%s', (snapshot.sha,))
+                  same_run=cur.fetchone()
+                  assert same_run, 'Fresh tracker has no immutable pregame run'
+              run_frame=unpack(same_run[2],same_run[0],day)
+              assert len(run_frame)==same_run[1]
+              tracker_check=inspect_xg_capture(tracker,require_all=True)
+              run_check=inspect_xg_capture(run_frame,require_all=True)
+              archive_check=inspect_xg_capture(original)
+              left=tracker.set_index(['Game_ID','Player_ID']);right=original.set_index(['Game_ID','Player_ID'])
+              fields=list(FIELDS)+['Fired_Moves','Move_Kit_Version','Return_Fired_Moves','PP_Fired_Moves']
+              compared=0
+              for _,row in run_frame.iterrows():
+                  key=(row['Game_ID'],row['Player_ID'])
+                  for field in fields:
+                      if field not in tracker:continue
+                      wanted=row[field];actual=left.loc[key,field];archived=right.loc[key,field]
+                      assert (pd.isna(wanted) and pd.isna(actual) or wanted==actual), field
+                      assert (pd.isna(wanted) and pd.isna(archived) or wanted==archived), field
+                      compared+=1
+              print(json.dumps(dict(xg_capture_verified=True,date=str(day),snapshot_built_UTC=snapshot.built_at.isoformat(),odds_checked_UTC=snapshot.quoted_at.isoformat(),snapshot_sha256=snapshot.sha,tracker=tracker_check,pregame_run=run_check,pregame_archive=archive_check,tracker_run_archive_field_comparisons=compared,old_started_games_preserved_without_backfill=True)))
               after, after_runs = read_archive()
               assert (after[0],after[1],bytes(after[2])) == (digest,count,bytes(payload))
               assert len(after_runs) >= len(runs)
@@ -82,3 +163,4 @@ jobs:
           except Exception as exc:
               raise SystemExit(f'Pregame recovery verification failed ({type(exc).__name__}); no connection details or player rows logged.') from None
           PY
+
