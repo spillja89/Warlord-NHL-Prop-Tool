@@ -97,6 +97,61 @@ jobs:
                           L20_statuses=selected.Pregame_xG_L20_Status.value_counts().to_dict(),
                           games=sorted(selected.Game.unique().tolist()),examples=examples)
 
+          """Read-only verification of already-saved PPP tags, never recapture or backfill."""
+          import pandas as pd
+          from pp_tracking import CAPTURE_POLICY_VERSION, CAPTURED, frozen_pp_tags, _rule
+          from pp_cards import records, fired_pp_moves, VERSION as PP_KIT
+          from power_play_quotes import priced_ppp_quotes
+          from pp_v2_display import card_qualified
+
+          def inspect_pp_capture(frame, *, require_all=False):
+              assert 'PP_Capture_Policy_Version' in frame, 'PPP capture policy marker missing'
+              selected=frame.loc[frame.PP_Capture_Policy_Version.eq(CAPTURE_POLICY_VERSION)].copy()
+              assert not selected.empty, 'No corrected PPP captures saved'
+              if require_all:assert len(selected)==len(frame), 'Fresh tracker still has old PPP capture rows'
+              keys=['Player','Team','Game']
+              key=lambda r:tuple(str(r.get(k)) for k in keys)
+              ambiguous=selected.duplicated(keys,keep=False)
+              eligible=selected.loc[~ambiguous]
+              rows={key(r):r for r in eligible.to_dict('records')}
+              quotes=priced_ppp_quotes(eligible,line_filter=.5)
+              quotes={key(q):q for q in quotes.to_dict('records')}
+              counts=dict(rows=len(selected),priced_rows=len(quotes),tagged_rows=0,move_appearances=0,
+                          hidden_move_appearances=0,hidden_only_rows=0,ambiguous_rows=int(ambiguous.sum()))
+              examples=[]
+              rule_catalog={m['id']:m for m in records()['moves']}
+              assert len(rule_catalog)==63, 'PPP rule catalog changed unexpectedly'
+              for row in selected.to_dict('records'):
+                  k=key(row);q=quotes.get(k)
+                  matches=fired_pp_moves(rows[k],q['PPP line']) if q and k in rows else []
+                  tags=frozen_pp_tags(row)
+                  assert [m['id'] for m in matches]==[m['id'] for m in tags], 'Raw matching PPP moves missing or extra'
+                  assert row['PP_Move_Kit_Version']==PP_KIT and row['PP_Tracking_Mode']==CAPTURED
+                  evaluated=pd.to_datetime(row['PP_Tracking_Evaluated_UTC'],utc=True)
+                  quoted=pd.to_datetime(row['Odds_Checked_UTC'],utc=True)
+                  start=pd.to_datetime(row['StartTimeUTC'],utc=True)
+                  built=pd.to_datetime(row['Snapshot_Built_UTC'],utc=True)
+                  assert quoted<=evaluated<=built and evaluated<start, 'PPP capture was not pregame'
+                  for tag in tags:
+                      m=rule_catalog[tag['id']]
+                      assert tag['rule']==_rule(m) and tag['historical_record']==m['record']
+                      assert tag['kit_version']==m.get('kit_version',PP_KIT)
+                      assert tag['record_version']==row['PP_Move_Record_Version']
+                      assert tag['line']==q['PPP line']==.5
+                      assert tag['odds']==q['Over odds'] and tag['book']==q['Book']
+                      assert tag['odds_checked_utc']==str(row['Odds_Checked_UTC'])
+                  hidden=[m for m in matches if not card_qualified(m)]
+                  counts['tagged_rows']+=bool(tags)
+                  counts['move_appearances']+=len(tags)
+                  counts['hidden_move_appearances']+=len(hidden)
+                  counts['hidden_only_rows']+=bool(matches) and len(matches)==len(hidden)
+                  if hidden and len(examples)<6:
+                      examples.append(dict(player=str(row['Player']),game=str(row['Game']),saved_moves=len(tags),
+                                           hidden_moves=len(hidden),board_eligible_moves=len(matches)-len(hidden),
+                                           hidden_ids=[m['id'] for m in hidden]))
+              return dict(**counts,rule_catalog=len(rule_catalog),all_raw_matches_saved=True,
+                          exact_best_quote_parity=True,pregame_provenance=True,examples=examples)
+
           def read_archive():
               with _connect(db) as conn, conn.cursor() as cur:
                   cur.execute('SELECT sha256,row_count,payload FROM warlord_pregame_slates WHERE slate_date=%s AND model_season=%s', (day,season))
@@ -167,6 +222,23 @@ jobs:
                       assert (pd.isna(wanted) and pd.isna(archived) or wanted==archived), field
                       compared+=1
               print(json.dumps(dict(xg_capture_verified=True,date=str(day),snapshot_built_UTC=snapshot.built_at.isoformat(),odds_checked_UTC=snapshot.quoted_at.isoformat(),snapshot_sha256=snapshot.sha,tracker=tracker_check,pregame_run=run_check,pregame_archive=archive_check,tracker_run_archive_field_comparisons=compared,old_started_games_preserved_without_backfill=True)))
+              stage="PPP tracker, immutable run and merged archive validation"
+              pp_tracker=inspect_pp_capture(tracker,require_all=True)
+              pp_run=inspect_pp_capture(run_frame,require_all=True)
+              pp_archive=inspect_pp_capture(original)
+              # Compare every PPP/return capture column against the exact run and backup.
+              pp_fields=[f for f in tracker if f.startswith('PP_Tracking_') or f.startswith('PP_Move_') or f in ('PP_Fired_Moves','PP_Capture_Policy_Version','Return_Fired_Moves')]
+              compared_pp=0
+              left=tracker.set_index(['Game_ID','Player_ID'])
+              right=original.set_index(['Game_ID','Player_ID'])
+              for _,row in run_frame.iterrows():
+                  key=(row['Game_ID'],row['Player_ID'])
+                  for field in pp_fields:
+                      wanted=row[field];actual=left.loc[key,field];archived=right.loc[key,field]
+                      assert (pd.isna(wanted) and pd.isna(actual) or wanted==actual), field
+                      assert (pd.isna(wanted) and pd.isna(archived) or wanted==archived), field
+                      compared_pp+=1
+              print(json.dumps(dict(ppp_capture_verified=True,date=str(day),snapshot_built_UTC=snapshot.built_at.isoformat(),odds_checked_UTC=snapshot.quoted_at.isoformat(),snapshot_sha256=snapshot.sha,capture_policy=CAPTURE_POLICY_VERSION,tracker=pp_tracker,pregame_run=pp_run,pregame_archive=pp_archive,tracker_run_archive_field_comparisons=compared_pp,move_rules_changed=False,board_filters_changed=False,historical_records_changed=False)))
               stage="readback unchanged"
               after, after_runs = read_archive()
               assert (after[0],after[1],bytes(after[2])) == (digest,count,bytes(payload))
@@ -178,4 +250,5 @@ jobs:
               print(json.dumps(dict(verification_failure=True,stage=stage,error_type=type(exc).__name__,locations=locations)))
               raise SystemExit('Pregame verification failed; no connection details logged.') from None
           PY
+
 
