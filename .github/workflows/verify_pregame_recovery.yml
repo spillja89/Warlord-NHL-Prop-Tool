@@ -152,6 +152,32 @@ jobs:
               return dict(**counts,rule_catalog=len(rule_catalog),all_raw_matches_saved=True,
                           exact_best_quote_parity=True,pregame_provenance=True,examples=examples)
 
+          def diagnose_pp_capture(frame):
+              keys=['Player','Team','Game']
+              key=lambda row:tuple(str(row.get(k)) for k in keys)
+              eligible=frame.loc[~frame.duplicated(keys,keep=False)]
+              rows={key(row):row for row in eligible.to_dict('records')}
+              quotes={key(q):q for q in priced_ppp_quotes(eligible,line_filter=.5).to_dict('records')}
+              expected_count=saved_count=hidden_count=missing_count=extra_count=0
+              hidden_only_rows=missing_rows=0
+              examples=[]
+              for row in frame.to_dict('records'):
+                  k=key(row);q=quotes.get(k)
+                  expected=fired_pp_moves(rows[k],q['PPP line']) if q and k in rows else []
+                  saved=frozen_pp_tags(row)
+                  expected_ids={m['id'] for m in expected};saved_ids={m['id'] for m in saved}
+                  missing=expected_ids-saved_ids;extra=saved_ids-expected_ids
+                  hidden={m['id'] for m in expected if not card_qualified(m)}
+                  expected_count+=len(expected);saved_count+=len(saved)
+                  hidden_count+=len(hidden & saved_ids)
+                  missing_count+=len(missing);extra_count+=len(extra)
+                  hidden_only_rows+=bool(expected) and len(hidden)==len(expected)
+                  missing_rows+=bool(missing)
+                  if missing and len(examples)<6:
+                      examples.append(dict(player=str(row['Player']),game=str(row['Game']),missing_ids=sorted(missing),saved_ids=sorted(saved_ids),odds=q['Over odds'],book=q['Book']))
+              versions=frame.get('PP_Capture_Policy_Version',pd.Series(dtype=str)).fillna('MISSING').value_counts().to_dict()
+              return dict(rows=len(frame),priced_rows=len(quotes),expected_appearances=expected_count,saved_appearances=saved_count,hidden_saved_appearances=hidden_count,hidden_only_rows=hidden_only_rows,missing_appearances=missing_count,missing_rows=missing_rows,extra_appearances=extra_count,capture_policies=versions,missing_examples=examples)
+
           def read_archive():
               with _connect(db) as conn, conn.cursor() as cur:
                   cur.execute('SELECT sha256,row_count,payload FROM warlord_pregame_slates WHERE slate_date=%s AND model_season=%s', (day,season))
@@ -223,6 +249,7 @@ jobs:
                       compared+=1
               print(json.dumps(dict(xg_capture_verified=True,date=str(day),snapshot_built_UTC=snapshot.built_at.isoformat(),odds_checked_UTC=snapshot.quoted_at.isoformat(),snapshot_sha256=snapshot.sha,tracker=tracker_check,pregame_run=run_check,pregame_archive=archive_check,tracker_run_archive_field_comparisons=compared,old_started_games_preserved_without_backfill=True)))
               stage="PPP tracker, immutable run and merged archive validation"
+              print(json.dumps(dict(ppp_raw_diagnostic=True,tracker=diagnose_pp_capture(tracker),pregame_run=diagnose_pp_capture(run_frame),pregame_archive=diagnose_pp_capture(original))))
               pp_tracker=inspect_pp_capture(tracker,require_all=True)
               pp_run=inspect_pp_capture(run_frame,require_all=True)
               pp_archive=inspect_pp_capture(original)
