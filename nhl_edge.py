@@ -6034,8 +6034,12 @@ def build_tracker(today_local: date, debug: bool = False, api_key: str | None = 
 
     # Freeze every matching PPP rule and its exact .5 quote independently of
     # the four other prop kits. Their original Fired_Moves remain untouched.
-    from pp_tracking import attach_pp_tracking
-    tracker = attach_pp_tracking(tracker)
+    # Run / Refresh reloads the model, but Python otherwise retains an older
+    # imported capture module after a deployment. Load the published writer on
+    # every new run; never reevaluate an already-saved tracker or archive.
+    import pp_tracking
+    importlib.reload(pp_tracking)
+    tracker = pp_tracking.attach_pp_tracking(tracker)
 
     # Freeze every current card rule with its exact line and pregame price.
     from card_returns import attach_return_tracking
