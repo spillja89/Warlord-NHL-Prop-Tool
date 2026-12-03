@@ -1,49 +1,49 @@
 {
   "all_priced": {
     "dates": 60,
-    "hits": 1270,
-    "player_props": 6597,
-    "saved_live_55_45_auc": 0.5504,
+    "hits": 1271,
+    "player_props": 6598,
+    "saved_live_55_45_auc": 0.5501,
     "weights": [
       {
-        "auc": 0.5401,
+        "auc": 0.5398,
         "early_auc": 0.5169,
-        "later_auc": 0.5627,
+        "later_auc": 0.5621,
         "opponent_pk_weight": 1.0,
         "team_pp_weight": 0.0
       },
       {
-        "auc": 0.5459,
+        "auc": 0.5455,
         "early_auc": 0.5198,
-        "later_auc": 0.572,
+        "later_auc": 0.5712,
         "opponent_pk_weight": 0.75,
         "team_pp_weight": 0.25
       },
       {
-        "auc": 0.5474,
+        "auc": 0.547,
         "early_auc": 0.521,
-        "later_auc": 0.5733,
+        "later_auc": 0.5725,
         "opponent_pk_weight": 0.55,
         "team_pp_weight": 0.45
       },
       {
-        "auc": 0.5473,
+        "auc": 0.5469,
         "early_auc": 0.522,
-        "later_auc": 0.5724,
+        "later_auc": 0.5716,
         "opponent_pk_weight": 0.45,
         "team_pp_weight": 0.55
       },
       {
-        "auc": 0.5429,
+        "auc": 0.5426,
         "early_auc": 0.5217,
-        "later_auc": 0.5633,
+        "later_auc": 0.5625,
         "opponent_pk_weight": 0.25,
         "team_pp_weight": 0.75
       },
       {
-        "auc": 0.5343,
+        "auc": 0.5339,
         "early_auc": 0.5193,
-        "later_auc": 0.5485,
+        "later_auc": 0.5478,
         "opponent_pk_weight": 0.0,
         "team_pp_weight": 1.0
       }
@@ -85,49 +85,49 @@
   "graded_files": 62,
   "inferred_pp1": {
     "dates": 60,
-    "hits": 976,
-    "player_props": 3777,
-    "saved_live_55_45_auc": 0.5737,
+    "hits": 977,
+    "player_props": 3779,
+    "saved_live_55_45_auc": 0.5736,
     "weights": [
       {
-        "auc": 0.5533,
+        "auc": 0.5532,
         "early_auc": 0.5306,
-        "later_auc": 0.5741,
+        "later_auc": 0.5738,
         "opponent_pk_weight": 1.0,
         "team_pp_weight": 0.0
       },
       {
-        "auc": 0.5637,
+        "auc": 0.5635,
         "early_auc": 0.5365,
-        "later_auc": 0.589,
+        "later_auc": 0.5885,
         "opponent_pk_weight": 0.75,
         "team_pp_weight": 0.25
       },
       {
-        "auc": 0.5685,
+        "auc": 0.5682,
         "early_auc": 0.5399,
-        "later_auc": 0.5946,
+        "later_auc": 0.594,
         "opponent_pk_weight": 0.55,
         "team_pp_weight": 0.45
       },
       {
-        "auc": 0.5695,
+        "auc": 0.5692,
         "early_auc": 0.542,
-        "later_auc": 0.5952,
+        "later_auc": 0.5945,
         "opponent_pk_weight": 0.45,
         "team_pp_weight": 0.55
       },
       {
-        "auc": 0.5651,
+        "auc": 0.5648,
         "early_auc": 0.5416,
-        "later_auc": 0.5862,
+        "later_auc": 0.5855,
         "opponent_pk_weight": 0.25,
         "team_pp_weight": 0.75
       },
       {
-        "auc": 0.5538,
+        "auc": 0.5535,
         "early_auc": 0.5364,
-        "later_auc": 0.5694,
+        "later_auc": 0.5688,
         "opponent_pk_weight": 0.0,
         "team_pp_weight": 1.0
       }
