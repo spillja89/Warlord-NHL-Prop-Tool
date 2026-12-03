@@ -5,7 +5,7 @@ remain unchanged. Exact matching return identities prevent old-season fallback.
 """
 from decimal import Decimal, InvalidOperation
 
-VERSION = 'board-display-v2-2026-11-27'
+VERSION = 'board-display-v3-2026-12-03-runic-pause'
 MIN_HIT_RATE_PCT = Decimal('49.5')
 
 
@@ -39,9 +39,22 @@ def meets_floor(stats):
         return False
 
 
+def pause_reason(move):
+    """Approved display pause only; matching rules and capture remain active."""
+    if not isinstance(move, dict):
+        return ''
+    ident = move.get('id') or str(move.get('key', '')).removeprefix('PPP|')
+    if ident == 'pp-v3-ownpk96' and move.get('kit_version') == 'pp-moves-v3-2026-11-21':
+        return 'Paused Dec 3 after the fresh-results review. History and research tracking remain active.'
+    return ''
+
+
 def board_eligible(move):
     if not isinstance(move, dict):
+        return False
+    if pause_reason(move):
         return False
     if any(move.get(k) for k in ('goal_retired', 'goal_archived', 'sog_retired', 'suppress_badge')):
         return False
     return meets_floor(current_stats(move))
+

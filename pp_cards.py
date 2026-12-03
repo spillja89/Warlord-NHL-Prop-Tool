@@ -248,11 +248,15 @@ def render_pp_cards(cards, portrait_uri='', form_renderer=None, row_controls=Non
         matches = []
         nested_matches = []
         family_ids = {fired['id'] for fired in families}
+        from board_move_policy import pause_reason
         for fired in card['moves']:
+            paused = pause_reason(fired)
+            pause_label = ('<p class="pp-w-paused" title="'+_h(paused)+'"><strong>PAUSED · tracking only</strong></p>') if paused else ''
             r = display_record(fired)
             target = matches if fired['id'] in family_ids else nested_matches
             target.append(f'<section class="pp-w-move" data-move-id="{_h(fired["id"])}">'
                 f'<b>{_h(fired["name"])}</b>{grade_badges(fired)} <span>{_h(fired["kind"])}</span>'
+                f'{pause_label}'
                 f'<p><strong>{r["hits"]}/{r["plays"]} · {r["rate"]:.1f}%</strong> · '
                 f'sample book BE {r["BE"]:.1f}% · +{r["gap"]:.1f} points · '
                 f'{r["players"]} players · {r["dates"]} slate dates</p>'
@@ -322,4 +326,5 @@ def render_pp_cards(cards, portrait_uri='', form_renderer=None, row_controls=Non
     .pp-w .wn-form{margin-top:10px;font-size:13px}.pp-w .wn-form summary{cursor:pointer;color:#f0d59b}.pp-w .wn-form-tiles{display:flex;flex-wrap:wrap;gap:6px}.pp-w .wn-form-tiles>div{background:#101b2c;padding:8px;border-radius:5px;min-width:110px}.pp-w .wn-form-tiles small,.pp-w .wn-form-tiles strong{display:block}.pp-w .wn-form-meta{margin:7px 0}.pp-w .wn-form-strip{display:flex;flex-wrap:wrap;gap:4px}.pp-w .wn-form-strip>span{padding:7px;border-radius:5px}.pp-w .wn-form-strip .hit{background:#245744}.pp-w .wn-form-strip .miss{background:#663540}.pp-w .wn-form-strip b,.pp-w .wn-form-strip small{display:block;text-align:center}.pp-w .wn-form-strip small{font-size:11px;margin-top:4px}
     @container(max-width:600px){.pp-w-front{grid-template-columns:minmax(0,1fr) 75px}.pp-w-portrait{display:none}.pp-w-record strong{font-size:25px}.pp-w-heading>strong{font-size:17px}.pp-w-name small{display:inline-block;margin:4px 0}.pp-w-price{overflow-wrap:anywhere}}
     </style><section class="pp-w"><h3 class="pp-w-title">ϟ Power Play · Spellbook</h3><div class="pp-w-caption">Cards require a current combined hit rate of 50% rounded (49.5% minimum) and at least a 15-point gap between updated historical hit rate and the move’s historical average book break-even. Strongest return-ranked qualifying move leads; tonight’s posted BE stays beside the price. Inspect groups other routes and tracked lower-gap levels. Overlapping records are not additive.</div>''' + ''.join(articles) + '</section>'
+
 

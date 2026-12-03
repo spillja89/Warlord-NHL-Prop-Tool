@@ -42,9 +42,15 @@ def _rate(s):
     if not s['complete']:base+=' · partial'+(f" ({s['missing']} missing)" if s['missing'] else '')
     return base
 
+def _record(s):
+    if not s or not s['known']:return 'Unavailable'
+    shown=f"{s['hits']}/{s['known']}"
+    if not s['complete']:shown+=' · partial'+(f" ({s['missing']} missing)" if s['missing'] else '')
+    return shown
+
 def _shown(q):
     f=q['form'];r=q['row'];avg=f['L10']['average']
-    return {'Player':q['Player'],'Matchup · CT':q['matchup'],'Over line':q['line'],'Odds':f"{q['odds']:+g}",'Book':q['book'],'L5':_rate(f['L5']),'L10':_rate(f['L10']),'L20':_rate(f['L20']),'L10 average':round(avg,2),'BE %':round(q['BE'],1),'L10 − BE (pp)':round(q['L10_minus_BE'],1),'Streak':f['streak'],'Lineup':text(r.get('Lineup_Status')) or 'Not verified'}
+    return {'Player':q['Player'],'Matchup · CT':q['matchup'],'Over line':q['line'],'Odds':f"{q['odds']:+g}",'Book':q['book'],'L5':f['L5']['rate'],'L10':f['L10']['rate'],'L20':f['L20']['rate'],'Records · L5 / L10 / L20':' / '.join(_record(f[w]) for w in ('L5','L10','L20')),'L10 average':round(avg,2),'BE %':round(q['BE'],1),'L10 − BE (pp)':round(q['L10_minus_BE'],1),'Streak':f['streak'],'Lineup':text(r.get('Lineup_Status')) or 'Not verified'}
 
 def render_banner(frame):
     if frame.empty:return
@@ -68,10 +74,10 @@ def render(frame,allow_official=False):
     result=scan(records,minimum,overrides,shot_lines=shot_lines);c=result['coverage']
     st.write(f"**{len(result['hot'])} hot priced props** · {c['priced_players']} priced players scanned · {c['complete_L10_props']}/{c['priced_props']} prop histories complete")
     if fetch_status.get('requested'):st.caption(f"Official NHL supplement: {fetch_status['received']}/{fetch_status['requested']} requested histories returned. Used on this page only; model inputs and moves are unchanged.")
-    st.caption('L5/L10/L20 count this player’s results against the exact posted Over line. L10 − BE compares observed frequency with the saved price; it is not a forecast. Quotes are from the slate’s displayed odds-check time.')
+    st.caption('Click L5 %, L10 % or L20 % to sort by hit percentage; click again to reverse. Exact counts and partial-window labels are in Records. L5/L10/L20 count this player’s results against the exact posted Over line. L10 − BE compares observed frequency with the saved price; it is not a forecast. Quotes are from the slate’s displayed odds-check time.')
     if c['unresolved_props']:st.warning(f"{c['unresolved_props']} priced props have missing or fewer than10 usable prior games. They are listed below, not silently treated as cold.")
     tabs=st.tabs([f"{LABELS[m]} · {sum(q['market']==m for q in result['hot'])}" for m in MARKETS])
-    columns={'Matchup · CT':st.column_config.TextColumn('Matchup · CT',help='Opponent and scheduled start in Central time.'),'L10':st.column_config.TextColumn('L10',help='Hits in exactly10 completed prior games. Missing stats never count as misses or shrink the qualifying denominator.'),'L20':st.column_config.TextColumn('L20',help='Up to20 prior games. A shorter or incomplete window is explicitly marked partial.'),'L10 average':st.column_config.NumberColumn('L10 average',format='%.2f',help='This player’s stat per game over the same10 games.'),'BE %':st.column_config.NumberColumn('BE %',format='%.1f',help='Break-even percentage of the saved posted odds.'),'L10 − BE (pp)':st.column_config.NumberColumn('L10 − BE (pp)',format='%+.1f',help='Observed L10 hit percentage minus price break-even; not an estimated betting edge.')}
+    columns={'Matchup · CT':st.column_config.TextColumn('Matchup · CT',help='Opponent and scheduled start in Central time.'),'L5':st.column_config.NumberColumn('L5 %',format='%.1f%%',help='Observed hit percentage over up to5 prior games. Click to sort numerically. Exact counts and partial-window labels are in Records.'),'L10':st.column_config.NumberColumn('L10 %',format='%.1f%%',help='Hits in exactly10 completed prior games. Click to sort numerically; exact counts are in Records. Missing stats never count as misses or shrink the qualifying denominator.'),'L20':st.column_config.NumberColumn('L20 %',format='%.1f%%',help='Observed hit percentage over up to20 prior games. Click to sort numerically, not by the record text. Short or incomplete histories are marked partial in Records.'),'Records · L5 / L10 / L20':st.column_config.TextColumn('Records · L5 / L10 / L20',help='Exact hits/known games in L5, L10 and L20 order. Partial and missing-stat windows remain explicitly labeled; a shorter history is not a complete L20.'),'L10 average':st.column_config.NumberColumn('L10 average',format='%.2f',help='This player’s stat per game over the same10 games.'),'BE %':st.column_config.NumberColumn('BE %',format='%.1f',help='Break-even percentage of the saved posted odds.'),'L10 − BE (pp)':st.column_config.NumberColumn('L10 − BE (pp)',format='%+.1f',help='Observed L10 hit percentage minus price break-even; not an estimated betting edge.')}
     for tab,market in zip(tabs,MARKETS):
         with tab:
             rows=[_shown(q) for q in result['hot'] if q['market']==market]

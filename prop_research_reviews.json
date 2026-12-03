@@ -34,9 +34,10 @@
     },
     "Power Play .5": {
       "version": "V3",
-      "reviewed_on": "2026-12-02",
-      "results_through": "2026-12-01",
-      "scope": "Unchanged replay and single-condition comparisons; research recommendations not applied."
+      "reviewed_on": "2026-12-03",
+      "results_through": "2026-12-02",
+      "scope": "Targeted Runic Reprieve II audit only; approved pause from leads, matching rules and tracking retained.",
+      "evidence_sha256": "8c6012bb3ba7e4012c314415b3b92c87be88ad50490b00242aa0f67569a0c182"
     }
   }
 }
