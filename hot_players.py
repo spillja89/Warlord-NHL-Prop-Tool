@@ -4,7 +4,7 @@ from zoneinfo import ZoneInfo
 from fractions import Fraction
 import json,math
 
-VERSION='hot-players-2026-12-01-v1'
+VERSION='hot-players-2026-12-02-v2'
 MARKETS=('Points','Assists','PPP','Goal','SOG')
 
 def number(value):
@@ -94,9 +94,12 @@ def matchup(row):
     local=text(row.get('StartTimeLocal')) or text(row.get('Time'))
     return game+' · '+(local+('' if 'CT' in local else ' CT') if local else 'Start time unavailable')
 
-def scan(records,minimum=70,overrides=None):
+def scan(records,minimum=70,overrides=None,shot_lines=(2.5,3.5)):
     threshold=Fraction(str(minimum));assert 0<=threshold<=100
-    entries=quotes(records);hot=[];pending=[];covered=0;players=set();checked_players=set();overrides=overrides or {}
+    # Filter exact shot lines before history qualification, counts and Inspect.
+    # None is an explicit opt-in to all returned alternate lines.
+    entries=[q for q in quotes(records) if q['market']!='SOG' or shot_lines is None or q['line'] in shot_lines]
+    hot=[];pending=[];covered=0;players=set();checked_players=set();overrides=overrides or {}
     for q in entries:
         row=q['row'];key=(q['Date'],q['Player_ID'] or q['Team']+'|'+q['Player']);players.add(key)
         raw=overrides.get(key,row.get('Form_Log'));form=windows(raw,q['market'],q['line'],q['Date'])

@@ -62,7 +62,10 @@ def render(frame,allow_official=False):
         with st.spinner('Checking missing player histories…'):
             overrides,fetch_status=supplement(current)
     minimum=st.selectbox('Minimum L10 hit rate',[70,80,90,100],format_func=lambda x:f'{x}% · {x//10}/10+',key='hot_minimum')
-    result=scan(records,minimum,overrides);c=result['coverage']
+    shot_mode=st.selectbox('Shot lines',['2.5 & 3.5','2.5 only','3.5 only','All posted lines (includes alternates)'],key='hot_shot_lines_v1',help='Default: Over 2.5 and 3.5 shots. Alternate lines such as 1.5 are shown only when you select all posted lines. Hit rates and prices always use the exact displayed line.')
+    shot_lines={'2.5 & 3.5':(2.5,3.5),'2.5 only':(2.5,),'3.5 only':(3.5,),'All posted lines (includes alternates)':None}[shot_mode]
+    st.caption('Shots default to Over 2.5 / 3.5. Alternate lines are opt-in; no lower-line fallback is used.')
+    result=scan(records,minimum,overrides,shot_lines=shot_lines);c=result['coverage']
     st.write(f"**{len(result['hot'])} hot priced props** · {c['priced_players']} priced players scanned · {c['complete_L10_props']}/{c['priced_props']} prop histories complete")
     if fetch_status.get('requested'):st.caption(f"Official NHL supplement: {fetch_status['received']}/{fetch_status['requested']} requested histories returned. Used on this page only; model inputs and moves are unchanged.")
     st.caption('L5/L10/L20 count this player’s results against the exact posted Over line. L10 − BE compares observed frequency with the saved price; it is not a forecast. Quotes are from the slate’s displayed odds-check time.')
