@@ -62,6 +62,12 @@ def return_record(move):
     if row and not row.get('legacy'):
         # A record rollover must not erase already-observed recent health or
         # demote S solely because the new V2 tracking counter starts at zero.
+        # PPP post-wiring returns are forward evidence. Once available, they
+        # must drive the grade and Watch flag instead of an older research
+        # health subset already included in the baseline. Preserve the existing
+        # rollover fallback only while no new PPP plays have been graded.
+        if (move.get('pp_v2') or move.get('pp_v3')) and (_number(row.get('since_check',{}).get('plays')) or 0)>0:
+            return row
         if (market in ('Assists','Points','SOG') or move.get('pp_v2') or move.get('pp_v3') or move.get('goal_v3')) and 'health_since_check' in row:
             return {**row, 'since_check':row['health_since_check'],
                     'previous':row['health_previous'], 'health_since_from':row['health_since_from']}
