@@ -4145,7 +4145,6 @@ def show_table(df: pd.DataFrame, cols: list[str], title: str):
 inject_vengeance_css()
 render_vengeance_banner()
 from prop_update_notes import render as render_prop_update_notes
-render_prop_update_notes(st)
 
 # -------------------------
 # Data source (no more forced uploads)
@@ -4186,6 +4185,7 @@ def _refresh_card_returns():
 
 
 _card_return_status = _refresh_card_returns()
+render_prop_update_notes(st)
 
 
 @st.cache_data(ttl=300, show_spinner=False)

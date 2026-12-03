@@ -1,0 +1,42 @@
+{
+  "review_id": "2026-12-02-all-prop-profile-audit",
+  "evidence_sha256": "8b1304751340c18c10be6fcb095b8562bf210fb468de2bebed2fc635c19f3bda",
+  "props": {
+    "Goals .5": {
+      "version": "V4",
+      "reviewed_on": "2026-12-02",
+      "results_through": "2026-12-01",
+      "scope": "Unchanged replay and single-condition comparisons; research recommendations not applied."
+    },
+    "Assists .5": {
+      "version": "V3",
+      "reviewed_on": "2026-12-02",
+      "results_through": "2026-12-01",
+      "scope": "Unchanged replay and single-condition comparisons; research recommendations not applied."
+    },
+    "Points .5": {
+      "version": "V6",
+      "reviewed_on": "2026-12-02",
+      "results_through": "2026-12-01",
+      "scope": "Unchanged replay and single-condition comparisons; research recommendations not applied."
+    },
+    "Points 1.5": {
+      "version": "V5",
+      "reviewed_on": "2026-12-02",
+      "results_through": "2026-12-01",
+      "scope": "Unchanged replay and single-condition comparisons; research recommendations not applied."
+    },
+    "Shots 2.5": {
+      "version": "V3",
+      "reviewed_on": "2026-12-02",
+      "results_through": "2026-12-01",
+      "scope": "Unchanged replay and single-condition comparisons; research recommendations not applied."
+    },
+    "Power Play .5": {
+      "version": "V3",
+      "reviewed_on": "2026-12-02",
+      "results_through": "2026-12-01",
+      "scope": "Unchanged replay and single-condition comparisons; research recommendations not applied."
+    }
+  }
+}
