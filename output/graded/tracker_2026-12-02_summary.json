@@ -33,9 +33,9 @@
       "W": 30
     },
     "SOG": {
-      "L": 30,
+      "L": 29,
       "UNSET": 66,
-      "W": 27
+      "W": 28
     }
   },
   "moves": [
@@ -1673,10 +1673,10 @@
     },
     {
       "Games": 2,
-      "Hit_Pct": 0.0,
+      "Hit_Pct": 50.0,
       "Kind": "SPECIAL",
       "Kit_Version": "2026-11-04-sog25-green60-v2",
-      "Losses": 2,
+      "Losses": 1,
       "Market": "SOG",
       "Move": "Assassin\u2019s Overdrive",
       "Picks": 2,
@@ -1686,14 +1686,14 @@
       "Rule": "SOG2.5 + Matrix_SOG Green + Conf_SOG >=67 (Shot Profile v2) \u00b7 Green: original profile/Elite OR remaining shot checks + iXG% >=60 + Conf_SOG >=71 + opponent PK seconds/opportunity <=104",
       "Tracking_Mode": "PREGAME_CAPTURED",
       "Unresolved": 0,
-      "Wins": 0
+      "Wins": 1
     },
     {
       "Games": 2,
-      "Hit_Pct": 0.0,
+      "Hit_Pct": 50.0,
       "Kind": "BASE",
       "Kit_Version": "2026-11-04-sog25-green60-v2",
-      "Losses": 2,
+      "Losses": 1,
       "Market": "SOG",
       "Move": "Berserker Swipe",
       "Picks": 2,
@@ -1703,14 +1703,14 @@
       "Rule": "SOG2.5 + Matrix_SOG Green + Conf_SOG >=67 (Shot Profile v2) \u00b7 Green: original profile/Elite OR remaining shot checks + iXG% >=60",
       "Tracking_Mode": "PREGAME_CAPTURED",
       "Unresolved": 0,
-      "Wins": 0
+      "Wins": 1
     },
     {
       "Games": 2,
-      "Hit_Pct": 0.0,
+      "Hit_Pct": 50.0,
       "Kind": "HEAVY",
       "Kit_Version": "2026-11-04-sog25-green60-v2",
-      "Losses": 2,
+      "Losses": 1,
       "Market": "SOG",
       "Move": "Berserker\u2019s Rage",
       "Picks": 2,
@@ -1720,14 +1720,14 @@
       "Rule": "SOG2.5 + Matrix_SOG Green + Conf_SOG >=67 (Shot Profile v2) \u00b7 Green: original profile/Elite OR remaining shot checks + iXG% >=60 + Conf_SOG >=71",
       "Tracking_Mode": "PREGAME_CAPTURED",
       "Unresolved": 0,
-      "Wins": 0
+      "Wins": 1
     },
     {
       "Games": 2,
-      "Hit_Pct": 0.0,
+      "Hit_Pct": 50.0,
       "Kind": "BUFF",
       "Kit_Version": "2026-11-19-sog25-keepers-v3",
-      "Losses": 2,
+      "Losses": 1,
       "Market": "SOG",
       "Move": "Counterstrike I",
       "Picks": 2,
@@ -1737,14 +1737,14 @@
       "Rule": "SOG2.5 + Matrix_SOG Green + Conf_SOG >=71 (Shot Profile v2) + Player_Log_L5_TOI_per_game <= 23.6 + Player_Log_L20_TOI_sd <= 2.65 + NHL_Team_Goals_per_shot_allowed_pct >= 10.4",
       "Tracking_Mode": "PREGAME_CAPTURED",
       "Unresolved": 0,
-      "Wins": 0
+      "Wins": 1
     },
     {
       "Games": 2,
-      "Hit_Pct": 0.0,
+      "Hit_Pct": 50.0,
       "Kind": "BUFF",
       "Kit_Version": "2026-11-19-sog25-keepers-v3",
-      "Losses": 2,
+      "Losses": 1,
       "Market": "SOG",
       "Move": "Counterstrike II",
       "Picks": 2,
@@ -1754,14 +1754,14 @@
       "Rule": "SOG2.5 + Matrix_SOG Green + Conf_SOG >=71 (Shot Profile v2) + Player_Log_L5_TOI_per_game <= 23.6 + Player_Log_L20_TOI_sd <= 2.65 + NHL_Team_Goals_per_shot_allowed_pct >= 11.2",
       "Tracking_Mode": "PREGAME_CAPTURED",
       "Unresolved": 0,
-      "Wins": 0
+      "Wins": 1
     },
     {
       "Games": 2,
-      "Hit_Pct": 0.0,
+      "Hit_Pct": 50.0,
       "Kind": "SPECIAL",
       "Kit_Version": "2026-11-10-sog25-profiles-v3",
-      "Losses": 2,
+      "Losses": 1,
       "Market": "SOG",
       "Move": "Deadeye Ambush",
       "Picks": 2,
@@ -1771,14 +1771,14 @@
       "Rule": "SOG2.5 + Matrix_SOG Green + Conf_SOG >=71 (Shot Profile v2) + Player_Log_L20_S_hit_pct <= 59 + Player_Log_L5_TOI_per_game <= 24.1",
       "Tracking_Mode": "PREGAME_CAPTURED",
       "Unresolved": 0,
-      "Wins": 0
+      "Wins": 1
     },
     {
       "Games": 2,
-      "Hit_Pct": 0.0,
+      "Hit_Pct": 50.0,
       "Kind": "SPECIAL",
       "Kit_Version": "2026-11-19-sog25-keepers-v3",
-      "Losses": 2,
+      "Losses": 1,
       "Market": "SOG",
       "Move": "Deadeye Precision",
       "Picks": 2,
@@ -1788,14 +1788,14 @@
       "Rule": "SOG2.5 + Matrix_SOG Green + Conf_SOG >=71 (Shot Profile v2) + Player_Log_L5_TOI_per_game <= 23.6 + Player_Log_L20_TOI_sd <= 2.65 + i5v5_iCF60 <= 15.1",
       "Tracking_Mode": "PREGAME_CAPTURED",
       "Unresolved": 0,
-      "Wins": 0
+      "Wins": 1
     },
     {
       "Games": 2,
-      "Hit_Pct": 0.0,
+      "Hit_Pct": 50.0,
       "Kind": "SPECIAL",
       "Kit_Version": "2026-11-10-sog25-profiles-v3",
-      "Losses": 2,
+      "Losses": 1,
       "Market": "SOG",
       "Move": "Measured Shot I",
       "Picks": 2,
@@ -1805,14 +1805,14 @@
       "Rule": "SOG2.5 + Matrix_SOG Green + Conf_SOG >=71 (Shot Profile v2) + SOG_Opportunity_Base <= 2.55",
       "Tracking_Mode": "PREGAME_CAPTURED",
       "Unresolved": 0,
-      "Wins": 0
+      "Wins": 1
     },
     {
       "Games": 2,
-      "Hit_Pct": 0.0,
+      "Hit_Pct": 50.0,
       "Kind": "SPECIAL",
       "Kit_Version": "2026-11-10-sog25-profiles-v3",
-      "Losses": 2,
+      "Losses": 1,
       "Market": "SOG",
       "Move": "Measured Shot II",
       "Picks": 2,
@@ -1822,14 +1822,14 @@
       "Rule": "SOG2.5 + Matrix_SOG Green + Conf_SOG >=71 (Shot Profile v2) + Player_Log_L5_TOI_per_game <= 23.6 + SOG_Opportunity_Base <= 2.75",
       "Tracking_Mode": "PREGAME_CAPTURED",
       "Unresolved": 0,
-      "Wins": 0
+      "Wins": 1
     },
     {
       "Games": 2,
-      "Hit_Pct": 0.0,
+      "Hit_Pct": 50.0,
       "Kind": "ENV",
       "Kit_Version": "2026-11-04-sog25-green60-v2",
-      "Losses": 2,
+      "Losses": 1,
       "Market": "SOG",
       "Move": "Paralysis",
       "Picks": 2,
@@ -1839,14 +1839,14 @@
       "Rule": "SOG2.5 + Matrix_SOG Green + Conf_SOG >=67 (Shot Profile v2) \u00b7 Green: original profile/Elite OR remaining shot checks + iXG% >=60 + opponent PK seconds/opportunity <=104",
       "Tracking_Mode": "PREGAME_CAPTURED",
       "Unresolved": 0,
-      "Wins": 0
+      "Wins": 1
     },
     {
       "Games": 2,
-      "Hit_Pct": 0.0,
+      "Hit_Pct": 50.0,
       "Kind": "HEAVY",
       "Kit_Version": "2026-11-10-sog25-profiles-v3",
-      "Losses": 2,
+      "Losses": 1,
       "Market": "SOG",
       "Move": "Ranger\u2019s Focus I",
       "Picks": 2,
@@ -1856,14 +1856,14 @@
       "Rule": "SOG2.5 + Matrix_SOG Green + Conf_SOG >=71 (Shot Profile v2) + Player_Log_L5_TOI_per_game <= 23.6",
       "Tracking_Mode": "PREGAME_CAPTURED",
       "Unresolved": 0,
-      "Wins": 0
+      "Wins": 1
     },
     {
       "Games": 2,
-      "Hit_Pct": 0.0,
+      "Hit_Pct": 50.0,
       "Kind": "SPECIAL",
       "Kit_Version": "2026-11-10-sog25-profiles-v3",
-      "Losses": 2,
+      "Losses": 1,
       "Market": "SOG",
       "Move": "Ranger\u2019s Focus II",
       "Picks": 2,
@@ -1873,14 +1873,14 @@
       "Rule": "SOG2.5 + Matrix_SOG Green + Conf_SOG >=71 (Shot Profile v2) + Player_Log_L5_TOI_per_game <= 23.6 + Player_Log_L10_S_per_game <= 3.45",
       "Tracking_Mode": "PREGAME_CAPTURED",
       "Unresolved": 0,
-      "Wins": 0
+      "Wins": 1
     },
     {
       "Games": 2,
-      "Hit_Pct": 0.0,
+      "Hit_Pct": 50.0,
       "Kind": "HEAVY",
       "Kit_Version": "2026-11-19-sog25-keepers-v3",
-      "Losses": 2,
+      "Losses": 1,
       "Market": "SOG",
       "Move": "Ranger\u2019s Resolve",
       "Picks": 2,
@@ -1890,7 +1890,7 @@
       "Rule": "SOG2.5 + Matrix_SOG Green + Conf_SOG >=71 (Shot Profile v2) + Player_Log_L5_TOI_per_game <= 23.6 + Player_Log_L20_TOI_sd <= 2.65",
       "Tracking_Mode": "PREGAME_CAPTURED",
       "Unresolved": 0,
-      "Wins": 0
+      "Wins": 1
     },
     {
       "Games": 1,
