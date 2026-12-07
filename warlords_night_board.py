@@ -44,7 +44,7 @@ from points15_card_families import inspect_group as points15_inspect_group, rend
 from sog_record_display import display_stats as sog_display_stats, caption as sog_record_caption, record_for as sog_record_for
 from special_return_monitor import sog_return_panel
 from move_return_grades import grade_rank, move_grade, grade_badges, stable_identity, GRADE_CSS
-from board_move_policy import board_eligible, current_stats as board_stats
+from board_move_policy import board_eligible, current_stats as board_stats, pause_reason
 
 
 CLASSES = (
@@ -792,8 +792,9 @@ def goal_display_cards(cards: list[dict]) -> list[dict]:
                    if not move.get("matchup_buff") or move.get("goal_complete_entry") or move.get("goal_v2")]
         if not attacks:
             continue
-        eligible.append({**card, "move": goal_best_move(eligible_moves),
-                         "baseline_only": False})
+        move = goal_best_move(eligible_moves)
+        if move is not None:
+            eligible.append({**card, "move": move, "baseline_only": False})
     return sorted(eligible, key=lambda card: (
         card["move"] is not None,
         _move_rank(card["move"]) if card["move"] else (-1, -1, -1),
@@ -1592,6 +1593,8 @@ def render_warlords(boards: dict[str, list[dict]], limit: int = 5, icon_loader=N
                                          .replace("iXA%", "observed assist rank %"))
                 fired_label = ("TRACK" if fired_move.get("track") else
                                "LAB" if fired_move.get("experimental") else fired_move["kind"])
+                if role == 'Carry' and pause_reason(fired_move):
+                    fired_label = 'PAUSED · TRACKING ONLY'
                 if role == 'Jungle' and fired_move.get('sog_retired'):
                     fired_label = 'ARCHIVED · NOT A CARD SIGNAL'
                     fired_rule = 'Archived from card leads · record and original rule preserved. ' + fired_rule

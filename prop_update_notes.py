@@ -36,7 +36,7 @@ def entries():
               'Graded through':doc.get('full_through') or 'Unavailable'})
  return out
 def render(st):
- st.caption('⚔️ Board display V7 · Dec 3 · Stormbreaker’s Wrath and Runic Reprieve II paused from leads; Hot Players percentages sort numerically. Matching rules and history preserved.')
+ st.caption('⚔️ Board display V8 · Dec 7 · Astral Ambush II paused from Goals leads. Saved records and tracking are preserved.')
  st.caption('Historical move rates describe matched past selections, not tonight’s player hit probability. Player L5/L10 results are context; no recent-form gate has been added.')
  with st.expander('Version & move updates · all props',expanded=False):
   st.caption('Dec1 Hot Players: a separate observed-form watchlist across all priced players. Green, confidence, move records and the old log shortlist do not qualify or reject a player on this page. Missing current histories are checked against official NHL logs, without changing the model tracker.')
@@ -44,6 +44,7 @@ def render(st):
   st.caption('Rules last changed = when the current move version was wired. Last research review = when we last completed its audit; a review does not apply rule changes. Graded through = the latest results in the same validated records used by the cards.')
   st.caption('Dec 2: all six prop groups audited through Dec 1. Dec 3: targeted Runic Reprieve II and Stormbreaker’s Wrath reviews through Dec 2; their lead pauses are approved below. Other research recommendations remain for review.')
   st.caption('Dec 3 display patch: Stormbreaker’s Wrath and Runic Reprieve II are paused from recommendation leads and optional badges. Their rules, saved records and research tracking remain intact. Hot Players L5/L10/L20 now sort numerically; exact records remain visible.')
+  st.caption('Dec 7 display patch: Astral Ambush II is paused from Goals leads after the goal-drought review through Dec 6. Matching plays still count toward its record, and the move is marked tracking only in Inspect.')
   rows=entries()
   def day(v):
    try:return date.fromisoformat(v).strftime('%b %d').replace(' 0',' ')

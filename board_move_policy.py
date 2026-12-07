@@ -5,7 +5,7 @@ remain unchanged. Exact matching return identities prevent old-season fallback.
 """
 from decimal import Decimal, InvalidOperation
 
-VERSION = 'board-display-v4-2026-12-03-pp-pauses'
+VERSION = 'board-display-v5-2026-12-07-astral-ambush-pause'
 MIN_HIT_RATE_PCT = Decimal('49.5')
 
 
@@ -44,6 +44,8 @@ def pause_reason(move):
     if not isinstance(move, dict):
         return ''
     ident = move.get('id') or str(move.get('key', '')).removeprefix('PPP|')
+    if ident == 'goal_v3:S_rebound' and move.get('kit_version') == 'goal-2026-27-moves-v3-2026-11-23':
+        return 'Paused Dec 7 after the goal-drought review. History and research tracking remain active.'
     if ident == 'pp-stormbreakers-wrath-v1' and move.get('kit_version') == 'pp-card-kit-2026-11-07-v2':
         return 'Paused Dec 3 after the Stormbreaker fresh-results review. History and research tracking remain active.'
     if ident == 'pp-v3-ownpk96' and move.get('kit_version') == 'pp-moves-v3-2026-11-21':
