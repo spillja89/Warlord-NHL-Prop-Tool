@@ -27,18 +27,18 @@
     "2026-12-04": "72de0f866e3f7cb769808dabd44d938abc46109f51a4ca92cbec2a6e13082e38",
     "2026-12-05": "af9da36176bbfdc2854bb3169619b1d6b898316d96b74cd09fc85e9eba90893a",
     "2026-12-06": "8d98df3c03621e941502e195e00ecc40ac15ea6b98ca48d2b8c1d01926bfc8a5",
-    "2026-12-07": "fec6c876ca007f305d654c9c3b6cbf06050f544f39283908345ede0b96284b8a"
+    "2026-12-07": "14cd92b2eebcbf649733ee461f9709ad789fb4a46ae47662e3ec06f9a0144143"
   },
   "counts": {
     "seed_outcomes_checked": 591,
-    "new_memberships": 23195,
-    "unsettled_rows": 774,
+    "new_memberships": 23752,
+    "unsettled_rows": 796,
     "other_kit_tags": 71,
     "noncurrent_rows": 6
   },
-  "memberships": 61094,
+  "memberships": 61651,
   "V1_fixed": true,
   "rules_unchanged": true,
-  "generation": "4cb9bb964607c24004904483a48fd36a5fbc7437a11c4dcc5b00213c1e936f0c",
-  "generated_utc": "2026-12-08T06:55:42.733685+00:00"
+  "generation": "e36aa8a21a6755e0ed7cf97324de8d4822f2bbcaedb8505dcfc1e62625a659ca",
+  "generated_utc": "2026-12-08T13:37:11.306586+00:00"
 }
