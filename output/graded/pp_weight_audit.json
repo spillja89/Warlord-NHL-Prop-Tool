@@ -1,49 +1,49 @@
 {
   "all_priced": {
-    "dates": 64,
-    "hits": 1373,
-    "player_props": 7119,
-    "saved_live_55_45_auc": 0.553,
+    "dates": 65,
+    "hits": 1377,
+    "player_props": 7134,
+    "saved_live_55_45_auc": 0.5534,
     "weights": [
       {
-        "auc": 0.5444,
+        "auc": 0.5452,
         "early_auc": 0.5171,
-        "later_auc": 0.5697,
+        "later_auc": 0.5712,
         "opponent_pk_weight": 1.0,
         "team_pp_weight": 0.0
       },
       {
-        "auc": 0.55,
+        "auc": 0.5509,
         "early_auc": 0.5223,
-        "later_auc": 0.5763,
+        "later_auc": 0.5778,
         "opponent_pk_weight": 0.75,
         "team_pp_weight": 0.25
       },
       {
-        "auc": 0.5516,
+        "auc": 0.5524,
         "early_auc": 0.5256,
-        "later_auc": 0.5752,
+        "later_auc": 0.5768,
         "opponent_pk_weight": 0.55,
         "team_pp_weight": 0.45
       },
       {
-        "auc": 0.5509,
+        "auc": 0.5518,
         "early_auc": 0.5279,
-        "later_auc": 0.5726,
+        "later_auc": 0.5742,
         "opponent_pk_weight": 0.45,
         "team_pp_weight": 0.55
       },
       {
-        "auc": 0.5459,
+        "auc": 0.5468,
         "early_auc": 0.5288,
-        "later_auc": 0.5611,
+        "later_auc": 0.5627,
         "opponent_pk_weight": 0.25,
         "team_pp_weight": 0.75
       },
       {
-        "auc": 0.5362,
+        "auc": 0.5371,
         "early_auc": 0.5271,
-        "later_auc": 0.5445,
+        "later_auc": 0.5461,
         "opponent_pk_weight": 0.0,
         "team_pp_weight": 1.0
       }
@@ -84,58 +84,58 @@
     "2026-11-02"
   ],
   "first_date": "2026-10-02",
-  "graded_files": 66,
+  "graded_files": 67,
   "inferred_pp1": {
-    "dates": 64,
-    "hits": 1064,
-    "player_props": 4111,
-    "saved_live_55_45_auc": 0.5755,
+    "dates": 65,
+    "hits": 1068,
+    "player_props": 4120,
+    "saved_live_55_45_auc": 0.5761,
     "weights": [
       {
-        "auc": 0.5592,
+        "auc": 0.5606,
         "early_auc": 0.5293,
-        "later_auc": 0.5849,
+        "later_auc": 0.5874,
         "opponent_pk_weight": 1.0,
         "team_pp_weight": 0.0
       },
       {
-        "auc": 0.5689,
+        "auc": 0.5703,
         "early_auc": 0.5368,
-        "later_auc": 0.5964,
+        "later_auc": 0.599,
         "opponent_pk_weight": 0.75,
         "team_pp_weight": 0.25
       },
       {
-        "auc": 0.5728,
+        "auc": 0.5742,
         "early_auc": 0.5419,
-        "later_auc": 0.5985,
+        "later_auc": 0.601,
         "opponent_pk_weight": 0.55,
         "team_pp_weight": 0.45
       },
       {
-        "auc": 0.5729,
+        "auc": 0.5743,
         "early_auc": 0.545,
-        "later_auc": 0.597,
+        "later_auc": 0.5995,
         "opponent_pk_weight": 0.45,
         "team_pp_weight": 0.55
       },
       {
-        "auc": 0.5673,
+        "auc": 0.5687,
         "early_auc": 0.5453,
-        "later_auc": 0.5853,
+        "later_auc": 0.5879,
         "opponent_pk_weight": 0.25,
         "team_pp_weight": 0.75
       },
       {
-        "auc": 0.5545,
+        "auc": 0.5559,
         "early_auc": 0.5408,
-        "later_auc": 0.5661,
+        "later_auc": 0.5687,
         "opponent_pk_weight": 0.0,
         "team_pp_weight": 1.0
       }
     ]
   },
-  "last_date": "2026-12-06",
+  "last_date": "2026-12-07",
   "later_dates": [
     "2026-11-03",
     "2026-11-04",
@@ -168,7 +168,8 @@
     "2026-12-03",
     "2026-12-04",
     "2026-12-05",
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-07"
   ],
   "method_note": "Candidate weights use within-slate team percentiles; the saved live score used league percentiles. AUC is descriptive, not a betting edge. Inferred PP1 is based on saved usage, not a confirmed game-day unit. No live rating is changed.",
   "skipped_files": [

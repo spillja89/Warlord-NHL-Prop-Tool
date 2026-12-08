@@ -1,13 +1,13 @@
 {
-  "version": "goal-returns-v2-2026-11-11+graded-through-2026-12-06",
+  "version": "goal-returns-v2-2026-11-11+graded-through-2026-12-07",
   "kit": "goal-2026-27-moves-v2-2026-11-11",
   "move_version_label": "Moves V2",
   "wired_on": "2026-11-11",
   "full_from": "2026-10-13",
-  "full_through": "2026-12-06",
+  "full_through": "2026-12-07",
   "previous_through": "2026-11-10",
   "since_from": "2026-11-11",
-  "since_through": "2026-12-06",
+  "since_through": "2026-12-07",
   "units_policy": "Flat1u at actual saved pregame Goal0.5 prices; overlapping rule records are not an independent portfolio.",
   "baseline_provenance": "Approved Oct13-Nov10 current-season strictly-prior research replay. Baseline is not live sinceV2 performance.",
   "research_recent_window": [
