@@ -5,7 +5,7 @@ remain unchanged. Exact matching return identities prevent old-season fallback.
 """
 from decimal import Decimal, InvalidOperation
 
-VERSION = 'board-display-v6-2026-12-12-goals-lead-cleanup'
+VERSION = 'board-display-v7-2026-12-12-reapers-return-pause'
 MIN_HIT_RATE_PCT = Decimal('49.5')
 
 
@@ -44,6 +44,8 @@ def pause_reason(move):
     if not isinstance(move, dict):
         return ''
     ident = move.get('id') or str(move.get('key', '')).removeprefix('PPP|')
+    if ident == 'goal_v2:F' and move.get('kit_version') == 'goal-2026-27-moves-v2-2026-11-11':
+        return 'Paused Dec 12 after the Reaper’s Return shooting-percentage review. History and research tracking remain active.'
     if (ident, move.get('kit_version')) in {
         ('goal_v3:BLOOD', 'goal-2026-27-moves-v3-2026-11-23'),
         ('goal_v2:F_pp', 'goal-2026-27-moves-v2-2026-11-11'),

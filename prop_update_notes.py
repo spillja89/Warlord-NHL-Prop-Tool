@@ -36,7 +36,7 @@ def entries():
               'Graded through':doc.get('full_through') or 'Unavailable'})
  return out
 def render(st):
- st.caption('⚔️ Board display V9 · Dec 12 · Blood Frenzy, Power Surge, and Measured Siege moved to Inspect only.')
+ st.caption('⚔️ Board display V10 · Dec 12 · Reaper’s Return moved to Inspect only.')
  st.caption('Historical move rates describe matched past selections, not tonight’s player hit probability. Player L5/L10 results are context; no recent-form gate has been added.')
  with st.expander('Version & move updates · all props',expanded=False):
   st.caption('Dec1 Hot Players: a separate observed-form watchlist across all priced players. Green, confidence, move records and the old log shortlist do not qualify or reject a player on this page. Missing current histories are checked against official NHL logs, without changing the model tracker.')
@@ -46,6 +46,7 @@ def render(st):
   st.caption('Dec 3 display patch: Stormbreaker’s Wrath and Runic Reprieve II are paused from recommendation leads and optional badges. Their rules, saved records and research tracking remain intact. Hot Players L5/L10/L20 now sort numerically; exact records remain visible.')
   st.caption('Dec 7 display patch: Astral Ambush II is paused from Goals leads after the goal-drought review through Dec 6. Matching plays still count toward its record, and the move is marked tracking only in Inspect.')
   st.caption('Dec 12 display patch: Blood Frenzy, Power Surge, and Measured Siege are tracking only in Goals Inspect. Matching plays continue to count toward their records.')
+  st.caption('Dec 12 Reaper’s Return update: Reaper’s Return is tracking only in Goals Inspect. Its original rule and results continue to be tracked.')
   rows=entries()
   def day(v):
    try:return date.fromisoformat(v).strftime('%b %d').replace(' 0',' ')
