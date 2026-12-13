@@ -44,7 +44,8 @@ from points15_card_families import inspect_group as points15_inspect_group, rend
 from sog_record_display import display_stats as sog_display_stats, caption as sog_record_caption, record_for as sog_record_for
 from special_return_monitor import sog_return_panel
 from move_return_grades import grade_rank, move_grade, grade_badges, stable_identity, GRADE_CSS
-from board_move_policy import board_eligible, current_stats as board_stats, pause_reason
+from board_move_policy import board_eligible, current_record, current_stats as board_stats, pause_reason
+from card_record_versions import record_version
 
 
 CLASSES = (
@@ -1709,6 +1710,10 @@ def render_warlords(boards: dict[str, list[dict]], limit: int = 5, icon_loader=N
                 later_note = f'CURRENT REPLAY {wins}/{picks}'
             if record_label in {"V1 MOVE %","V2 MOVE %","V3 MOVE %","V4 MOVE %","V5 MOVE %","V6 MOVE %"}:
                 later_note = f'{record_label.split()[0]} MOVE {wins}/{picks}'
+            checkpoint_version = record_version(current_record(move)) if picks else ''
+            if checkpoint_version:
+                record_label = f'{checkpoint_version} COMBINED RECORD'
+                later_note = f'{checkpoint_version} COMBINED {wins}/{picks}'
             record_html = (f'<div class="wn-record"><strong>{pct:.1f}%</strong><span>{wins}/{picks}</span><em>{record_label}</em></div>'
                            if picks else '<div class="wn-record"><strong>SCOUT</strong><em>NO GOAL ATTACK</em></div>'
                            if role == "Carry" else '<div class="wn-record"><strong>BASE</strong><em>SCREEN ONLY</em></div>')

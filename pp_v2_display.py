@@ -1,6 +1,6 @@
 """Compact optional PP buffs and consistent V2 baseline/health provenance."""
 from html import escape
-from goal_return_monitor import _metric
+from goal_return_monitor import _metric, render_record_checkpoint
 
 MIN_HISTORICAL_GAP_PP=15.0
 
@@ -24,9 +24,10 @@ def goalie_summary(row):
         values.append(f'{label} <b>{v:.{digits}f}</b>' if v is not None else label+' unavailable')
     return '<p class="pp-w-goalie" style="padding:6px 8px;background:#111c2f;border:1px solid #51617b;border-radius:5px">OPP GOALIE · <b>'+escape(name)+'</b> · '+escape(status)+' · '+' · '.join(values)+'</p>'
 
-def return_panel(row,compact=True):
+def return_panel(row,compact=True,through=None):
     f,p,s=row['full'],row['previous'],row['since_check']
-    html=('<div class="wn-goal-returns"><div class="wn-gr-version">Moves V2 · wired Nov 19</div>'
+    html=render_record_checkpoint(row,compact=compact,through=through) or (
+          '<div class="wn-goal-returns"><div class="wn-gr-version">Moves V2 · wired Nov 19</div>'
           '<div class="wn-gr-box"><small>V2 BASELINE %</small>'+_metric(p)+'</div>'
           '<div class="wn-gr-box"><small>SINCE V2 CHECK %</small>'+_metric(s)+'</div>'
           '<div class="wn-gr-box"><small>TOTAL MOVE %</small>'+_metric(f)+'</div></div>')

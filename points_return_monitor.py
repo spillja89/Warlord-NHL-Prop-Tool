@@ -45,7 +45,7 @@ def return_panel(move, *, compact=True):
     result=render_return_panel(row,data,compact=compact).replace('vs V1','vs '+patch).replace('SINCE CHECK %','SINCE '+patch+' CHECK %')
     # Retain the same already-observed health window, including a losing trend.
     health={**row,'previous':row['health_previous'],'since_check':row['health_since_check']}
-    health_html=render_return_panel(health,data,compact=True)
+    health_html=render_return_panel(health,data,compact=True,use_checkpoint=False)
     marker=health_html.find('<div class="wn-gr-change ')
     if marker>=0:
         health_html=health_html[marker:].removesuffix('</div>').replace('vs V1','vs prior baseline')

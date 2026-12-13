@@ -28,10 +28,10 @@ def _panel(move,market,compact):
     if row is None:return ''
     if market=='PPP' and move.get('pp_v3'):
         from pp_v3_display import return_panel
-        return return_panel(row,compact=compact)
+        return return_panel(row,compact=compact,through=records().get('full_through'))
     if market=='PPP' and move.get('pp_v2'):
         from pp_v2_display import return_panel
-        return return_panel(row,compact=compact)
+        return return_panel(row,compact=compact,through=records().get('full_through'))
     data={**records(),**{f:row[f] for f in ('previous_through','since_from','move_version_label','wired_on')}}
     if market=='SOG' and row.get('record_patch')=='sog-v3-2026-11-19':
         from sog_record_display import return_panel as v3_panel

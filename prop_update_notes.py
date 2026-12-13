@@ -4,6 +4,7 @@ import json,re
 from html import escape
 from datetime import date
 from card_return_store import load_records,record_snapshot
+from card_record_versions import CHECKPOINT_THROUGH, prop_record_version
 ROOT=Path(__file__).resolve().parent
 FILES=('goal_return_records.json','assist_return_records.json','points_return_records.json','special_return_records.json')
 def _reviews():
@@ -29,19 +30,23 @@ def entries():
   reviewed=review.get('reviewed_on')
   try:date.fromisoformat(reviewed)
   except (ValueError,TypeError):reviewed='Not recorded'
+  through=doc.get('full_through')
+  record_version=prop_record_version(label,through)
   out.append({'Prop':label,'Version':f'V{v}' if v else 'Tracked research',
+              'Record version':record_version or '—',
+              'Record checkpoint':CHECKPOINT_THROUGH if record_version else '—',
               'Rules last changed':max(dates) if dates else 'Date unavailable',
               'Last research review':reviewed,'Research results through':review.get('results_through'),
               'Reviewed version':review.get('version'),'Research scope':review.get('scope'),'Update':note,
-              'Graded through':doc.get('full_through') or 'Unavailable'})
+              'Graded through':through or 'Unavailable'})
  return out
 def render(st):
- st.caption('⚔️ Board display V10 · Dec 12 · Reaper’s Return moved to Inspect only.')
+ st.caption('⚔️ Board display V11 · Dec 13 · Combined records lead across all props.')
  st.caption('Historical move rates describe matched past selections, not tonight’s player hit probability. Player L5/L10 results are context; no recent-form gate has been added.')
  with st.expander('Version & move updates · all props',expanded=False):
   st.caption('Dec1 Hot Players: a separate observed-form watchlist across all priced players. Green, confidence, move records and the old log shortlist do not qualify or reject a player on this page. Missing current histories are checked against official NHL logs, without changing the model tracker.')
   st.caption('Dec1 display patch: the old PPP Assist overlap beta is archived after its unchanged-rule replay. Original beta records remain preserved; this does not retire PP V2/V3 moves.')
-  st.caption('Rules last changed = when the current move version was wired. Last research review = when we last completed its audit; a review does not apply rule changes. Graded through = the latest results in the same validated records used by the cards.')
+  st.caption('The new record versions start with the verified combined totals through Dec 12. Inspect preserves the original and Since Check split. Rule dates and research review dates remain separate from grading dates.')
   st.caption('Dec 2: all six prop groups audited through Dec 1. Dec 3: targeted Runic Reprieve II and Stormbreaker’s Wrath reviews through Dec 2; their lead pauses are approved below. Other research recommendations remain for review.')
   st.caption('Dec 3 display patch: Stormbreaker’s Wrath and Runic Reprieve II are paused from recommendation leads and optional badges. Their rules, saved records and research tracking remain intact. Hot Players L5/L10/L20 now sort numerically; exact records remain visible.')
   st.caption('Dec 7 display patch: Astral Ambush II is paused from Goals leads after the goal-drought review through Dec 6. Matching plays still count toward its record, and the move is marked tracking only in Inspect.')
@@ -54,11 +59,12 @@ def render(st):
   body=''
   for r in rows:
    detail=f"Reviewed {r['Reviewed version'] or 'version not recorded'} using results through {day(r['Research results through']) or 'not recorded'}. {r['Research scope'] or 'Research review'} This date does not apply recommendations."
-   values=[r['Prop'],r['Version'],day(r['Rules last changed']),day(r['Last research review']),day(r['Graded through']),r['Update']]
-   cells=''.join('<td'+(' title="'+escape(detail,quote=True)+'"' if i==3 else '')+'>'+escape(str(value))+'</td>' for i,value in enumerate(values))
+   values=[r['Prop'],r['Record version'],day(r['Record checkpoint']),r['Version'],
+           day(r['Rules last changed']),day(r['Last research review']),day(r['Graded through']),r['Update']]
+   cells=''.join('<td'+(' title="'+escape(detail,quote=True)+'"' if i==5 else '')+'>'+escape(str(value))+'</td>' for i,value in enumerate(values))
    body+='<tr>'+cells+'</tr>'
-  st.html('<style>.wv-patch-scroll{max-width:100%;overflow-x:auto}.wv-patch-table{width:100%;min-width:900px;border-collapse:collapse;font-size:13px;line-height:1.5}.wv-patch-table th,.wv-patch-table td{padding:9px 12px;border-bottom:1px solid #8593a133;text-align:left;vertical-align:top}.wv-patch-table th{font-weight:750;white-space:nowrap}.wv-patch-table td:nth-child(-n+5){white-space:nowrap}.wv-patch-table th:nth-child(2){min-width:55px}</style><div class="wv-patch-scroll"><table class="wv-patch-table"><thead><tr><th>Prop</th><th>Version</th><th>Rules last changed</th><th>Last research review</th><th>Graded through</th><th>Move update</th></tr></thead><tbody>'+body+'</tbody></table></div>')
-  st.caption('Move versions identify approved patches. Results continue updating after grading; a grading refresh alone does not replace the move rules. Full rules and return periods remain in Inspect.')
+  st.html('<style>.wv-patch-scroll{max-width:100%;overflow-x:auto}.wv-patch-table{width:100%;min-width:1080px;border-collapse:collapse;font-size:13px;line-height:1.5}.wv-patch-table th,.wv-patch-table td{padding:9px 12px;border-bottom:1px solid #8593a133;text-align:left;vertical-align:top}.wv-patch-table th{font-weight:750;white-space:nowrap}.wv-patch-table td:nth-child(-n+7){white-space:nowrap}.wv-patch-table th:nth-child(2){min-width:55px}</style><div class="wv-patch-scroll"><table class="wv-patch-table"><thead><tr><th>Prop</th><th>Record version</th><th>Record checkpoint</th><th>Rule version</th><th>Rules last changed</th><th>Last research review</th><th>Graded through</th><th>Rule update history</th></tr></thead><tbody>'+body+'</tbody></table></div>')
+  st.caption('Combined records continue updating after grading. The rule kits and return periods are available in Inspect.')
 
 
 

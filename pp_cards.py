@@ -9,7 +9,8 @@ import math
 from move_combo import combo_html
 from pp_card_context import VERSION as CONTEXT_VERSION
 from pp_lower_context import VERSION as LOWER_CONTEXT_VERSION
-from special_return_monitor import pp_return_panel
+from special_return_monitor import pp_return_panel, record_for as tracked_return_record
+from card_record_versions import record_version
 from goal_return_monitor import RETURN_CSS
 from move_return_grades import pp_move_rank, move_grade, grade_badges, GRADE_CSS
 from player_recent_form import form_summary_html, CSS as PLAYER_FORM_CSS
@@ -239,6 +240,9 @@ def render_pp_cards(cards, portrait_uri='', form_renderer=None, row_controls=Non
         game_label=matchup_label(quote.get('Game'),row.get('StartTimeUTC'),row.get('StartTimeLocal'))
         controls=row_controls(quote) if row_controls else ''
         record = display_record(move)
+        checkpoint_version = record_version(tracked_return_record(move, 'PPP'))
+        record_label = (f'{checkpoint_version} COMBINED RECORD' if checkpoint_version
+                        else f'{move.get("move_version", "V1")} TOTAL MOVE %')
         variant, character, accent = pp_character(move)
         if character_override:character=character_override
         portrait = portrait_uri.get(variant, '') if isinstance(portrait_uri, dict) else portrait_uri
@@ -293,7 +297,7 @@ def render_pp_cards(cards, portrait_uri='', form_renderer=None, row_controls=Non
             f'{controls}{combo_html(move, {k:v[0] for k,v in LABELS.items()})}{optional_badges(card)}{_goalie_summary(row)}'
             f'{pp_return_panel(move)}</div>' 
             f'<div class="pp-w-record"><strong>{record["rate"]:.1f}%</strong>'
-            f'<b>{record["hits"]}/{record["plays"]}</b><small>{_h(move.get("move_version","V1"))} TOTAL MOVE %</small></div>{image}</div>'
+            f'<b>{record["hits"]}/{record["plays"]}</b><small>{_h(record_label)}</small></div>{image}</div>'
             f'{form_summary_html(row.get("Form_Log"), "PPP", 0.5, row.get("Date"))}'
             f'<details class="pp-w-inspect"><summary>Inspect · PPP L10, {len(families)} distinct {"route" if len(families) == 1 else "routes"} &amp; matchup</summary>{form}'
             f'<div class="pp-w-info">Move sample book BE <b>{record["BE"]:.1f}%</b> · '

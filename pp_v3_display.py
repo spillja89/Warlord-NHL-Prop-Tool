@@ -1,9 +1,10 @@
 """Compact V3 environment family display; complete source/return detail in Inspect."""
 from html import escape
-from goal_return_monitor import _metric
+from goal_return_monitor import _metric, render_record_checkpoint
 
-def return_panel(row,compact=True):
-    html=('<div class="wn-goal-returns"><div class="wn-gr-version">Moves V3 · wired Nov 21</div>'
+def return_panel(row,compact=True,through=None):
+    html=render_record_checkpoint(row,compact=compact,through=through) or (
+      '<div class="wn-goal-returns"><div class="wn-gr-version">Moves V3 · wired Nov 21</div>'
       '<div class="wn-gr-box"><small>V3 BASELINE %</small>'+_metric(row['previous'])+'</div>'
       '<div class="wn-gr-box"><small>SINCE V3 CHECK %</small>'+_metric(row['since_check'])+'</div>'
       '<div class="wn-gr-box"><small>TOTAL MOVE %</small>'+_metric(row['full'])+'</div></div>')
