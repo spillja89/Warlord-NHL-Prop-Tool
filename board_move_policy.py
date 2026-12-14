@@ -5,8 +5,14 @@ remain unchanged. Exact matching return identities prevent old-season fallback.
 """
 from decimal import Decimal, InvalidOperation
 
-VERSION = 'board-display-v7-2026-12-12-reapers-return-pause'
+VERSION = 'board-display-v12-2026-12-14-assist-points-lead-pause'
 MIN_HIT_RATE_PCT = Decimal('49.5')
+INSPECT_ONLY = {
+    ('Assists', 'assist-2026-27-moves-v3-2026-11-24', 'assist-v3-g-p1-1-p5-3'),
+    ('Assists', 'assist-2026-27-moves-v3-2026-11-24', 'assist-v3-g-p1-1-p1-1'),
+    ('Points', 'points-2026-27-current-2026-11-05-v1', 'final_90-01'),
+    ('Points', 'points05-v6-2026-11-18', 'hit1'),
+}
 
 
 def current_record(move):
@@ -43,6 +49,9 @@ def pause_reason(move):
     """Approved display pause only; matching rules and capture remain active."""
     if not isinstance(move, dict):
         return ''
+    identity = (move.get('market'), move.get('kit_version'), move.get('move_id') or move.get('id'))
+    if identity in INSPECT_ONLY:
+        return 'Paused Dec 14 after the recent-return review. Matching plays and returns are still tracked.'
     ident = move.get('id') or str(move.get('key', '')).removeprefix('PPP|')
     if ident == 'goal_v2:F' and move.get('kit_version') == 'goal-2026-27-moves-v2-2026-11-11':
         return 'Paused Dec 12 after the Reaper’s Return shooting-percentage review. History and research tracking remain active.'

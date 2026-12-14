@@ -1594,13 +1594,13 @@ def render_warlords(boards: dict[str, list[dict]], limit: int = 5, icon_loader=N
                                          .replace("iXA%", "observed assist rank %"))
                 fired_label = ("TRACK" if fired_move.get("track") else
                                "LAB" if fired_move.get("experimental") else fired_move["kind"])
-                if role == 'Carry' and pause_reason(fired_move):
-                    fired_label = 'PAUSED · TRACKING ONLY'
                 if role == 'Jungle' and fired_move.get('sog_retired'):
                     fired_label = 'ARCHIVED · NOT A CARD SIGNAL'
                     fired_rule = 'Archived from card leads · record and original rule preserved. ' + fired_rule
                 if role == "Support" and not fired_move.get("track"):
                     fired_label = assist_display_tier(fired_move)["label"]
+                if pause_reason(fired_move):
+                    fired_label = 'PAUSED · TRACKING ONLY'
                 later_text = (f"Mar 15+ {fired_late_wins}/{fired_late_picks} · {fired_late_pct:.1f}%"
                               if fired_late_picks else "2026–27 regular season"
                               if fired_move.get("sample_season") == "2026-27" else "No separate later sample")

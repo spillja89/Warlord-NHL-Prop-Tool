@@ -41,7 +41,7 @@ def entries():
               'Graded through':through or 'Unavailable'})
  return out
 def render(st):
- st.caption('⚔️ Board display V11 · Dec 13 · Combined records lead across all props.')
+ st.caption('⚔️ Board display V12 · Dec 14 · Four Assists and Points moves moved to Inspect after the recent-return review.')
  st.caption('Historical move rates describe matched past selections, not tonight’s player hit probability. Player L5/L10 results are context; no recent-form gate has been added.')
  with st.expander('Version & move updates · all props',expanded=False):
   st.caption('Dec1 Hot Players: a separate observed-form watchlist across all priced players. Green, confidence, move records and the old log shortlist do not qualify or reject a player on this page. Missing current histories are checked against official NHL logs, without changing the model tracker.')
@@ -52,6 +52,7 @@ def render(st):
   st.caption('Dec 7 display patch: Astral Ambush II is paused from Goals leads after the goal-drought review through Dec 6. Matching plays still count toward its record, and the move is marked tracking only in Inspect.')
   st.caption('Dec 12 display patch: Blood Frenzy, Power Surge, and Measured Siege are tracking only in Goals Inspect. Matching plays continue to count toward their records.')
   st.caption('Dec 12 Reaper’s Return update: Reaper’s Return is tracking only in Goals Inspect. Its original rule and results continue to be tracked.')
+  st.caption('Dec 14 display patch: Moonlit Invocation, Oracle’s Refrain III, Echo Stomp · PP Crossfire, and Iron Vanguard · Last Stand are tracking only in Inspect. The strongest remaining eligible move leads each card.')
   rows=entries()
   def day(v):
    try:return date.fromisoformat(v).strftime('%b %d').replace(' 0',' ')
