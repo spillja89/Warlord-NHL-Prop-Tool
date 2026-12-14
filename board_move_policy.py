@@ -5,11 +5,20 @@ remain unchanged. Exact matching return identities prevent old-season fallback.
 """
 from decimal import Decimal, InvalidOperation
 
-VERSION = 'board-display-v12-2026-12-14-assist-points-lead-pause'
+VERSION = 'board-display-v13-2026-12-14-all-prop-lead-review'
 MIN_HIT_RATE_PCT = Decimal('49.5')
 INSPECT_ONLY = {
     ('Assists', 'assist-2026-27-moves-v3-2026-11-24', 'assist-v3-g-p1-1-p5-3'),
     ('Assists', 'assist-2026-27-moves-v3-2026-11-24', 'assist-v3-g-p1-1-p1-1'),
+    ('Assists', 'assist-2026-27-moves-v3-2026-11-24', 'assist-v3-a1-p4-2'),
+    ('Assists', 'assist-2026-27-additive-2026-11-03-v1', 'assist-nov03-oracle-s-guidance'),
+    ('Assists', 'assist-2026-27-moves-v3-2026-11-24', 'assist-v3-b1'),
+    ('Assists', 'assist-2026-27-additions-v2-2026-11-15', 'assist-v2-f3'),
+    ('Assists', 'assist-2026-27-pp-crits-v1', 'Staff (Green Stance)'),
+    ('Assists', 'assist-2026-27-additions-v2-2026-11-15', 'assist-v2-f2'),
+    ('Assists', 'assist-2026-27-additive-2026-11-03-v1', 'assist-nov03-staff-of-insight'),
+    ('Assists', 'assist-2026-27-additions-v2-2026-11-15', 'assist-v2-f1'),
+    ('Assists', 'assist-2026-27-moves-v3-2026-11-24', 'assist-v3-g'),
     ('Points', 'points-2026-27-current-2026-11-05-v1', 'final_90-01'),
     ('Points', 'points05-v6-2026-11-18', 'hit1'),
 }
@@ -49,7 +58,12 @@ def pause_reason(move):
     """Approved display pause only; matching rules and capture remain active."""
     if not isinstance(move, dict):
         return ''
-    identity = (move.get('market'), move.get('kit_version'), move.get('move_id') or move.get('id'))
+    market = move.get('market')
+    kit = move.get('kit_version')
+    move_id = move.get('move_id') or move.get('id')
+    if not move_id and market == 'Assists' and kit == 'assist-2026-27-pp-crits-v1':
+        move_id = move.get('name')
+    identity = (market, kit, move_id)
     if identity in INSPECT_ONLY:
         return 'Paused Dec 14 after the recent-return review. Matching plays and returns are still tracked.'
     ident = move.get('id') or str(move.get('key', '')).removeprefix('PPP|')

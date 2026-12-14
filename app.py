@@ -933,6 +933,23 @@ def _render_class_shortlist(frame: pd.DataFrame, role: str,
         st.caption("Tonight research projections appear beneath book break-even on cards after a fresh run. They use a separate matchup adjustment, do not change moves or ranks, and need forward grading before they can be treated as betting probabilities.")
     else:
         st.caption("No player clears both the current baseline and a tested move at 50%+ on this slate.")
+    if role == "Support" and watch:
+        from assist_return_monitor import return_panel
+        from board_move_policy import pause_reason
+        from goal_return_monitor import RETURN_CSS
+
+        paused = []
+        for card in watch:
+            entries = [
+                f'<details><summary>{escape(move["name"])} · Tracking only</summary>'
+                f'<p>{escape(move["rule"])}</p>{return_panel(move, compact=False)}</details>'
+                for move in card["inspect_moves"] if pause_reason(move)
+            ]
+            if entries:
+                paused.append(f'<h4>{escape(card["player"])} · {escape(card["game"])}</h4>' + ''.join(entries))
+        if paused:
+            with st.expander("Inspect paused Assist moves"):
+                st.html(f'<style>{RETURN_CSS}</style>' + ''.join(paused))
     st.caption("Book break-even % comes from posted odds; move percentages describe past results for that rule, not a forecast.")
     if role == "Jungle" and position_data:
         st.caption(f"Position matchup: [Shot Propz]({POSITION_SOG_URL}) current-season YTD shots allowed per game to that position; #1 allows the most. Updated {position_data['updated']}. Descriptive context only; it does not change moves or ranking.")
