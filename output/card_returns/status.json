@@ -1,7 +1,7 @@
 {
   "version": "card-return-tracking-2026-11-10-v1",
   "seed_version": "card-return-seed-2026-11-08-v1-sog-v2-added-2026-11-10-goals-v2-2026-11-11-points15-v2-2026-11-14-assist-v2-2026-11-15-assist-all-v2-baseline-2026-11-15-points15-iron-cadence-v3-2026-11-17-points15-backbone-v4-2026-11-18-points-v5-baseline-2026-11-18-points05-v6-2026-11-18-pp-v2-2026-11-19-sog-v3-2026-11-19-pp-v3-2026-11-21+goal-v3-2026-11-23-assist-v3-2026-11-24-goal-v4-buffs-2026-11-25",
-  "through": "2026-12-13",
+  "through": "2026-12-14",
   "source_files": {
     "2026-11-11": "98a20468268ef10f34cb1fe570e318c6980c32fb42cc7291f96597fec7eee555",
     "2026-11-12": "1b9dc353de2948627c7f2abf7160dc3c75a22b010aa26bb7d45764527834c31e",
@@ -32,19 +32,20 @@
     "2026-12-09": "5cd1004ef14d7f32b8988c61c3b0c480bfafe0941f979179964207d228843c83",
     "2026-12-10": "3dd8d0612771a3f98b8bd3ce3d7296e7d787942d7cf27945ad21e224ef1c9a7e",
     "2026-12-11": "0fb93d4f324e80e9c7aba278cd8515fdb90bb52ad85a22b63f8f5a207afd7c77",
-    "2026-12-12": "f428430ae4802d2f735d01142c76d66fd298b060f93f658ba642d5e01c3242b3",
-    "2026-12-13": "cc6bc60a53f475504175ea2e79f8910768e71af3e895d534c783769a86b697ae"
+    "2026-12-12": "94bf8f142e9bc48da6cef25e2dcd1770800b4fba077fc77494b3eed925be45d5",
+    "2026-12-13": "ee1224238286608d020d967602ccd9d40cd46f75ff977977b923e61113c9ff9a",
+    "2026-12-14": "ed05b504324d244ba6912eaf49857a5b216bd3df8163b55ed8ffb9c2d5f3ca8e"
   },
   "counts": {
     "seed_outcomes_checked": 591,
-    "new_memberships": 33364,
-    "unsettled_rows": 1023,
+    "new_memberships": 34334,
+    "unsettled_rows": 1045,
     "other_kit_tags": 71,
     "noncurrent_rows": 9
   },
-  "memberships": 71263,
+  "memberships": 72233,
   "V1_fixed": true,
   "rules_unchanged": true,
-  "generation": "42b4b9ebc937b92d38913a6548f95ea76ae7127bafff2981bc85f7b7a808065a",
-  "generated_utc": "2026-12-14T09:11:37.938141+00:00"
+  "generation": "2d3e23d076f0021b34b0621341070e86c2b464f9a0cfb26c52ea586dd9e507ad",
+  "generated_utc": "2026-12-15T08:44:24.217530+00:00"
 }
