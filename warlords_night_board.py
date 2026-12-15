@@ -1015,7 +1015,7 @@ def render_power_play_quotes_table(rows, signals_by_team, *, row_controls=None):
         ("Team PP matchup signals", None, None),
         ("Player signals", "PP research signals", cell),
         ("PP unit", "PP unit", cell),
-        ("PP min/g", "Current PP min/game", decimal),
+        ("PP min/g", "PP TOI/game", decimal),
         ("Team PP time %", "Team PP time share %", decimal),
         ("Player PP iXG/g", "PP shooter xG/game", lambda value: decimal(value, 3)),
         ("PPP L5", "Current PPP L5", cell),

@@ -6802,7 +6802,7 @@ elif page == "Power Play":
         display_quotes = pp_view[["PP rank", "Player", "PP on-ice xG/game", "PP on-ice xG/game L5", "PP on-ice xG/game L10",
                                   "PP matchup stack",
                                   "Best feed price", "Game", "Opp PK %", "Opp PK xGA/60 now", "PP unit",
-                                  "Current PP min/game", "PP research signals",
+                                  "PP TOI/game", "PP research signals",
                                   "Team PP xGF/60 now",
                                   "Opp PK time/game", "Opp PK sec/opportunity",
                                   "PP boost", "Current PPP L5",
@@ -6818,7 +6818,7 @@ elif page == "Power Play":
                                       "Opp PK xGA/60 now": "Opp PK xGA/60",
                                       "Current PPP L5": "PPP L5",
                                       "PPP drought (games)": "PPP drought",
-                                      "Current PP min/game": "PP min/game",
+                                      "PP TOI/game": "PP min/game",
                                       "Team PP time share %": "Team PP time %",
                                       "PP boost": "Boost",
                                   })
@@ -6901,10 +6901,13 @@ elif page == "Power Play":
             "team_research_tier": selected["PP tier"],
             "team_research_signals": pp_signals_by_team.get(str(selected["Team"]).upper(), []),
         }))
-        usage_note = (f'{selected["Current PP min/game"]:.1f} PP min/game this season '
-                      f'({int(selected["Current PP games"])} games)'
-                      if pd.notna(selected["Current PP min/game"]) else
-                      'Current-season PP minutes unavailable')
+        if pd.notna(selected["Current PP min/game"]):
+            usage_note = (f'{selected["Current PP min/game"]:.1f} PP min/game this season '
+                          f'({int(selected["Current PP games"])} games)')
+        elif pd.notna(selected["PP TOI/game"]):
+            usage_note = f'{selected["PP TOI/game"]:.1f} PP min/game this season (saved slate)'
+        else:
+            usage_note = "Current-season PP minutes unavailable"
         share_note = (f'{selected["Team PP time share %"]:.1f}% of team PP time (season-average estimate)'
                       if pd.notna(selected["Team PP time share %"]) else
                       'Team PP time share unavailable')
