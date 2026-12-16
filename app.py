@@ -5503,6 +5503,32 @@ elif page == "🔥 Hot Players":
     render_hot_players(df_f, allow_official=source == "latest")
 
 elif page == "Scout Board":
+    from board_move_policy import SCOUT_REVIEW_REASON, pause_reason
+    from points_return_monitor import return_panel as points_scout_return_panel
+    from special_return_monitor import sog_return_panel as shots_scout_return_panel
+    from goal_return_monitor import RETURN_CSS
+
+    reviewed_scout_cards = [
+        card for cards in rank_priced_slate(df_f).values() for card in cards
+        if card.get("move_block_reason") == SCOUT_REVIEW_REASON
+    ]
+    if reviewed_scout_cards:
+        st.subheader("Scout only · reviewed moves")
+        scout_columns = ["Player", "Team", "Game", "Line", "Over odds", "Book", "Book break-even %"]
+        st.dataframe(_priced_pool_table(reviewed_scout_cards)[scout_columns], hide_index=True, width="stretch")
+        record_panels = {"Points": points_scout_return_panel, "SOG": shots_scout_return_panel}
+        from assist_return_monitor import return_panel as assists_scout_return_panel
+        record_panels["Assists"] = assists_scout_return_panel
+        for card in reviewed_scout_cards:
+            panel = record_panels[card["market"]]
+            entries = [
+                f'<details><summary>{escape(move["name"])} · Tracking only</summary>'
+                f'<p>{escape(move["rule"])}</p>{panel(move, compact=False)}</details>'
+                for move in card["inspect_moves"] if pause_reason(move)
+            ]
+            if entries:
+                with st.expander(f'Inspect · {card["player"]} · {card["market"]} {card["line"]:g}'):
+                    st.html(f'<style>{RETURN_CSS}</style>' + ''.join(entries))
 
     with st.expander("Slate feed health and unpriced Green players", expanded=False):
         health = []

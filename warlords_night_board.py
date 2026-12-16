@@ -44,7 +44,8 @@ from points15_card_families import inspect_group as points15_inspect_group, rend
 from sog_record_display import display_stats as sog_display_stats, caption as sog_record_caption, record_for as sog_record_for
 from special_return_monitor import sog_return_panel
 from move_return_grades import grade_rank, move_grade, grade_badges, stable_identity, GRADE_CSS
-from board_move_policy import board_eligible, current_record, current_stats as board_stats, pause_reason
+from board_move_policy import (board_eligible, current_record, current_stats as board_stats,
+                               pause_reason, reviewed_fallback, SCOUT_REVIEW_REASON)
 from card_record_versions import record_version
 
 
@@ -667,6 +668,12 @@ def rank_priced_slate(frame: pd.DataFrame) -> dict[str, list[dict]]:
             best = (goal_best_move(moves) if market == 'Goal' else max(attacks or moves, key=_move_rank)) if moves else None
             baseline = None if watch else _baseline_rule(row, market, line)
             current_points_tier = points_current_tier(row, line, baseline) if market == "Points" else None
+            reviewed, replacement = reviewed_fallback(best, tracked_moves, _move_rank)
+            if reviewed:
+                best = replacement
+                moves = [replacement] if replacement else []
+                if market == "Points":
+                    current_points_tier = replacement
             confidence = _number(row.get(f"Conf_{market}"))
             matrix = str(_value(row, f"Matrix_{market}") or "Unknown").strip()
             move_block_reason = ("No current-season Goal attack fired"
@@ -677,6 +684,8 @@ def rank_priced_slate(frame: pd.DataFrame) -> dict[str, list[dict]]:
                 move_threshold = 80 if line == 0.5 else 75
                 if move_confidence < move_threshold:
                     move_block_reason = f"Frozen move score below {move_threshold}"
+            if reviewed and not best:
+                move_block_reason = SCOUT_REVIEW_REASON
             candidate = {
                 "player": player, "team": team,
                 "talent_tier": str(_value(row, "Talent_Tier") or "NONE").strip().upper(),
