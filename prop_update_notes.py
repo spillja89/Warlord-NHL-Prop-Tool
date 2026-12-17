@@ -41,7 +41,7 @@ def entries():
               'Graded through':through or 'Unavailable'})
  return out
 def render(st):
- st.caption('⚔️ Board display V14 · Dec 16 · Points .5, Assists .5 and Shots 2.5 lead review through Dec 15.')
+ st.caption('⚔️ Board display V15 · Dec 16 · Goals cards show a research watch for a recent drop in individual xG.')
  st.caption('Historical move rates describe matched past selections, not tonight’s player hit probability. Player L5/L10 results are context; no recent-form gate has been added.')
  with st.expander('Version & move updates · all props',expanded=False):
   st.caption('Dec1 Hot Players: a separate observed-form watchlist across all priced players. Green, confidence, move records and the old log shortlist do not qualify or reject a player on this page. Missing current histories are checked against official NHL logs, without changing the model tracker.')
@@ -56,6 +56,7 @@ def render(st):
   st.caption('Dec 14 lead review: Runic Stillwater, Oracle’s Guidance, Countermarch · I, and Runebinder’s Dominion are tracking only in Inspect. The strongest remaining eligible move leads each card.')
   st.caption('Five Assist fallbacks also lost money both since their original check and Dec 1–13. Staff (Green Stance), Staff of Insight, Runebinder’s Aegis, Runebinder’s Cadence, and Oracle’s Refrain are tracking only in Inspect.')
   st.caption('Dec 16 display patch: Power Channel, Controlled Finish, Counterspell Echo II and Penalty Snare are tracking only in Inspect. War Hammer · PP scoring is research only. Reviewed fallbacks use Echo Stomp · Zone Control, Stormkeeper’s Ascendance or Scout. Measured Might and Runewarden I are still under review.')
+  st.caption('Dec 16 V15 display patch: Goals .5 Green 94+ cards flag a drop of 0.10 or more in average expected goals per game over the last five games compared with the previous five. The flag is research context only.')
   rows=entries()
   def day(v):
    try:return date.fromisoformat(v).strftime('%b %d').replace(' 0',' ')

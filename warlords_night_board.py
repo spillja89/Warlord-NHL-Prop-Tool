@@ -6,6 +6,8 @@ import math
 import re
 import base64
 import hashlib
+import json
+from decimal import Decimal
 from functools import lru_cache
 from html import escape
 from pathlib import Path
@@ -13,6 +15,7 @@ from pathlib import Path
 import pandas as pd
 from matchup_display import matchup_label
 from card_return_store import record_snapshot
+from card_returns import stamp
 from move_combo import combo_html
 from research_help import hint, field_help, champion_hint, class_guide
 
@@ -162,6 +165,63 @@ def _fact_line(field, value, op=None, cutoff=None, *, goal_v2=False, label=None,
             limit = f'{cutoff:g}'
         target = f' <span>({sign}{limit})</span>'
     return f'<span>{hint(label, field, text=help_text)} <b>{_h(actual)}</b>{target}</span>'
+
+
+def _goal_xg_watch(row, profile):
+    """Display the frozen Goals research monitor from the saved pregame windows."""
+    score = profile.get('Goal_Profile')
+    day = str(row.get('Date', ''))[:10]
+    if (score is None or score < 94
+            or str(row.get('Matrix_Goal', '')).strip().casefold() not in {'green', '🟢'}
+            or row.get('Model_Stats_Season') != '2026-2027'
+            or row.get('Pregame_xG_Season') != '2026-2027'
+            or row.get('Pregame_xG_AsOf') != day
+            or row.get('Pregame_xG_L10_Status') != 'Ready'
+            or row.get('Pregame_xG_L10_NHL_Log_Check') != 'Matched dates'):
+        return None
+
+    start = stamp(row.get('StartTimeUTC'))
+    fetched = stamp(row.get('Pregame_xG_Fetched_UTC'))
+    quoted = stamp(row.get('Odds_Checked_UTC'))
+    frozen = stamp(row.get('Frozen_At_UTC'))
+    if not (start and fetched and quoted and fetched < start and quoted < start):
+        return None
+    if _value(row, 'Frozen_At_UTC') and not (frozen and fetched <= frozen < start):
+        return None
+
+    try:
+        form = json.loads(row['Form_Log']) if isinstance(row['Form_Log'], str) else row['Form_Log']
+        season_dates = sorted((game['d'] for game in form['games']), reverse=True)
+        games = json.loads(row['Pregame_xG_Window_Log'], parse_float=Decimal)[:10]
+        dates = [game['d'] for game in games]
+        ids = {game['id'] for game in games}
+        values = [game['xg'] for game in games]
+    except (KeyError, TypeError, ValueError, AttributeError):
+        return None
+    if (form.get('season') != '2026-27' or len(games) != 10 or dates != season_dates[:10]
+            or len(set(season_dates)) != len(season_dates) or season_dates[0] >= day
+            or len(ids) != 10 or any(not re.fullmatch(r'202602\d{4}', str(game_id)) for game_id in ids)
+            or any(type(xg) not in (int, Decimal) or not math.isfinite(xg) or xg < 0 for xg in values)):
+        return None
+    latest = sum(values[:5]) / Decimal(5)
+    prior = sum(values[5:]) / Decimal(5)
+    saved_average = _number(row.get('Pregame_xG_L10_per_game'))
+    if saved_average is None or abs(float((latest + prior) / 2) - saved_average) > 0.0000001:
+        return None
+    if prior - latest >= Decimal('0.10'):
+        return latest, prior
+    return None
+
+
+def _render_goal_xg_watch(watch):
+    if watch is None:
+        return ''
+    latest, prior = watch
+    return (f'<div class="wn-goalie wn-goal-xg-watch"><strong>Research watch · xG cooling</strong> '
+            f'· −{prior - latest:.2f} xG/game · Last 5 {latest:.2f} · Prior 5 {prior:.2f} '
+            '· <span title="The player’s average expected goals fell by at least 0.10 per game '
+            'over the last five games compared with the five before. This tracks the quality '
+            'and volume of their chances.">What this means</span></div>')
 
 
 def _render_goal_facts(card, move):
@@ -618,6 +678,8 @@ def rank_warlords(frame: pd.DataFrame) -> dict[str, list[dict]]:
                     item["kind"] != "STANCE", _move_rank(item)), reverse=True),
                 "move_count": len(moves),
             }
+            if market == 'Goal' and line == .5:
+                candidate['goal_xg_watch'] = _goal_xg_watch(row, candidate['goal_profile'])
             candidate["pp_assist_beta"] = assist_ppp_beta(row) if market == "Assists" else None
             candidate["goalie_context"] = assist_goalie_context(row, [])
             candidate["points05_goalie_buff"] = points05_goalie_context(row, current_points_moves(row)) if market=="Points" and line==.5 else None
@@ -735,6 +797,8 @@ def rank_priced_slate(frame: pd.DataFrame) -> dict[str, list[dict]]:
                     item["name"] == "Blade Impale (Power Tier)" for item in tracked_moves),
                 "roster_watch": watch,
             }
+            if market == 'Goal' and line == .5 and not watch:
+                candidate['goal_xg_watch'] = _goal_xg_watch(row, candidate['goal_profile'])
             candidate["pp_assist_beta"] = assist_ppp_beta(row) if market == "Assists" and not watch else None
             candidate["goalie_context"] = assist_goalie_context(row, [])
             candidate["points05_goalie_buff"] = points05_goalie_context(row, current_points_moves(row)) if market=="Points" and line==.5 else None
@@ -1756,6 +1820,7 @@ def render_warlords(boards: dict[str, list[dict]], limit: int = 5, icon_loader=N
                 {points_return_panel(move) if role == 'Tank' else ''}
                 {sog_return_panel(move) if role == 'Jungle' else ''}
                 {form_summary_html(card.get("form_log"), card["market"], card["line"], card.get("form_date"))}
+                {_render_goal_xg_watch(card.get('goal_xg_watch')) if role == 'Carry' else ''}
               </div>
               {record_html}
               {_card_quick_summary(role, card)}
@@ -1876,6 +1941,8 @@ def render_warlords(boards: dict[str, list[dict]], limit: int = 5, icon_loader=N
       .wn-context{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:8px;margin-top:10px}
       .wn-goalie{font-size:13px;line-height:1.65;color:#dbe7f8;padding:9px 11px;margin:0;background:#111c2e;border:1px solid #465875;border-radius:7px;overflow-wrap:anywhere}
       .wn-projection{grid-column:1/-1;color:#e1edff;border-color:#5977a4;background:#111f35}
+      .wn-goal-xg-watch{margin-top:8px;color:#ffe2a3;border-color:#a67129;background:#2b251d}
+      .wn-goal-xg-watch span{cursor:help;text-decoration:underline dotted;text-underline-offset:3px}
       .wn-goal-profile{font-size:13px;line-height:1.7;color:#f1dba5;margin-top:8px;padding:9px 11px;border:1px solid #685631;border-radius:7px;background:#211f1a;font-weight:650;overflow-wrap:anywhere}
       .wn-goal-signals{display:grid;gap:4px;margin-top:7px}
       .wn-goal-signal{display:flex;flex-wrap:wrap;justify-content:space-between;gap:5px 10px;padding:8px 10px;border:1px solid #465875;border-radius:6px;font-size:13px;line-height:1.6;overflow-wrap:anywhere;background:#111c2e}
