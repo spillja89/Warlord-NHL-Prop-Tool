@@ -22,10 +22,10 @@
     },
     "Points 1.5": {
       "version": "V5",
-      "reviewed_on": "2026-12-16",
-      "results_through": "2026-12-15",
-      "scope": "Reviewed every condition in Exposed Ward, Tidebreaker and Keeper’s Bane. Tidebreaker is tracking only in Inspect. Exposed Ward and Keeper’s Bane remain eligible and under review.",
-      "evidence_sha256": "9c183871d68014c7042d8fdaaa5ff0d253dcb743cc7ec19c5ac8996b2e8ec725"
+      "reviewed_on": "2026-12-17",
+      "results_through": "2026-12-16",
+      "scope": "Reviewed each condition in Iron Vengeance 2 and Thunderclap. Thunderclap and Tidebreaker are tracking only in Inspect. Exposed Ward and Keeper’s Bane remain eligible and under review.",
+      "evidence_sha256": "88482fd3d5c889d908b5dd05941ee7f06c3341cc59fc2ff560239cae1520ff4a"
     },
     "Shots 2.5": {
       "version": "V3",
