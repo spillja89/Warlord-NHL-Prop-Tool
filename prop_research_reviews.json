@@ -22,9 +22,10 @@
     },
     "Points 1.5": {
       "version": "V5",
-      "reviewed_on": "2026-12-02",
-      "results_through": "2026-12-01",
-      "scope": "Unchanged replay and single-condition comparisons; research recommendations not applied."
+      "reviewed_on": "2026-12-16",
+      "results_through": "2026-12-15",
+      "scope": "Reviewed every condition in Exposed Ward, Tidebreaker and Keeper’s Bane. Tidebreaker is tracking only in Inspect. Exposed Ward and Keeper’s Bane remain eligible and under review.",
+      "evidence_sha256": "9c183871d68014c7042d8fdaaa5ff0d253dcb743cc7ec19c5ac8996b2e8ec725"
     },
     "Shots 2.5": {
       "version": "V3",

@@ -5,7 +5,7 @@ remain unchanged. Exact matching return identities prevent old-season fallback.
 """
 from decimal import Decimal, InvalidOperation
 
-VERSION = 'board-display-v14-2026-12-16-reviewed-leads'
+VERSION = 'board-display-v16-2026-12-16-points15-review'
 MIN_HIT_RATE_PCT = Decimal('49.5')
 INSPECT_ONLY = {
     ('Assists', 'assist-2026-27-moves-v3-2026-11-24', 'assist-v3-g-p1-1-p5-3'),
@@ -27,6 +27,7 @@ DEC16_INSPECT_ONLY = {
     ('Points', 'points-2026-27-current-2026-11-05-v1', 'pprole_NHL_Opp_Goals_per_shot_allowed_pct'),
     ('Assists', 'assist-2026-27-moves-v3-2026-11-24', 'assist-v3-b12'),
     ('SOG', '2026-11-19-sog25-keepers-v3', 'Deadeye Cadence · Penalty Snare'),
+    ('Points', 'points15-2026-27-additions-v2-2026-11-14', 'points15-v2-tide'),
 }
 POINTS_V1 = 'points-2026-27-current-2026-11-05-v1|'
 POINTS_V6 = 'points05-v6-2026-11-18|'
