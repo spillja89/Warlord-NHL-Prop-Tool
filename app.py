@@ -6436,21 +6436,31 @@ elif page == "GOALS (0.5)":
 # POWER PLAY
 # =========================
 elif page == "Power Play":
-    # Recover only missing research-table inputs from complete, strictly prior
-    # official reports. Do not rewrite the saved slate or its move records.
-    from pp_matchup_recovery import FIELDS as _pp_context_fields, recover_missing as _recover_pp_context
-    _pp_context_missing = any(field not in df_f or pd.to_numeric(df_f[field], errors="coerce").isna().any()
-                              for field in _pp_context_fields)
-    if _pp_context_missing and not df_f.empty:
+    from pp_matchup_recovery import (
+        needs_recovery as _pp_needs_recovery, official_context as _pp_official_context,
+        recover_missing as _recover_pp_context, recover_quote_windows as _recover_pp_windows,
+        verified_context as _pp_verified_context,
+    )
+    # The recovered values are for this page's research display.
+    pp_research_frame = df_f
+    pp_recovery_teams = None
+    pp_recovered_from_snapshot = False
+    if _pp_needs_recovery(df_f):
         _pp_days = pd.to_datetime(df_f["Date"], errors="coerce").dropna().dt.date.unique()
         if len(_pp_days) == 1:
             _pp_day = _pp_days[0]
             _pp_year = _pp_day.year if _pp_day.month >= 7 else _pp_day.year - 1
             try:
-                _pp_reports, _pp_codes = _cached_pp_card_reports(_pp_year * 10000 + _pp_year + 1)
-                df_f = _recover_pp_context(df_f, _pp_day.isoformat(), _pp_reports, _pp_codes)
-            except Exception as _pp_error:
-                st.warning("Official PP/PK matchup data is temporarily unavailable. Blank signals are ungraded, not a failed matchup.")
+                _pp_context = _pp_verified_context(_pp_day.isoformat())
+                if _pp_context is None:
+                    _pp_reports, _pp_codes = _cached_pp_card_reports(_pp_year * 10000 + _pp_year + 1)
+                    _pp_context = _pp_official_context(_pp_day.isoformat(), _pp_reports, _pp_codes)
+                else:
+                    pp_recovered_from_snapshot = True
+                pp_research_frame = _recover_pp_context(df_f, _pp_day.isoformat(), _pp_context)
+                pp_recovery_teams = _pp_context
+            except Exception:
+                st.warning("Official PP/PK matchup data is temporarily unavailable.")
     st.subheader("⚡ Power Play · over 0.5 point")
     st.caption("Current-season PPP profiles across the original and Layer 1 routes. Strongest move leads each card; Inspect shows PPP L10, distinct routes and source windows. Tonight's PPP estimate remains experimental.")
     pp_dates = pd.to_datetime(df_f.get("Date", pd.Series(dtype=str)), errors="coerce").dropna()
@@ -6464,8 +6474,8 @@ elif page == "Power Play":
         matchups = slate_team_matchup_rows(current_teams, df_f.get("Game", pd.Series(dtype=str)).dropna())
         if matchups:
             ranks = power_play_team_ranks(current_teams)
-            tracker_team_rows = (df_f.drop_duplicates("Team").set_index("Team")
-                                 if "Team" in df_f.columns else pd.DataFrame())
+            tracker_team_rows = (pp_research_frame.drop_duplicates("Team").set_index("Team")
+                                 if "Team" in pp_research_frame.columns else pd.DataFrame())
             for matchup in matchups:
                 attack_rank = ranks.get(matchup["Team"], {}).get("PP attack rank")
                 pk_rank = ranks.get(matchup["Opponent"], {}).get("PK matchup rank")
@@ -6609,6 +6619,10 @@ elif page == "Power Play":
         df_f["PP_Unit"] = ""
 
     ppp_quotes = priced_ppp_quotes(df_f, line_filter=0.5)
+    if pp_recovery_teams and not ppp_quotes.empty:
+        _recover_pp_windows(ppp_quotes, df_f, pp_recovery_teams)
+        if pp_recovered_from_snapshot:
+            st.caption("Missing PP/PK context restored from official NHL games completed before this slate.")
     show_pp2 = st.toggle("Show PP2 players", value=False, key="pp_show_pp2")
     hidden_pp2 = int(ppp_quotes["PP unit"].eq("PP2").sum()) if not ppp_quotes.empty else 0
     if not show_pp2 and hidden_pp2:
@@ -6620,7 +6634,7 @@ elif page == "Power Play":
     pp_tier_by_team = {}
     pp_signals_by_team = {}
     pp_compact_by_team = {}
-    for pp_record in df_f.to_dict("records"):
+    for pp_record in pp_research_frame.to_dict("records"):
         pp_team = str(pp_record.get("Team") or "").upper()
         if pp_team:
             research_label = team_pp_goal_research_label(pp_record)
@@ -6669,8 +6683,8 @@ elif page == "Power Play":
     else:
         pp_display_by_team = {str(record.get("Team") or "").upper(): record
                               for record in df_f.to_dict("records")}
-        for display_column, tracker_column in (("Opp PK %", "NHL_Opp_PK_Success_pct"),
-                                               ("StartTimeUTC", "StartTimeUTC"),
+        ppp_quotes["Opp PK %"] = ppp_quotes["Opp PK season %"]
+        for display_column, tracker_column in (("StartTimeUTC", "StartTimeUTC"),
                                                ("StartTimeLocal", "StartTimeLocal")):
             ppp_quotes[display_column] = ppp_quotes["Team"].map(
                 lambda team: pp_display_by_team.get(str(team).upper(), {}).get(tracker_column))
