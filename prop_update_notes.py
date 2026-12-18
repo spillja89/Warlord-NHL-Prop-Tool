@@ -41,7 +41,7 @@ def entries():
               'Graded through':through or 'Unavailable'})
  return out
 def render(st):
- st.caption('⚔️ Board display V17 · Dec 17 · Points 1.5 lead review through Dec 16. Thunderclap is tracking only in Inspect.')
+ st.caption('⚔️ Board display V18 · Dec 17 · Points 1.5 lead review through Dec 16. Stonewall II is tracking only in Inspect.')
  st.caption('Historical move rates describe matched past selections, not tonight’s player hit probability. Player L5/L10 results are context; no recent-form gate has been added.')
  with st.expander('Version & move updates · all props',expanded=False):
   st.caption('Dec1 Hot Players: a separate observed-form watchlist across all priced players. Green, confidence, move records and the old log shortlist do not qualify or reject a player on this page. Missing current histories are checked against official NHL logs, without changing the model tracker.')
@@ -59,6 +59,7 @@ def render(st):
   st.caption('Dec 16 V15 display patch: Goals .5 Green 94+ cards flag a drop of 0.10 or more in average expected goals per game over the last five games compared with the previous five. The flag is research context only.')
   st.caption('Dec 16 V16 lead review: Tidebreaker is in Inspect and matching plays continue to count. Exposed Ward and Keeper’s Bane remain eligible and under review.')
   st.caption('Dec 17 V17 lead review: Thunderclap is in Inspect and matching plays continue to count. If it has no eligible replacement, its record is in Scout Board under Inspect.')
+  st.caption('Dec 17 V18 lead review: Stonewall II is in Inspect. Matching plays continue to count. Storm Ward and Relentless March are on watch.')
   rows=entries()
   def day(v):
    try:return date.fromisoformat(v).strftime('%b %d').replace(' 0',' ')

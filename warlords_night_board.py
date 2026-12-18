@@ -47,8 +47,8 @@ from points15_card_families import inspect_group as points15_inspect_group, rend
 from sog_record_display import display_stats as sog_display_stats, caption as sog_record_caption, record_for as sog_record_for
 from special_return_monitor import sog_return_panel
 from move_return_grades import grade_rank, move_grade, grade_badges, stable_identity, GRADE_CSS
-from board_move_policy import (board_eligible, current_record, current_stats as board_stats, is_thunderclap,
-                               pause_reason, reviewed_fallback, SCOUT_REVIEW_REASON)
+from board_move_policy import (board_eligible, current_record, current_stats as board_stats,
+                               pause_reason, points15_scout_pause, reviewed_fallback, SCOUT_REVIEW_REASON)
 from card_record_versions import record_version
 
 
@@ -747,7 +747,7 @@ def rank_priced_slate(frame: pd.DataFrame) -> dict[str, list[dict]]:
                 if move_confidence < move_threshold:
                     move_block_reason = f"Frozen move score below {move_threshold}"
             if not best and (reviewed or (market == "Points" and line == 1.5
-                                         and any(is_thunderclap(move) for move in tracked_moves))):
+                                         and any(points15_scout_pause(move) for move in tracked_moves))):
                 move_block_reason = SCOUT_REVIEW_REASON
             candidate = {
                 "player": player, "team": team,

@@ -5,7 +5,7 @@ remain unchanged. Exact matching return identities prevent old-season fallback.
 """
 from decimal import Decimal, InvalidOperation
 
-VERSION = 'board-display-v17-2026-12-17-thunderclap-review'
+VERSION = 'board-display-v18-2026-12-17-stonewall-review'
 MIN_HIT_RATE_PCT = Decimal('49.5')
 INSPECT_ONLY = {
     ('Assists', 'assist-2026-27-moves-v3-2026-11-24', 'assist-v3-g-p1-1-p5-3'),
@@ -32,7 +32,10 @@ DEC16_INSPECT_ONLY = {
 POINTS_V1 = 'points-2026-27-current-2026-11-05-v1|'
 POINTS_V6 = 'points05-v6-2026-11-18|'
 ASSISTS_V3 = 'assist-2026-27-moves-v3-2026-11-24|'
-THUNDERCLAP = ('Points', 'points15-2026-27-additions-v2-2026-11-14', 'points15-v2-thunder')
+POINTS15_SCOUT_PAUSES = {
+    ('Points', 'points15-2026-27-additions-v2-2026-11-14', 'points15-v2-thunder'),
+    ('Points', 'points15-2026-27-backbone-buffs-v4-2026-11-18', 'points15_a0_stonewall_ii'),
+}
 
 # Ranked fallback -> (reviewed former lead, approved replacement or Scout).
 REVIEWED_FALLBACKS = {
@@ -44,8 +47,9 @@ REVIEWED_FALLBACKS = {
 SCOUT_REVIEW_REASON = 'Reviewed move held in Scout'
 
 
-def is_thunderclap(move):
-    return (move.get('market'), move.get('kit_version'), move.get('move_id') or move.get('id')) == THUNDERCLAP
+def points15_scout_pause(move):
+    identity = (move.get('market'), move.get('kit_version'), move.get('move_id') or move.get('id'))
+    return identity in POINTS15_SCOUT_PAUSES
 
 
 def current_record(move):
@@ -92,7 +96,7 @@ def pause_reason(move):
         return 'Paused Dec 14 after the recent-return review. Matching plays and returns are still tracked.'
     if identity in DEC16_INSPECT_ONLY or (market, kit, move.get('name')) in DEC16_INSPECT_ONLY:
         return 'Paused Dec 16 after the condition review. Matching plays and returns are still tracked.'
-    if identity == THUNDERCLAP:
+    if identity in POINTS15_SCOUT_PAUSES:
         return 'Paused Dec 17 after the condition review. Matching plays and returns are still tracked.'
     if identity == ('Points', POINTS_V1.rstrip('|'), 'combo_PP scoring'):
         return 'Research only after the Dec 16 condition review. Matching plays and returns are still tracked.'

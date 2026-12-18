@@ -24,8 +24,8 @@
       "version": "V5",
       "reviewed_on": "2026-12-17",
       "results_through": "2026-12-16",
-      "scope": "Reviewed each condition in Iron Vengeance 2 and Thunderclap. Thunderclap and Tidebreaker are tracking only in Inspect. Exposed Ward and Keeper’s Bane remain eligible and under review.",
-      "evidence_sha256": "88482fd3d5c889d908b5dd05941ee7f06c3341cc59fc2ff560239cae1520ff4a"
+      "scope": "Reviewed each condition in Storm Ward, Relentless March and Stonewall II. Stonewall II, Thunderclap and Tidebreaker are tracking only in Inspect. Storm Ward and Relentless March are on watch.",
+      "evidence_sha256": "c3b75d07f13137c838f499c169a3e5627f36b75851a1e555dbd76f2e5dd47761"
     },
     "Shots 2.5": {
       "version": "V3",
