@@ -55,11 +55,9 @@ from points15_research import context as _points15_research_context, summarize a
 
 
 @st.cache_data(ttl=600, show_spinner=False)
-def _cached_pp_card_reports(season_id: int, context_version: str = PP_CARD_CONTEXT_VERSION):
-    import requests
-    from points_context import fetch_team_reports
-    with requests.Session() as session:
-        return fetch_team_reports(session, season_id)
+def _cached_display_pk_context(slate_day, teams):
+    from pp_gamecenter_recovery import gamecenter_context
+    return gamecenter_context(slate_day, teams)
 
 
 @st.cache_data(ttl=600, show_spinner=False)
@@ -6437,29 +6435,24 @@ elif page == "GOALS (0.5)":
 # =========================
 elif page == "Power Play":
     from pp_matchup_recovery import (
-        needs_recovery as _pp_needs_recovery, official_context as _pp_official_context,
-        recover_missing as _recover_pp_context, recover_quote_windows as _recover_pp_windows,
-        verified_context as _pp_verified_context,
+        needs_recovery as _pp_needs_recovery, recover_missing as _recover_pp_context,
+        recover_quote_windows as _recover_pp_windows,
     )
-    # The recovered values are for this page's research display.
+    # Use recovered context only in the display. Keep the saved tracker for moves.
     pp_research_frame = df_f
     pp_recovery_teams = None
-    pp_recovered_from_snapshot = False
     if _pp_needs_recovery(df_f):
         _pp_days = pd.to_datetime(df_f["Date"], errors="coerce").dropna().dt.date.unique()
         if len(_pp_days) == 1:
-            _pp_day = _pp_days[0]
-            _pp_year = _pp_day.year if _pp_day.month >= 7 else _pp_day.year - 1
+            _pp_day = _pp_days[0].isoformat()
+            _pp_teams = tuple(sorted(set(df_f["Team"].dropna()) | set(df_f["Opp"].dropna())))
             try:
-                _pp_context = _pp_verified_context(_pp_day.isoformat())
-                if _pp_context is None:
-                    _pp_reports, _pp_codes = _cached_pp_card_reports(_pp_year * 10000 + _pp_year + 1)
-                    _pp_context = _pp_official_context(_pp_day.isoformat(), _pp_reports, _pp_codes)
-                else:
-                    pp_recovered_from_snapshot = True
-                pp_research_frame = _recover_pp_context(df_f, _pp_day.isoformat(), _pp_context)
+                _pp_context = _cached_display_pk_context(_pp_day, _pp_teams)
+                pp_research_frame = _recover_pp_context(df_f, _pp_day, _pp_context)
                 pp_recovery_teams = _pp_context
             except Exception:
+                import logging
+                logging.getLogger(__name__).warning("Official PP/PK recovery failed for %s", _pp_day, exc_info=True)
                 st.warning("Official PP/PK matchup data is temporarily unavailable.")
     st.subheader("⚡ Power Play · over 0.5 point")
     st.caption("Current-season PPP profiles across the original and Layer 1 routes. Strongest move leads each card; Inspect shows PPP L10, distinct routes and source windows. Tonight's PPP estimate remains experimental.")
@@ -6621,8 +6614,7 @@ elif page == "Power Play":
     ppp_quotes = priced_ppp_quotes(df_f, line_filter=0.5)
     if pp_recovery_teams and not ppp_quotes.empty:
         _recover_pp_windows(ppp_quotes, df_f, pp_recovery_teams)
-        if pp_recovered_from_snapshot:
-            st.caption("Missing PP/PK context restored from official NHL games completed before this slate.")
+        st.caption("Missing PP/PK context restored from official NHL games completed before this slate.")
     show_pp2 = st.toggle("Show PP2 players", value=False, key="pp_show_pp2")
     hidden_pp2 = int(ppp_quotes["PP unit"].eq("PP2").sum()) if not ppp_quotes.empty else 0
     if not show_pp2 and hidden_pp2:
