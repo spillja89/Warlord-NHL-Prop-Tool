@@ -1,4 +1,5 @@
 """Independent SSQ page. Only SSQ data is read or rendered here."""
+import json
 from datetime import datetime, timedelta
 from html import escape
 
@@ -80,7 +81,78 @@ def _stats(totals):
     st.caption("One unit per ticket. Hit rate, average break-even and ROI use settled wins and losses only.")
 
 
-def _card(t):
+def _analysis(day, group):
+    """Only attach an entire pregame supplement to the matching frozen slate."""
+    path = ROOT / "analysis" / f"{day}.json"
+    if not group or not path.is_file():
+        return {}
+    try:
+        data = json.loads(path.read_text(encoding="utf8"))
+        cases = {s["id"]: s for s in data["stories"]}
+        if (data["date"] != day or len(cases) != len(data["stories"])
+                or set(cases) != {t["id"] for t in group}):
+            return {}
+        for t in group:
+            s = cases[t["id"]]
+            leg, = t["legs"]
+            if (data["locked_utc"] != t["locked_utc"] or t["date"] != day
+                    or not _utc(t["locked_utc"]) <= _utc(data["written_utc"]) < _utc(leg["start_utc"])
+                    or s["book"] != t["book"] or s["price"] != t["odds"]
+                    or any(s[k] != leg[k] for k in ("player", "player_id", "game", "game_id", "market", "line"))):
+                return {}
+            if not all(s[k] for k in ("tag", "intro", "forms", "trend", "sections", "origin",
+                                      "matchup", "price_text", "marketnote", "test", "sources")):
+                return {}
+            for key, cols in (("forms", 4), ("trend", 3), ("sections", 2), ("matchup", 6),
+                              ("profile", 8), ("sources", 2)):
+                if any(len(r) != cols for r in s.get(key, [])):
+                    return {}
+        return data
+    except (TypeError, KeyError, ValueError, OSError):
+        return {}
+
+
+def _table(headings, rows):
+    # Preserve the team names and rate units on narrow screens.
+    header = "".join(f'<th scope="col">{escape(h)}</th>' for h in headings)
+    cells = "".join("<tr>" + "".join(f'<td>{escape(str(v))}</td>' for v in row)
+                    + "</tr>" for row in rows)
+    st.markdown('<div style="overflow-x:auto;margin:0 0 12px"><table style="font-size:.88rem;'
+                f'width:100%;white-space:nowrap"><thead><tr>{header}</tr></thead>'
+                f'<tbody>{cells}</tbody></table></div>', unsafe_allow_html=True)
+
+
+def _evidence(s):
+    st.markdown(f'**{s["tag"]}** · {s["origin"]}')
+    st.caption("Pregame follow-up after the pick was locked")
+    st.write(s["intro"])
+    with st.expander(f'Why I picked {s["player"]} · matchup, testing and price'):
+        st.markdown("**Hit rate at the locked line**")
+        _table(["Window", "Hits", "Rate", "Average"], s["forms"])
+        st.markdown("**What changed across two separate ten-game stretches**")
+        _table(["Metric", "Prior 10", "Last 10"], s["trend"])
+        for i, (title, detail) in enumerate(s["sections"]):
+            if i == 1:
+                st.markdown("**Both sides of the matchup · per 60 minutes**")
+                _table(["Team rate", "Season", "L20", "Prior 10", "L10", "L5"], s["matchup"])
+                st.caption("On-ice xGF measures team chances with the player on the ice. "
+                           "Team PP and PK rates use 5v4 and 4v5 respectively.")
+            st.markdown(f"**{title}**")
+            st.write(detail)
+        st.markdown("**Why this price**")
+        st.write(s["price_text"])
+        st.caption(s["marketnote"])
+        st.markdown("**What the historical test covers**")
+        st.write(s["test"])
+        if s.get("profile"):
+            _table(["Siege Chorus", "W/N", "Hit", "Avg. BE", "Players", "Games", "Units", "ROI"],
+                   s["profile"])
+            st.caption("Historical Forge results only. The full sample includes the recent period. "
+                       "SSQ grades only the original tickets.")
+        st.caption(" · ".join(f"[{label}]({url})" for label, url in s["sources"]))
+
+
+def _card(t, story=None):
     state = t["status"]
     color = {"WIN": "#80efc1", "LOSS": "#ffb2af", "PENDING": "#ffda82"}.get(state, "#e6edf6")
     name = _leg(t["legs"][0]) if len(t["legs"]) == 1 else f'{len(t["legs"])}-leg parlay'
@@ -102,10 +174,16 @@ def _card(t):
             if actual is not None:
                 parts.append(f'Final {actual} {_MARKET[leg["market"]]}')
             st.caption(" · ".join(parts))
-        st.write(t["rationale"])
+        if story:
+            _evidence(story)
+        else:
+            st.write(t["rationale"])
         if state == "INVALID" or "void" in t.get("reason", "").lower():
             st.caption(t["reason"])
         with st.expander("Price and grading details"):
+            if story:
+                st.caption("Original note at lock")
+                st.write(t["rationale"])
             st.write(f'1u risked · Ticket {t["id"]} · [Price source]({t["source"]})')
             for leg in t["legs"]:
                 st.caption(f'{leg["player"]} · Price checked {_time(leg["odds_utc"])} · '
@@ -135,8 +213,18 @@ def render():
         group = [t for t in tickets if t["date"] == day]
         if not group:
             st.info("No SSQ picks locked for this slate. A day with no picks adds no bets or losses.")
+        analysis = _analysis(day, group)
+        cases = {s["id"]: s for s in analysis.get("stories", [])}
+        if analysis:
+            st.caption(f'Expanded pregame analysis added {_time(analysis["written_utc"])} · '
+                       'The original note is under Price and grading details.')
+            expanded = ROOT / "analysis" / f"{day}.html"
+            if expanded.is_file():
+                st.download_button("Download the picks, game logs and matchup report", expanded.read_bytes(),
+                                   file_name=f"SSQ-{day}-Expanded.html", mime="text/html",
+                                   key=f"ssq_main_download_{day}")
         for t in group:
-            _card(t)
+            _card(t, cases.get(t["id"]))
     with report:
         try:
             _reports(now, saved)
@@ -184,7 +272,7 @@ def _reports(now, saved):
                'Combo outcomes are tracked separately. Only priced tickets in Picks by date count toward ROI.')
     path = ROOT / "reports" / f"{day}.html"
     if path.is_file():
-        st.download_button("Download the full pregame report", path.read_bytes(),
+        st.download_button("Download the original props and parlays report", path.read_bytes(),
                            file_name=f"SSQ-{day}.html", mime="text/html", key=f"ssq_download_{day}")
     st.subheader("Top pick for each prop")
     rows = []

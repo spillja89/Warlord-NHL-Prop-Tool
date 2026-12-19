@@ -1,0 +1,1159 @@
+{
+  "date": "2026-12-19",
+  "locked_utc": "2026-12-19T21:09:10Z",
+  "checked": "4:01 PM CT",
+  "stories": [
+    {
+      "slug": "robertson",
+      "tag": "Best price",
+      "label": "1+ assist",
+      "headline": "Winnipeg has allowed 30.32 shots per 60 at five-on-five over its last ten games.",
+      "intro": "I took +115 for an assist because Dallas gives Robertson two sets of finishers. He can feed Hintz at five-on-five and Rantanen on the power play. In my last-ten check, he made the final pass on six goals. The matchup with Winnipeg gives the first of those routes real weight.",
+      "trend": [
+        [
+          "Primary assists",
+          "3",
+          "6"
+        ],
+        [
+          "Secondary assists",
+          "5",
+          "2"
+        ],
+        [
+          "Power-play assists, all formats",
+          "1",
+          "5"
+        ],
+        [
+          "5v5 on-ice xGF per game",
+          "0.630",
+          "0.797"
+        ],
+        [
+          "Winnipeg 5v5 xGA per 60",
+          "2.42",
+          "3.06"
+        ],
+        [
+          "Winnipeg 4v5 xGA per 60",
+          "8.39",
+          "6.64"
+        ]
+      ],
+      "sections": [
+        [
+          "Who is he setting up?",
+          "Robertson recorded eight assists in each 10-game stretch. In the latest ten, six were the final pass before a goal. Three of his five power-play assists went to Rantanen, including two in the same Utah game. Six primary assists came in only four games, so the raw total overstates how often the pass connected."
+        ],
+        [
+          "The matchup splits in two",
+          "Winnipeg allowed the second-most expected goals and third-most shots per 60 at five-on-five over its last ten. Dallas created 2.54 expected goals per 60, just above the season league average of 2.50. With Robertson on the ice at that strength, Dallas created 0.797 expected goals per game, up 27% with almost no increase in his minutes. That’s the strongest reason to like this matchup."
+        ],
+        [
+          "The second way to cash",
+          "The Jets killed 22 of 25 penalties in that stretch. Robertson got an assist in 5 of 6 games when Dallas scored on the power play, but only 1 of 4 when it didn’t. That split was less dramatic across the season, at 10/16 and 8/17. The projected line with Hintz and Hyry gives him a way to get there at five-on-five. Against the Jets on Nov 12, Robertson made the primary pass on a Hintz goal at five-on-five."
+        ],
+        [
+          "The goalie check",
+          "Stuart Skinner is confirmed for Winnipeg. His .900 save percentage across his last ten appearances beats his .891 season mark. The opportunity is in the chances Winnipeg allows. Skinner’s form gives me little reason to count on an easy goal. Robertson scoring the goal himself doesn’t cash this ticket."
+        ]
+      ],
+      "price": 115,
+      "under": -155,
+      "comparison": "+115 / −155",
+      "oppid": "8479973",
+      "quick": "I like the pass to Hintz at even strength and the +115 price. The first unit with Rantanen gives me a second way to get there.",
+      "player": "Jason Robertson",
+      "id": "2026-12-19-01",
+      "book": "BetMGM",
+      "game": "DAL@WPG",
+      "player_id": 8480027,
+      "game_id": 2026020574,
+      "market": "Assists",
+      "line": 0.5,
+      "source": "https://betsharp.com/nhl/player/jason-robertson",
+      "time": "6 PM CT",
+      "forms": [
+        [
+          "Season",
+          "18/33",
+          "54.5%",
+          "0.73"
+        ],
+        [
+          "Road",
+          "8/14",
+          "57.1%",
+          "0.79"
+        ],
+        [
+          "Last 20",
+          "12/20",
+          "60.0%",
+          "0.80"
+        ],
+        [
+          "Prior 10",
+          "6/10",
+          "60.0%",
+          "0.80"
+        ],
+        [
+          "Last 10",
+          "6/10",
+          "60.0%",
+          "0.80"
+        ],
+        [
+          "Last 5",
+          "3/5",
+          "60.0%",
+          "0.80"
+        ]
+      ],
+      "be": "46.5",
+      "norm": "43.3",
+      "marketnote": "BetMGM over / under +115 / −155 implies 43.3% for the over after removing the book’s margin proportionally.",
+      "sources": [
+        [
+          "Player log",
+          "https://api-web.nhle.com/v1/player/8480027/game-log/20262027/2"
+        ],
+        [
+          "Nov 12 scoring",
+          "https://www.nhl.com/gamecenter/2026020306"
+        ],
+        [
+          "Goalie log",
+          "https://api-web.nhle.com/v1/player/8479973/game-log/20262027/2"
+        ],
+        [
+          "BetSharp",
+          "https://betsharp.com/nhl/player/jason-robertson"
+        ],
+        [
+          "MoneyPuck.com",
+          "https://moneypuck.com/data.htm"
+        ],
+        [
+          "Lines & PP1",
+          "https://fantasyteamadvice.com/nhl/starting-lineups"
+        ],
+        [
+          "Starter status",
+          "https://www.dailyfaceoff.com/starting-goalies/2026-12-19"
+        ],
+        [
+          "Forge rules and historical records",
+          "https://github.com/spillja89/Warlord-NHL-Prop-Tool/blob/c60d4dc119ffe4ea4a822e02b4e1e875ae55e0f6/forge_live.py"
+        ]
+      ],
+      "origin": "Robertson recorded an assist in 6 of 10 games and 12 of 20. I chose the +115 price and kept the Dallas assist exposure to one single.",
+      "test": "Robertson also appeared on the earlier Forge board under Siege Chorus. In the saved snapshot he was Green with 89 assist confidence. Winnipeg allowed 27.42 shots per 60 at five-on-five and 53.92 at four-on-five this season. Its last ten averaged 4.42 minutes shorthanded per game. Those clear the 26.9, 52.8 and 3.7 thresholds. This is the one original single with a matching Forge profile in that snapshot.",
+      "profile": [
+        [
+          "Full through Dec 18",
+          "71/93",
+          "76.3%",
+          "57.0%",
+          "32",
+          "60",
+          "+31.63u",
+          "+34.0%"
+        ],
+        [
+          "Nov 27–Dec 18",
+          "19/24",
+          "79.2%",
+          "56.0%",
+          "18",
+          "18",
+          "+9.68u",
+          "+40.3%"
+        ]
+      ],
+      "price_text": "At +115, I need 46.5%. At BetRivers’ −106 that rises to 51.5%. The same matchup would need nearly five more wins per 100 bets to cover that difference. Robertson’s passing role is why I’m interested, and BetMGM’s price is why I chose him.",
+      "matchup": [
+        [
+          "DAL 5v5 xG for",
+          "2.36",
+          "2.42",
+          "2.30",
+          "2.54",
+          "2.56"
+        ],
+        [
+          "WPG 5v5 xG against",
+          "2.70",
+          "2.74",
+          "2.42",
+          "3.06",
+          "3.58"
+        ],
+        [
+          "DAL PP xG for",
+          "10.08",
+          "10.23",
+          "10.64",
+          "9.79",
+          "9.01"
+        ],
+        [
+          "WPG PK xG against",
+          "9.24",
+          "7.47",
+          "8.39",
+          "6.64",
+          "7.89"
+        ]
+      ],
+      "trail": [
+        [
+          "12/17",
+          "@EDM",
+          0,
+          "18:26",
+          0,
+          0,
+          0
+        ],
+        [
+          "12/15",
+          "vs WSH",
+          1,
+          "18:28",
+          0,
+          1,
+          1
+        ],
+        [
+          "12/12",
+          "vs STL",
+          1,
+          "19:13",
+          0,
+          1,
+          0
+        ],
+        [
+          "12/09",
+          "vs TOR",
+          0,
+          "17:46",
+          0,
+          0,
+          0
+        ],
+        [
+          "12/05",
+          "@VAN",
+          2,
+          "18:34",
+          2,
+          0,
+          1
+        ],
+        [
+          "12/03",
+          "@SEA",
+          1,
+          "20:23",
+          1,
+          0,
+          0
+        ],
+        [
+          "12/01",
+          "@SEA",
+          0,
+          "18:06",
+          0,
+          0,
+          0
+        ],
+        [
+          "11/28",
+          "vs UTA",
+          2,
+          "19:31",
+          2,
+          0,
+          2
+        ],
+        [
+          "11/27",
+          "@STL",
+          1,
+          "21:39",
+          1,
+          0,
+          1
+        ],
+        [
+          "11/25",
+          "vs NSH",
+          0,
+          "22:13",
+          0,
+          0,
+          0
+        ]
+      ],
+      "columns": [
+        "Date",
+        "Opp.",
+        "A",
+        "TOI",
+        "Primary",
+        "Secondary",
+        "PP assists"
+      ]
+    },
+    {
+      "slug": "laferriere",
+      "tag": "Favorite single",
+      "label": "3+ shots on goal",
+      "headline": "Why I’m sticking with the 2.5 line",
+      "intro": "I’m backing three shots because the Kings are putting more pucks on net, Columbus is allowing more, and Laferriere is still getting about 20 minutes a game. His last four road totals were 3, 3, 3 and 3. That’s exactly the result I want at −135.",
+      "trend": [
+        [
+          "All shot attempts",
+          "78",
+          "68"
+        ],
+        [
+          "Unblocked attempts",
+          "63",
+          "55"
+        ],
+        [
+          "Shots on goal",
+          "39",
+          "37"
+        ],
+        [
+          "Shots per game at 5v5",
+          "2.6",
+          "2.6"
+        ],
+        [
+          "LA 5v5 shots per 60",
+          "24.07",
+          "26.41"
+        ],
+        [
+          "Columbus 5v5 shots allowed per 60",
+          "26.75",
+          "28.36"
+        ]
+      ],
+      "sections": [
+        [
+          "The average hides the distribution",
+          "Two seven-shot games accounted for 14 of his 37 shots in the last ten. His median was three. Five of eight wins landed exactly on three, and both misses landed on two. Moving from 3+ to 4+ would have turned 8/10 into 3/10. That’s a different bet even with a generous-looking price."
+        ],
+        [
+          "Why the road split needs context",
+          "His full road record is 8/16, below the 57.4% required at −135. He went 2/8 in his first eight road appearances and 6/8 in his most recent eight. His last two trips were Pittsburgh and Detroit. He took nine attempts in Pittsburgh and seven in Detroit, with one power-play shot in each game providing the third shot on net."
+        ],
+        [
+          "The Kings can supply the volume",
+          "Laferriere is projected alongside Panarin and Kempe and on PP1. His minutes held near 20 a game across both ten-game blocks. Los Angeles averaged 29.88 shots per 60 at five-on-five over its last five, while Columbus allowed 29.94. The longer ten-game comparison above still supports the matchup. His own attempts declined, so the improvement in team volume hasn’t all flowed to him."
+        ],
+        [
+          "Why the goalie matters less here",
+          "Jet Greaves is confirmed. He stopped 91.2% of shots over his last five appearances. A save still counts for Laferriere. His PP1 role also matters. Only four of the last ten cleared with five-on-five shots alone, and three of the eight winners needed at least one five-on-four shot. The last two road games show how those extra minutes can supply the third shot."
+        ]
+      ],
+      "price": -135,
+      "under": 100,
+      "comparison": "−135 / +100",
+      "oppid": "8482982",
+      "quick": "A save by Greaves still counts. I want the 2.5 line because five of Laferriere’s eight recent winners landed exactly on three.",
+      "player": "Alex Laferriere",
+      "id": "2026-12-19-02",
+      "book": "BetMGM",
+      "game": "LAK@CBJ",
+      "player_id": 8482155,
+      "game_id": 2026020572,
+      "market": "SOG",
+      "line": 2.5,
+      "source": "https://betsharp.com/nhl/player/alex-laferriere",
+      "time": "6 PM CT",
+      "forms": [
+        [
+          "Season",
+          "19/32",
+          "59.4%",
+          "3.31"
+        ],
+        [
+          "Road",
+          "8/16",
+          "50.0%",
+          "2.63"
+        ],
+        [
+          "Last 20",
+          "15/20",
+          "75.0%",
+          "3.80"
+        ],
+        [
+          "Prior 10",
+          "7/10",
+          "70.0%",
+          "3.90"
+        ],
+        [
+          "Last 10",
+          "8/10",
+          "80.0%",
+          "3.70"
+        ],
+        [
+          "Last 5",
+          "4/5",
+          "80.0%",
+          "3.60"
+        ]
+      ],
+      "be": "57.4",
+      "norm": "53.5",
+      "marketnote": "BetMGM over / under −135 / +100 implies 53.5% for the over after removing the book’s margin proportionally.",
+      "sources": [
+        [
+          "Player log",
+          "https://api-web.nhle.com/v1/player/8482155/game-log/20262027/2"
+        ],
+        [
+          "Dec 17 game",
+          "https://www.nhl.com/gamecenter/2026020554"
+        ],
+        [
+          "Goalie log",
+          "https://api-web.nhle.com/v1/player/8482982/game-log/20262027/2"
+        ],
+        [
+          "BetSharp",
+          "https://betsharp.com/nhl/player/alex-laferriere"
+        ],
+        [
+          "MoneyPuck.com",
+          "https://moneypuck.com/data.htm"
+        ],
+        [
+          "Lines & PP1",
+          "https://fantasyteamadvice.com/nhl/starting-lineups"
+        ],
+        [
+          "Starter status",
+          "https://www.dailyfaceoff.com/starting-goalies/2026-12-19"
+        ]
+      ],
+      "origin": "He had cleared 3+ shots in 4/5, 8/10 and 15/20. I liked the 2.5 line and the repeated volume in a matchup with Columbus.",
+      "test": "Columbus went from 26.70 shots allowed per 60 at five-on-five in the preceding five to 29.94 in the last five. The +3.24 change and 4.34 goals allowed per 60 clear both Barrage matchup conditions. Laferriere’s saved shots matrix was Yellow. Barrage requires Green, so its historical returns don’t belong to this pick.",
+      "price_text": "At −135, 57.4% is required. His season 19/32 is 59.4%. FanDuel’s −144 needs 59.0%. I like the combination of his recent shot volume, the Columbus matchup and the lower price.",
+      "matchup": [
+        [
+          "LAK 5v5 shots for",
+          "24.86",
+          "25.27",
+          "24.07",
+          "26.41",
+          "29.88"
+        ],
+        [
+          "CBJ 5v5 shots against",
+          "26.82",
+          "27.56",
+          "26.75",
+          "28.36",
+          "29.94"
+        ],
+        [
+          "LAK 5v5 xG for",
+          "2.35",
+          "2.46",
+          "2.54",
+          "2.38",
+          "2.53"
+        ],
+        [
+          "CBJ 5v5 xG against",
+          "2.72",
+          "2.80",
+          "2.69",
+          "2.90",
+          "2.74"
+        ]
+      ],
+      "trail": [
+        [
+          "12/17",
+          "@PIT",
+          3,
+          "20:16",
+          9,
+          2,
+          1
+        ],
+        [
+          "12/15",
+          "@DET",
+          3,
+          "19:46",
+          7,
+          2,
+          1
+        ],
+        [
+          "12/12",
+          "vs VAN",
+          7,
+          "20:52",
+          10,
+          7,
+          0
+        ],
+        [
+          "12/11",
+          "@SJS",
+          3,
+          "20:21",
+          5,
+          2,
+          0
+        ],
+        [
+          "12/09",
+          "vs SJS",
+          2,
+          "20:09",
+          6,
+          1,
+          1
+        ],
+        [
+          "12/05",
+          "vs UTA",
+          3,
+          "18:22",
+          6,
+          3,
+          0
+        ],
+        [
+          "12/03",
+          "vs MIN",
+          2,
+          "20:59",
+          6,
+          2,
+          0
+        ],
+        [
+          "12/01",
+          "vs VGK",
+          7,
+          "21:38",
+          9,
+          3,
+          3
+        ],
+        [
+          "11/28",
+          "vs ANA",
+          4,
+          "18:21",
+          6,
+          3,
+          0
+        ],
+        [
+          "11/27",
+          "@ANA",
+          3,
+          "19:43",
+          4,
+          1,
+          2
+        ]
+      ],
+      "columns": [
+        "Date",
+        "Opp.",
+        "SOG",
+        "TOI",
+        "Attempts",
+        "5v5 SOG",
+        "5v4 SOG"
+      ]
+    },
+    {
+      "slug": "celebrini",
+      "tag": "Best special-teams matchup",
+      "label": "2+ points",
+      "headline": "One point at five-on-five and another on the power play",
+      "intro": "I like Celebrini to set one up at five-on-five and get another touch on the power play. He’s had ten assists in five games, and his line is generating more chances at even strength. Vancouver gave up a power-play goal in 9 of 10. He can get both points as the passer.",
+      "trend": [
+        [
+          "Points",
+          "15",
+          "18"
+        ],
+        [
+          "5v5 on-ice xGF per game",
+          "0.731",
+          "0.966"
+        ],
+        [
+          "5v4 minutes per game",
+          "4.32",
+          "2.33"
+        ],
+        [
+          "5v4 on-ice xGF per game",
+          "0.397",
+          "0.280"
+        ],
+        [
+          "Vancouver 5v5 xGA per 60",
+          "3.20",
+          "2.49"
+        ],
+        [
+          "Vancouver 4v5 xGA per 60",
+          "11.60",
+          "9.06"
+        ]
+      ],
+      "sections": [
+        [
+          "The case for two separate scoring plays",
+          "In his last ten he recorded eleven of his eighteen points at five-on-five. Of the six multi-point games, two had no power-play point and a third already cleared on non-PP points alone. The other three needed the power play to reach two. While his five-on-four time fell by nearly two minutes a night, his line’s five-on-five expected goals with him on the ice rose 32%."
+        ],
+        [
+          "What Vancouver is actually allowing",
+          "Vancouver gave up 13 goals in 25 shorthanded opportunities over its last ten games, a 48% penalty kill. Nine games had at least one power-play goal against, and only three had multiple goals against on the kill. San Jose scored on the power play in 8 of 10 and had multiple power-play goals just once. At five-on-five Vancouver’s recent 2.49 xGA per 60 sits near the season league average of 2.50. I’m looking for a top-line goal and a power-play contribution. Counting on two power-play goals asks considerably more of this matchup."
+        ],
+        [
+          "The rematch has a catch",
+          "On Dec 14 against Vancouver, Celebrini was the primary passer on Stenberg’s five-on-five goal and Smith’s five-on-three goal. That is a perfect example of the two paths, with a rare two-man advantage helping the second. On Oct 29 against Vancouver he finished with one point. Both games were in San Jose."
+        ],
+        [
+          "Road risk and goaltending",
+          "He’s 6/18 away this season versus 11/18 at home. Even in this 6/10 run, he went 3/7 away. Daily Faceoff lists Leevi Merilainen as likely. He allowed 38 goals on 279 shots across his last ten appearances, a .864 save percentage. I give more weight to the scoring chances his line is creating than to a repeat of the previous head-to-head."
+        ]
+      ],
+      "price": 108,
+      "under": -135,
+      "comparison": "+100 / −135",
+      "refOdds": 100,
+      "oppid": "8482447",
+      "quick": "The most valuable evidence is that his line’s 5v5 expected goals increased while his power-play minutes fell. He has a way to get the second point beyond special teams.",
+      "player": "Macklin Celebrini",
+      "id": "2026-12-19-03",
+      "book": "FanDuel",
+      "game": "SJS@VAN",
+      "player_id": 8484801,
+      "game_id": 2026020575,
+      "market": "Points",
+      "line": 1.5,
+      "source": "https://betsharp.com/nhl/player/macklin-celebrini",
+      "time": "9 PM CT",
+      "forms": [
+        [
+          "Season",
+          "17/36",
+          "47.2%",
+          "1.42"
+        ],
+        [
+          "Road",
+          "6/18",
+          "33.3%",
+          "1.28"
+        ],
+        [
+          "Last 20",
+          "12/20",
+          "60.0%",
+          "1.65"
+        ],
+        [
+          "Prior 10",
+          "6/10",
+          "60.0%",
+          "1.50"
+        ],
+        [
+          "Last 10",
+          "6/10",
+          "60.0%",
+          "1.80"
+        ],
+        [
+          "Last 5",
+          "3/5",
+          "60.0%",
+          "2.00"
+        ]
+      ],
+      "be": "48.1",
+      "norm": "46.5",
+      "marketnote": "BetMGM over / under +100 / −135 implies 46.5% for the over after removing the book’s margin proportionally. That comparison uses BetMGM because the FanDuel under was unavailable.",
+      "sources": [
+        [
+          "Player log",
+          "https://api-web.nhle.com/v1/player/8484801/game-log/20262027/2"
+        ],
+        [
+          "Dec 14 scoring",
+          "https://www.nhl.com/gamecenter/2026020535"
+        ],
+        [
+          "Goalie log",
+          "https://api-web.nhle.com/v1/player/8482447/game-log/20262027/2"
+        ],
+        [
+          "BetSharp",
+          "https://betsharp.com/nhl/player/macklin-celebrini"
+        ],
+        [
+          "MoneyPuck.com",
+          "https://moneypuck.com/data.htm"
+        ],
+        [
+          "Lines & PP1",
+          "https://fantasyteamadvice.com/nhl/starting-lineups"
+        ],
+        [
+          "Starter status",
+          "https://www.dailyfaceoff.com/starting-goalies/2026-12-19"
+        ]
+      ],
+      "origin": "He had multiple points in 6/10 and 12/20. Vancouver’s season penalty kill had allowed 11.15 expected goals per 60. FanDuel offered plus money on the second point.",
+      "test": "This is my playmaking read. The Forge two-point move Double Volley looks for a rise of at least 0.41 five-on-five shots per game and a fall of 2.13 or more in opponent PK high-danger shots per 60. Celebrini went from 2.6 to 2.2 shots per game, and Vancouver went from 2.99 to 5.31 high-danger shots allowed per 60. Neither condition cleared.",
+      "price_text": "FanDuel’s +108 requires 48.1%. His season rate is 17/36, or 47.2%. BetMGM’s +100 requires 50%. My reason for backing an improvement over the season is the combination of his line’s five-on-five creation and Vancouver’s vulnerable penalty kill.",
+      "matchup": [
+        [
+          "SJS 5v5 xG for",
+          "2.31",
+          "2.39",
+          "2.41",
+          "2.36",
+          "2.01"
+        ],
+        [
+          "VAN 5v5 xG against",
+          "2.94",
+          "2.85",
+          "3.20",
+          "2.49",
+          "2.36"
+        ],
+        [
+          "SJS PP xG for",
+          "6.35",
+          "6.44",
+          "5.72",
+          "7.72",
+          "8.47"
+        ],
+        [
+          "VAN PK xG against",
+          "11.15",
+          "10.50",
+          "11.60",
+          "9.06",
+          "8.97"
+        ]
+      ],
+      "trail": [
+        [
+          "12/16",
+          "@VGK",
+          1,
+          "22:13",
+          0,
+          1,
+          0
+        ],
+        [
+          "12/14",
+          "vs VAN",
+          2,
+          "18:06",
+          0,
+          2,
+          1
+        ],
+        [
+          "12/11",
+          "vs LAK",
+          3,
+          "20:37",
+          0,
+          3,
+          0
+        ],
+        [
+          "12/09",
+          "@LAK",
+          1,
+          "17:25",
+          0,
+          1,
+          1
+        ],
+        [
+          "12/08",
+          "vs SEA",
+          3,
+          "22:09",
+          0,
+          3,
+          1
+        ],
+        [
+          "12/06",
+          "@PIT",
+          2,
+          "20:16",
+          0,
+          2,
+          1
+        ],
+        [
+          "12/04",
+          "@NYI",
+          1,
+          "23:12",
+          1,
+          0,
+          1
+        ],
+        [
+          "12/03",
+          "@NYR",
+          2,
+          "20:07",
+          1,
+          1,
+          1
+        ],
+        [
+          "12/01",
+          "@NJD",
+          1,
+          "23:52",
+          1,
+          0,
+          0
+        ],
+        [
+          "11/28",
+          "@COL",
+          2,
+          "20:30",
+          1,
+          1,
+          0
+        ]
+      ],
+      "columns": [
+        "Date",
+        "Opp.",
+        "PTS",
+        "TOI",
+        "G",
+        "A",
+        "PPP"
+      ]
+    },
+    {
+      "slug": "hutson",
+      "tag": "Favorite longshot",
+      "label": "1+ power-play point",
+      "headline": "Hutson’s extra 35 seconds per game on the power play are producing more chances.",
+      "intro": "I’m taking +310 on the defenseman setting up Montreal’s first unit. His five-on-four ice time went up by 35 seconds a game, and Montreal’s expected goals with him on the ice more than doubled. Minnesota is giving up better looks on the kill just as Montreal is creating them.",
+      "trend": [
+        [
+          "Official PPP games",
+          "2/10",
+          "4/10"
+        ],
+        [
+          "5v4 minutes per game",
+          "2.71",
+          "3.29"
+        ],
+        [
+          "5v4 on-ice xGF per game",
+          "0.258",
+          "0.560"
+        ],
+        [
+          "Montreal 5v4 xGF per 60",
+          "6.76",
+          "9.46"
+        ],
+        [
+          "Minnesota 4v5 xGA per 60",
+          "6.11",
+          "9.47"
+        ],
+        [
+          "Hutson points / on-ice 5v4 goals",
+          "2/2",
+          "3/7"
+        ]
+      ],
+      "sections": [
+        [
+          "Where the improvement shows up",
+          "The Canadiens’ own power-play creation rose while Minnesota began allowing more dangerous chances. The Wild sample covers just 25.6 minutes at four-on-five, so a few bad shifts matter. Montreal scored on the power play in 14 of 36 games and Hutson was on the scoresheet for 10 of those games."
+        ],
+        [
+          "How many chances will Montreal get?",
+          "Minnesota allowed seven goals in 19 shorthanded opportunities over its last ten, a 63.2% kill. Yet it gave opponents two or fewer chances in seven games. Hutson has a power-play point in 2/14 games when Montreal had two or fewer chances this season and 8/22 when it had at least three. We only know the actual number of chances after the game. Those splits show the risk in assuming three or more tonight."
+        ],
+        [
+          "A team goal still has to involve him",
+          "On Dec 14 Montreal scored twice on five chances against Edmonton and Hutson got neither point. On Dec 18 in Buffalo he recorded an assist, but Montreal went 0/2 on the power play. Both clubs played yesterday. Montreal travels from Buffalo while Minnesota stays home. Jesper Wallstedt is confirmed, with a .910 season save rate and .878 in his latest ten appearances. Minnesota has allowed the fewest expected goals per 60 at five-on-five over the last ten, yet the fifth most at four-on-five. That split is why I chose this market."
+        ],
+        [
+          "What +310 is asking",
+          "If he again gets credit in 10 of every 14 games with a Montreal power-play goal, Montreal would need a power-play goal in about 34.1% of games to clear the ticket’s 24.4% break-even rate. If his participation slips to 60%, that requirement rises to 40.7%. Montreal’s season rate is 14/36, or 38.9%. That puts the decision right between the two scenarios."
+        ]
+      ],
+      "price": 310,
+      "under": -450,
+      "comparison": "+310 / −450",
+      "oppid": "8482661",
+      "quick": "I’ll take the premium at +310. Hutson got credit in 10 of the 14 games in which Montreal scored on the power play.",
+      "player": "Lane Hutson",
+      "id": "2026-12-19-04",
+      "book": "BetMGM",
+      "game": "MTL@MIN",
+      "player_id": 8483457,
+      "game_id": 2026020573,
+      "market": "PPP",
+      "line": 0.5,
+      "source": "https://betsharp.com/nhl/player/lane-hutson",
+      "time": "6 PM CT",
+      "forms": [
+        [
+          "Season",
+          "10/36",
+          "27.8%",
+          "0.28"
+        ],
+        [
+          "Road",
+          "4/17",
+          "23.5%",
+          "0.24"
+        ],
+        [
+          "Last 20",
+          "6/20",
+          "30.0%",
+          "0.30"
+        ],
+        [
+          "Prior 10",
+          "2/10",
+          "20.0%",
+          "0.20"
+        ],
+        [
+          "Last 10",
+          "4/10",
+          "40.0%",
+          "0.40"
+        ],
+        [
+          "Last 5",
+          "3/5",
+          "60.0%",
+          "0.60"
+        ]
+      ],
+      "be": "24.4",
+      "norm": "23.0",
+      "marketnote": "BetMGM over / under +310 / −450 implies 23.0% for the over after removing the book’s margin proportionally.",
+      "sources": [
+        [
+          "Player log",
+          "https://api-web.nhle.com/v1/player/8483457/game-log/20262027/2"
+        ],
+        [
+          "Dec 14 game",
+          "https://www.nhl.com/gamecenter/2026020533"
+        ],
+        [
+          "Goalie log",
+          "https://api-web.nhle.com/v1/player/8482661/game-log/20262027/2"
+        ],
+        [
+          "BetSharp",
+          "https://betsharp.com/nhl/player/lane-hutson"
+        ],
+        [
+          "MoneyPuck.com",
+          "https://moneypuck.com/data.htm"
+        ],
+        [
+          "Lines & PP1",
+          "https://fantasyteamadvice.com/nhl/starting-lineups"
+        ],
+        [
+          "Starter status",
+          "https://www.dailyfaceoff.com/starting-goalies/2026-12-19"
+        ]
+      ],
+      "origin": "The 3/5 and 4/10 put Hutson on the shortlist. The +310 payout was the reason I chose him as the longshot despite only six hits in 20.",
+      "test": "The Forge PPP move Storm Current requires the opponent to allow at least 2.05 high-danger shots per 60 at five-on-five in its last ten. Minnesota allowed only 1.37. My case is specific to the Wild at four-on-five, where their expected goals allowed jumped from 6.11 to 9.47 per 60.",
+      "price_text": "The +310 lock needs 24.4%. BetRivers’ +225 requires 30.8%, above his 27.8% season rate and 30.0% last-20 rate. I’ll take the plus price at BetMGM, where his recent increase in power-play opportunity makes the case strongest.",
+      "matchup": [
+        [
+          "MTL 5v5 xG for",
+          "2.67",
+          "2.62",
+          "2.53",
+          "2.72",
+          "2.51"
+        ],
+        [
+          "MIN 5v5 xG against",
+          "2.17",
+          "2.05",
+          "2.32",
+          "1.81",
+          "1.80"
+        ],
+        [
+          "MTL PP xG for",
+          "7.53",
+          "8.20",
+          "6.76",
+          "9.46",
+          "9.28"
+        ],
+        [
+          "MIN PK xG against",
+          "7.02",
+          "7.27",
+          "6.11",
+          "9.47",
+          "11.38"
+        ]
+      ],
+      "trail": [
+        [
+          "12/18",
+          "@BUF",
+          0,
+          "24:15",
+          2,
+          0,
+          "2.45"
+        ],
+        [
+          "12/14",
+          "vs EDM",
+          0,
+          "23:41",
+          5,
+          2,
+          "4.17"
+        ],
+        [
+          "12/12",
+          "@CBJ",
+          1,
+          "20:44",
+          4,
+          1,
+          "4.22"
+        ],
+        [
+          "12/10",
+          "vs ANA",
+          1,
+          "27:03",
+          3,
+          2,
+          "2.77"
+        ],
+        [
+          "12/08",
+          "vs VGK",
+          1,
+          "25:59",
+          5,
+          2,
+          "3.25"
+        ],
+        [
+          "12/06",
+          "vs OTT",
+          0,
+          "27:30",
+          2,
+          0,
+          "3.75"
+        ],
+        [
+          "12/05",
+          "vs FLA",
+          1,
+          "23:37",
+          3,
+          1,
+          "2.98"
+        ],
+        [
+          "12/02",
+          "vs TBL",
+          0,
+          "26:12",
+          3,
+          0,
+          "3.77"
+        ],
+        [
+          "11/30",
+          "@UTA",
+          0,
+          "28:15",
+          1,
+          0,
+          "1.47"
+        ],
+        [
+          "11/28",
+          "@VGK",
+          0,
+          "22:34",
+          3,
+          0,
+          "4.07"
+        ]
+      ],
+      "columns": [
+        "Date",
+        "Opp.",
+        "PPP",
+        "TOI",
+        "Team chances",
+        "Team PPG",
+        "5v4 min"
+      ]
+    }
+  ],
+  "written_utc": "2026-12-19T22:15:14+00:00"
+}
