@@ -6,7 +6,8 @@ import requests
 import streamlit as st
 
 from ssq_grading import _utc
-from ssq_store import CT, check_lock, local_locks, local_results, replay
+from ssq_reports import reports, check_report, evaluate
+from ssq_store import ROOT, CT, check_lock, local_locks, local_results, replay
 
 _BASE = "https://raw.githubusercontent.com/spillja89/Warlord-NHL-Prop-Tool/launch/2026-warlord-readiness/ssq"
 _MARKET = {"Goal": "goals", "Points": "points", "Assists": "assists",
@@ -16,7 +17,7 @@ _MARKET = {"Goal": "goals", "Points": "points", "Assists": "assists",
 @st.cache_data(ttl=120, show_spinner=False)
 def _get(path, bucket):
     r = requests.get(f"{_BASE}/{path}", params={"v": bucket}, timeout=(2, 4))
-    if r.status_code == 404 and path.startswith("locks/"):
+    if r.status_code == 404 and path.startswith(("locks/", "reports/")):
         return None
     r.raise_for_status()
     return r.json()
@@ -40,7 +41,7 @@ def _load(now):
                     locks[day] = check_lock(doc, day)
     except (requests.RequestException, ValueError, KeyError, TypeError):
         offline = True
-    return (*replay(results, locks), offline)
+    return (*replay(results, locks), offline, results.get("reports", {}))
 
 
 def _pct(v):
@@ -118,14 +119,14 @@ def render():
     st.title("SSQ 2.0 Picks")
     st.caption("Independent NHL picks · Prices frozen before puck drop · All times Central")
     try:
-        tickets, totals, offline = _load(now)
+        tickets, totals, offline, saved = _load(now)
     except (KeyError, TypeError, ValueError, OSError):
         st.error("The SSQ records could not be verified. Totals are withheld until the files agree.")
         return
     if offline:
         st.warning("Couldn’t check the latest SSQ files. Showing the saved copy.")
     _stats(totals)
-    slate, record = st.tabs(["Picks by date", "Results and history"])
+    slate, report, record = st.tabs(["Picks by date", "Top props & parlays", "Results and history"])
     with slate:
         today = now.date().isoformat()
         days = sorted({today, *(t["date"] for t in tickets)}, reverse=True)
@@ -136,6 +137,11 @@ def render():
             st.info("No SSQ picks locked for this slate. A day with no picks adds no bets or losses.")
         for t in group:
             _card(t)
+    with report:
+        try:
+            _reports(now, saved)
+        except (KeyError, ValueError, OSError, TypeError, IndexError):
+            st.warning("The latest SSQ write-up could not be verified. The paper record is separate.")
     with record:
         st.subheader("Performance by ticket type")
         st.dataframe([{"Type": t["category"], "W–L": f'{t["wins"]}–{t["losses"]}',
@@ -153,3 +159,65 @@ def render():
     st.caption("Paper record only. Morning grading uses official NHL scores and scoring credits. "
                "Unresolved players remain pending. A parlay counts as one ticket. "
                "SSQ records stay separate from Warlord, Played and Tail.")
+
+
+def _reports(now, saved):
+    docs = reports()
+    for day, entry in saved.items():
+        docs.setdefault(day, entry["lock"])
+    today = now.date().isoformat()
+    if today not in docs:
+        try:
+            fresh = _get(f"reports/{today}.json", int(now.timestamp()) // 120)
+            if fresh:
+                docs[today] = check_report(fresh, today)
+        except requests.RequestException:
+            st.caption("Couldn’t check for a new report. Showing saved reports only.")
+    if not docs:
+        st.info("No pregame reports yet.")
+        return
+    day = st.selectbox("Pregame report", sorted(docs, reverse=True), key="ssq_report_date")
+    doc = docs[day]
+    refs, outcomes = evaluate(doc, saved.get(day))
+    by_id = {t["id"]: t for t in doc["tickets"]}
+    st.caption(f'Frozen {_time(doc["locked_utc"])} · Standalone prices checked pregame · '
+               'Combo outcomes are tracked separately. Only priced tickets in Picks by date count toward ROI.')
+    path = ROOT / "reports" / f"{day}.html"
+    if path.is_file():
+        st.download_button("Download the full pregame report", path.read_bytes(),
+                           file_name=f"SSQ-{day}.html", mime="text/html", key=f"ssq_download_{day}")
+    st.subheader("Top pick for each prop")
+    rows = []
+    for key in doc["top"]:
+        t, ref = by_id[key], refs[key]
+        leg = t["legs"][0]
+        a, b, c = t["hits"]
+        rows.append({"Pick": _leg(leg), "Matchup": leg["game"], "Odds": f'{t["odds"]:+d}',
+                     "Book": t["book"], "BE": _pct(ref["be_pct"]), "L5": f"{a}/5",
+                     "L10": f"{b}/10", "L20": f"{c}/20", "Result": ref["status"].title()})
+    st.dataframe(rows, hide_index=True, width="stretch")
+    st.caption("Recent hit rates use the games before the lock. Repeated players share the same matchup risk.")
+    st.subheader("Three-leg options")
+    st.caption("These tickets overlap. Treat them as alternatives. The book sets the combined price and boost eligibility.")
+    for ticket in doc["combos"]:
+        kind = ticket["kind"]
+        with st.container(border=True):
+            st.markdown(f'**{kind} · {ticket["title"]}** &nbsp; · &nbsp; {outcomes[kind]}')
+            for key in ticket["refs"]:
+                t, ref = by_id[key], refs[key]
+                leg = t["legs"][0]
+                status = "" if ref["status"] == "PENDING" else " · " + ref["status"].title()
+                st.markdown(f'[{_leg(leg)}]({t["source"]}) · **{t["odds"]:+d}** · '
+                            f'{t["book"]} · {leg["game"]} · {_time(leg["start_utc"])}{status}')
+            st.write(ticket["note"])
+    st.subheader("Why these picks")
+    for key in doc["top"] + doc["extra"]:
+        t = by_id[key]
+        leg = t["legs"][0]
+        with st.expander(_leg(leg)):
+            st.write(t["rationale"])
+            a, b, c = t["hits"]
+            st.caption(f'{leg["game"]} · {_time(leg["start_utc"])} · {a}/5 · {b}/10 · {c}/20 · '
+                       f'[{t["book"]} {t["odds"]:+d}]({t["source"]}) · BE {_pct(refs[key]["be_pct"])}')
+    st.caption("Sources include the saved pregame game logs, linked BetSharp prices and "
+               "[projected lines and units](https://fantasyteamadvice.com/nhl/starting-lineups).")

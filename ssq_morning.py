@@ -5,6 +5,7 @@ from copy import deepcopy
 from datetime import datetime, date, timedelta
 
 from ssq_grading import grade_tickets
+from ssq_reports import reports, check_report, evaluate
 from ssq_store import ROOT, CT, check_lock, local_locks, local_results, replay, dump
 
 
@@ -18,17 +19,13 @@ def publication(path):
     return history[0]
 
 
-def run(root, today, fetch, published=publication):
-    locks = local_locks(root)
-    old = local_results(root)
-    data = deepcopy(old)
-    slates = data["slates"]
+def _update(folder, locks, slates, today, fetch, published, check):
     if slates.keys() - locks.keys():
         raise ValueError("A published lock is missing")
     errors = []
     for day, doc in locks.items():
-        stamped = published(root / "locks" / f"{day}.json")
-        check_lock(doc, day, stamped)
+        stamped = published(folder / f"{day}.json")
+        check(doc, day, stamped)
         prev = slates.get(day)
         if prev and (doc != prev["lock"] or stamped != prev["published_utc"]):
             raise ValueError(f"Changed published ticket on {day}")
@@ -60,6 +57,28 @@ def run(root, today, fetch, published=publication):
                 entry["games"][str(gid)] = rows
             except Exception as exc:
                 errors.append(f"{gid} still awaiting complete results ({type(exc).__name__})")
+    return errors
+
+
+def run(root, today, fetch, published=publication):
+    locks = local_locks(root)
+    old = local_results(root)
+    data = deepcopy(old)
+    slates = data["slates"]
+    errors = _update(root / "locks", locks, slates, today, fetch, published, check_lock)
+    # Evaluate the addendum separately. Its component props never enter the unit record.
+    try:
+        saved = deepcopy(data.get("reports", {}))
+        docs = reports(root)
+        errors.extend(_update(root / "reports", docs, saved, today, fetch, published, check_report))
+        for day, entry in saved.items():
+            refs, outcomes = evaluate(docs[day], entry)
+            entry["outcomes"] = outcomes
+            entry["props"] = {k: v["status"] for k, v in refs.items()}
+        if saved:
+            data["reports"] = saved
+    except (ValueError, OSError, KeyError, TypeError, subprocess.SubprocessError) as exc:
+        errors.append(f"SSQ report verification failed ({type(exc).__name__})")
     replay(data, locks)
     historical, history_totals = replay(data, {k: v["lock"] for k, v in slates.items()})
     if slates:

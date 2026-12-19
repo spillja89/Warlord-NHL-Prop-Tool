@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SSQ 2.0 Picks | NHL | December 19, 2026</title>
+<style>
+:root{--ink:#122b41;--muted:#4b6475;--ice:#eff5f8;--teal:#006e68;--line:#ccdae2;--green:#c3f5e6;--gold:#ffce77}
+*{box-sizing:border-box}
+body{margin:0;background:#e6edf1;color:var(--ink);font:16px/1.45 "Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1020px;margin:24px auto;padding:0 14px}
+header,section{background:white;padding:clamp(16px,4vw,40px);border-radius:16px}
+header{background:var(--ink);color:white;border-top:6px solid #2fcab0}
+section{margin-top:16px}
+h1,h2,h3,p{margin:0}
+h1,h2{letter-spacing:-.04em;line-height:1.08}
+h1{font-size:clamp(35px,6vw,60px);margin:15px 0 9px}
+h2{font-size:clamp(25px,4vw,36px);margin:5px 0 11px}
+h3{font-size:19px;line-height:1.25}
+header p{color:#dfebf3}
+header b{color:var(--green)}
+.top,.cardhead,.meta,.score,.flex{display:flex;align-items:center;justify-content:space-between;gap:9px;flex-wrap:wrap}
+.top,.kicker,.pill,dt{font-size:12px;text-transform:uppercase;font-weight:750;letter-spacing:.1em}
+.top{color:var(--green)}
+.kicker{color:var(--teal)}
+a{color:var(--teal);text-underline-offset:3px;text-decoration-thickness:1px}
+a:focus-visible{outline:3px solid #cf7737}
+nav{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;margin-top:20px}
+nav a{color:white}
+.lead,.fine,.sub,footer{color:var(--muted)}
+.lead{max-width:85ch}
+.fine,.sub,footer{font-size:14px}
+article{margin:18px 0 0;border:1px solid var(--line);border-radius:12px;overflow:hidden;break-inside:avoid}
+.cardhead{padding:13px 16px;background:var(--ice)}
+.pill{border:1px solid var(--teal);padding:3px 8px;border-radius:5px;color:var(--teal);font-size:11px}
+.priority{border:2px solid var(--teal)}
+.priority .cardhead{background:#e4f8f2}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{padding:8px 10px;text-align:right}
+th:first-child,td:first-child{padding-left:16px;text-align:left}
+th:nth-child(2),td:nth-child(2){text-align:left}
+th:last-child,td:last-child{padding-right:16px}
+th{font-size:12px;color:var(--muted);font-weight:650}
+td{border-top:1px solid #dbe5eb}
+.name{font-weight:700;color:var(--ink)}
+td small{display:block;color:var(--muted);font-size:12px;letter-spacing:.02em}
+td strong{color:var(--teal)}
+.note{font-size:15px;padding:12px 16px;border-top:1px solid var(--line)}
+aside{margin:16px 0 0;background:#f8f5ec;border-left:4px solid #c77f19;padding:13px 16px;border-radius:4px;break-inside:avoid}
+aside p+p{margin-top:7px}
+.match{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:15px 0}
+.match div{border-left:3px solid var(--teal);padding:4px 12px;background:var(--ice)}
+.match span{display:block;font-weight:700;font-size:22px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:18px 0}
+.grid article{padding:17px;margin:0}
+.grid h3{font-size:22px;margin:9px 0 2px}
+.money{font-size:25px;line-height:1;font-weight:750;color:var(--teal)}
+.score{margin:14px 0 0}
+dl{margin:14px 0;display:grid;grid-template-columns:repeat(3,1fr);background:var(--ice);padding:9px;border-radius:7px}
+dl div{text-align:center}
+dl div+div{border-left:1px solid var(--line)}
+dt{color:var(--muted);font-size:11px}
+dd{margin:0;font-size:19px;font-weight:750}
+footer{border-top:1px solid var(--line);padding-top:13px}
+footer p+p{margin-top:6px}
+.mobile{display:none}
+@media screen and (max-width:760px){
+main{margin:8px auto;padding:0 8px}
+.grid{grid-template-columns:1fr}
+.match{grid-template-columns:1fr}
+.cardhead,.note,.grid article{padding:12px}
+header,section{border-radius:12px}
+.top{font-size:11px}
+table,tbody{display:block}
+thead{position:absolute;clip-path:inset(50%);height:1px;width:1px;overflow:hidden}
+tr{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));padding:11px 12px;gap:5px 0}
+tr+tr{border-top:1px solid var(--line)}
+td,td:first-child,td:last-child{padding:0;border:0}
+td:first-child{grid-column:span 3}
+td:nth-child(2){grid-column:span 3;text-align:right}
+td:nth-child(n+3){grid-column:span 2;text-align:left;color:var(--muted);font-size:13px}
+td:nth-child(5){text-align:right}
+td:nth-child(4){text-align:center}
+.mobile{display:inline}
+}
+@page{size:auto;margin:12mm}
+@media print{
+body{background:white;font:10pt/1.32 Arial,sans-serif}
+main{padding:0;margin:0;max-width:none}
+header,section{color:var(--ink);background:white;margin:0;padding:0;border-radius:0}
+header{border-top:3px solid var(--teal);padding:8px 0 12px}
+header p,.top,header b{color:var(--ink)}
+h1{font-size:24pt;margin:4px 0}
+h2{font-size:18pt;margin:3px 0 6px}
+h3,.grid h3{font-size:12pt}
+nav,.mobile{display:none}
+#props,#singles{break-before:page}
+.kicker,.pill,.top,dt{font-size:8pt}
+.fine,.sub,footer{font-size:9pt}
+article,aside{margin:9px 0 0}
+.cardhead,.note,aside{padding:5px 9px}
+.note,td{font-size:9.5pt}
+td,th,td:first-child,th:first-child,td:last-child,th:last-child{padding:3px 7px}
+td small,th{font-size:8pt}
+.match{margin:8px 0}
+.match span{font-size:13pt}
+.grid{gap:10px;margin:12px 0}
+.grid article{padding:10px}
+.grid h3{margin-top:5px}
+.money{font-size:15pt}
+.score,dl{margin-top:8px}
+dl{padding:5px;margin-bottom:8px}
+dd{font-size:13pt}
+}
+</style>
+</head>
+<body><main>
+<header>
+<div class="top"><span>NHL &nbsp; / &nbsp; Pregame edition</span><span>Saturday &nbsp; · &nbsp; Dec 19, 2026 &nbsp; · &nbsp; CT</span></div>
+<h1>SSQ 2.0 Picks</h1>
+<p><b>Four paper singles locked at 3:09 PM CT.</b> The three parlay ideas and six prop rankings were frozen at 3:18 PM CT. Only the four singles count toward the SSQ record.</p>
+<nav aria-label="Jump to"><a href="#parlays">Parlay ideas</a><a href="#props">Top picks by prop</a><a href="#sharks">Sharks overlap</a><a href="#singles">Locked singles</a></nav>
+</header>
+<section id="parlays">
+<p class="kicker">BetMGM &nbsp; / &nbsp; Three alternatives</p>
+<h2>My first choice is the SGP+</h2>
+<p class="lead">I’d keep the two Sharks together and take Laferriere’s shots for the third leg. A Celebrini assist on a Stenberg goal could cover both Sharks, and the shots leg can hit without a goal.</p>
+<aside><p><strong>All three are ideas only.</strong> There’s no confirmed combined price or boost. The tickets overlap, so taking all three would repeat exposure. No parlay has been booked or included in ROI.</p></aside>
+<p class="fine" style="margin-top:12px">L5, L10 and L20 count games that cleared the line in the saved pregame logs. BE is the break-even rate for each quoted leg. Player links open BetSharp.</p>
+<article class="priority"><div class="cardhead"><h3>SGP+ · Two games</h3><span class="pill">Boost candidate</span></div><table><thead><tr><th scope="col">Player · game CT</th><th scope="col">Pick</th><th scope="col">L5</th><th scope="col">L10</th><th scope="col">L20</th></tr></thead><tbody><tr><td><a class="name" href="https://betsharp.com/nhl/player/macklin-celebrini">Macklin Celebrini</a><small>SJS @ VAN · 9 PM</small></td><td>1+ assist <strong>-160</strong><small>61.5% BE</small></td><td><span class="mobile">L5 </span>5/5</td><td><span class="mobile">L10 </span>8/10</td><td><span class="mobile">L20 </span>15/20</td></tr><tr><td><a class="name" href="https://betsharp.com/nhl/player/ivar-stenberg">Ivar Stenberg</a><small>SJS @ VAN · 9 PM</small></td><td>1+ point <strong>-185</strong><small>64.9% BE</small></td><td><span class="mobile">L5 </span>5/5</td><td><span class="mobile">L10 </span>10/10</td><td><span class="mobile">L20 </span>15/20</td></tr><tr><td><a class="name" href="https://betsharp.com/nhl/player/alex-laferriere">Alex Laferriere</a><small>LAK @ CBJ · 6 PM</small></td><td>3+ SOG <strong>-135</strong><small>57.4% BE</small></td><td><span class="mobile">L5 </span>4/5</td><td><span class="mobile">L10 </span>8/10</td><td><span class="mobile">L20 </span>15/20</td></tr></tbody></table><p class="note">The two San Jose legs are linked. Check that the boost applies and compare the actual combined quote before deciding.</p></article><article><div class="cardhead"><h3>Same-game parlay · All Sharks</h3><span class="pill">9 PM CT</span></div><table><thead><tr><th scope="col">Player · game CT</th><th scope="col">Pick</th><th scope="col">L5</th><th scope="col">L10</th><th scope="col">L20</th></tr></thead><tbody><tr><td><a class="name" href="https://betsharp.com/nhl/player/macklin-celebrini">Macklin Celebrini</a><small>SJS @ VAN · 9 PM</small></td><td>1+ assist <strong>-160</strong><small>61.5% BE</small></td><td><span class="mobile">L5 </span>5/5</td><td><span class="mobile">L10 </span>8/10</td><td><span class="mobile">L20 </span>15/20</td></tr><tr><td><a class="name" href="https://betsharp.com/nhl/player/ivar-stenberg">Ivar Stenberg</a><small>SJS @ VAN · 9 PM</small></td><td>1+ point <strong>-185</strong><small>64.9% BE</small></td><td><span class="mobile">L5 </span>5/5</td><td><span class="mobile">L10 </span>10/10</td><td><span class="mobile">L20 </span>15/20</td></tr><tr><td><a class="name" href="https://betsharp.com/nhl/player/will-smith">Will Smith</a><small>SJS @ VAN · 9 PM</small></td><td>1+ point <strong>-165</strong><small>62.3% BE</small></td><td><span class="mobile">L5 </span>5/5</td><td><span class="mobile">L10 </span>8/10</td><td><span class="mobile">L20 </span>13/20</td></tr></tbody></table><p class="note">Smith replaces Laferriere. All three Sharks could share the scoring on one goal, but a quiet first line could sink the entire ticket.</p></article><article><div class="cardhead"><h3>Parlay of the night · Three games</h3><span class="pill">6 PM CT</span></div><table><thead><tr><th scope="col">Player · game CT</th><th scope="col">Pick</th><th scope="col">L5</th><th scope="col">L10</th><th scope="col">L20</th></tr></thead><tbody><tr><td><a class="name" href="https://betsharp.com/nhl/player/jason-robertson">Jason Robertson</a><small>DAL @ WPG · 6 PM</small></td><td>1+ assist <strong>+115</strong><small>46.5% BE</small></td><td><span class="mobile">L5 </span>3/5</td><td><span class="mobile">L10 </span>6/10</td><td><span class="mobile">L20 </span>12/20</td></tr><tr><td><a class="name" href="https://betsharp.com/nhl/player/alex-laferriere">Alex Laferriere</a><small>LAK @ CBJ · 6 PM</small></td><td>3+ SOG <strong>-135</strong><small>57.4% BE</small></td><td><span class="mobile">L5 </span>4/5</td><td><span class="mobile">L10 </span>8/10</td><td><span class="mobile">L20 </span>15/20</td></tr><tr><td><a class="name" href="https://betsharp.com/nhl/player/quinn-hughes">Quinn Hughes</a><small>MTL @ MIN · 6 PM</small></td><td>1+ assist <strong>-165</strong><small>62.3% BE</small></td><td><span class="mobile">L5 </span>3/5</td><td><span class="mobile">L10 </span>8/10</td><td><span class="mobile">L20 </span>17/20</td></tr></tbody></table><p class="note">Multiplying these three standalone prices gives about <strong>+501</strong> and <strong>16.6% break-even</strong> for illustration. BetMGM’s actual parlay quote is unconfirmed.</p></article></section><section id="props"><p class="kicker">NHL &nbsp; / &nbsp; December 19, 2026</p><h2>Top pick for each prop</h2><p class="lead">These six choices are for comparison. They add no paper bets to the four locked singles. Four of the six choices depend on the Sharks’ offense.</p><article><table><thead><tr><th scope="col">Player · game CT</th><th scope="col">Pick</th><th scope="col">L5</th><th scope="col">L10</th><th scope="col">L20</th></tr></thead><tbody><tr><td><a class="name" href="https://betsharp.com/nhl/player/ivar-stenberg">Ivar Stenberg</a><small>SJS @ VAN · 9 PM</small></td><td>1+ point <strong>-185</strong><small>BetMGM · 64.9% BE</small></td><td><span class="mobile">L5 </span>5/5</td><td><span class="mobile">L10 </span>10/10</td><td><span class="mobile">L20 </span>15/20</td></tr><tr><td><a class="name" href="https://betsharp.com/nhl/player/macklin-celebrini">Macklin Celebrini</a><small>SJS @ VAN · 9 PM</small></td><td>2+ points <strong>+108</strong><small>FanDuel · 48.1% BE</small></td><td><span class="mobile">L5 </span>3/5</td><td><span class="mobile">L10 </span>6/10</td><td><span class="mobile">L20 </span>12/20</td></tr><tr><td><a class="name" href="https://betsharp.com/nhl/player/jason-robertson">Jason Robertson</a><small>DAL @ WPG · 6 PM</small></td><td>1+ assist <strong>+115</strong><small>BetMGM · 46.5% BE</small></td><td><span class="mobile">L5 </span>3/5</td><td><span class="mobile">L10 </span>6/10</td><td><span class="mobile">L20 </span>12/20</td></tr><tr><td><a class="name" href="https://betsharp.com/nhl/player/ivar-stenberg">Ivar Stenberg</a><small>SJS @ VAN · 9 PM</small></td><td>1+ goal <strong>+185</strong><small>DraftKings · 35.1% BE</small></td><td><span class="mobile">L5 </span>4/5</td><td><span class="mobile">L10 </span>6/10</td><td><span class="mobile">L20 </span>10/20</td></tr><tr><td><a class="name" href="https://betsharp.com/nhl/player/alex-laferriere">Alex Laferriere</a><small>LAK @ CBJ · 6 PM</small></td><td>3+ SOG <strong>-135</strong><small>BetMGM · 57.4% BE</small></td><td><span class="mobile">L5 </span>4/5</td><td><span class="mobile">L10 </span>8/10</td><td><span class="mobile">L20 </span>15/20</td></tr><tr><td><a class="name" href="https://betsharp.com/nhl/player/macklin-celebrini">Macklin Celebrini</a><small>SJS @ VAN · 9 PM</small></td><td>1+ power-play point <strong>+130</strong><small>BetMGM · 43.5% BE</small></td><td><span class="mobile">L5 </span>3/5</td><td><span class="mobile">L10 </span>6/10</td><td><span class="mobile">L20 </span>9/20</td></tr></tbody></table><p class="note"><strong>Why Stenberg for a goal?</strong> His individual expected goals averaged 0.49 per game over his last five, up from 0.35 over his last twenty in the saved pregame logs.</p></article>
+<aside><p><strong>Matchup context.</strong> The <a href="https://fantasyteamadvice.com/nhl/starting-lineups">Fantasy Team Advice projections</a> put Celebrini, Stenberg and Smith on San Jose’s first line and first power-play unit. The other players here also project on their teams’ first power-play units. Lineups can change.</p>
+<p>Vancouver’s penalty kill has allowed <strong>11.15 expected goals per 60 shorthanded minutes</strong> this season in the saved pregame tracker. That describes chance quality and volume. It doesn’t predict how often San Jose will go on the power play.</p></aside><div id="sharks" style="margin:22px 0 10px">
+<p class="kicker">San Jose at Vancouver &nbsp; / &nbsp; Matched games</p>
+<h3 style="margin-top:5px">What adding Smith changes</h3>
+<div class="match">
+<div>Celebrini assist + Stenberg point<span>5/5 · 8/10 · 12/20</span></div>
+<div>Same pair + Smith point<span>5/5 · 7/10 · 9/20</span></div>
+</div>
+<p>All required legs hit together in each of the last five shared games. In the earlier ten of those twenty, the pair hit 4/10 and the trio hit 2/10. I’d keep the pair because it leaves one fewer player who has to score a point.</p>
+<p class="fine" style="margin-top:8px">The counts use the same game dates in the saved pregame logs. They describe the Sharks legs only. The SGP+ still needs Laferriere’s shots.</p>
+</div>
+</section>
+<section id="singles">
+<p class="kicker">SSQ record &nbsp; / &nbsp; December 19, 2026</p>
+<h2>Four locked paper picks</h2>
+<p class="lead">One unit per pick, four units total. The prices and picks below were frozen together at 3:09 PM CT. Only these four affect units and ROI. The three combos are tracked for hits and misses separately.</p>
+<div class="grid"><article><div class="meta"><span class="kicker">01 &nbsp; / &nbsp; Single</span><span class="sub">DAL @ WPG · 6 PM CT</span></div><h3><a class="name" href="https://betsharp.com/nhl/player/jason-robertson">Jason Robertson</a></h3><p>1+ assist</p><div class="score"><strong class="money">+115</strong><span>BetMGM · 46.5% BE</span></div><dl><div><dt>L5</dt><dd>3/5</dd></div><div><dt>L10</dt><dd>6/10</dd></div><div><dt>L20</dt><dd>12/20</dd></div></dl><p>He recorded an assist in 12 of 20 games. At plus money, I prefer one Dallas assist pick over tying two picks to the same team.</p></article><article><div class="meta"><span class="kicker">02 &nbsp; / &nbsp; Single</span><span class="sub">LAK @ CBJ · 6 PM CT</span></div><h3><a class="name" href="https://betsharp.com/nhl/player/alex-laferriere">Alex Laferriere</a></h3><p>3+ SOG</p><div class="score"><strong class="money">-135</strong><span>BetMGM · 57.4% BE</span></div><dl><div><dt>L5</dt><dd>4/5</dd></div><div><dt>L10</dt><dd>8/10</dd></div><div><dt>L20</dt><dd>15/20</dd></div></dl><p>His shots cleared this line in 15 of 20 games. He can get there without scoring, which gives this pick a different path from the other singles.</p></article><article><div class="meta"><span class="kicker">03 &nbsp; / &nbsp; Single</span><span class="sub">SJS @ VAN · 9 PM CT</span></div><h3><a class="name" href="https://betsharp.com/nhl/player/macklin-celebrini">Macklin Celebrini</a></h3><p>2+ points</p><div class="score"><strong class="money">+108</strong><span>FanDuel · 48.1% BE</span></div><dl><div><dt>L5</dt><dd>3/5</dd></div><div><dt>L10</dt><dd>6/10</dd></div><div><dt>L20</dt><dd>12/20</dd></div></dl><p>He had multiple points in 6 of 10 and 12 of 20. Vancouver’s penalty kill is part of the appeal, but this single needs two points from him.</p></article><article><div class="meta"><span class="kicker">04 &nbsp; / &nbsp; Longshot</span><span class="sub">MTL @ MIN · 6 PM CT</span></div><h3><a class="name" href="https://betsharp.com/nhl/player/lane-hutson">Lane Hutson</a></h3><p>1+ power-play point</p><div class="score"><strong class="money">+310</strong><span>BetMGM · 24.4% BE</span></div><dl><div><dt>L5</dt><dd>3/5</dd></div><div><dt>L10</dt><dd>4/10</dd></div><div><dt>L20</dt><dd>6/20</dd></div></dl><p>The recent 3/5 stands out, but he hit only 6/20. Getting enough power-play time for Montreal is a real risk at this price.</p></article></div><footer style="margin-top:18px">
+<p><strong>Reading the numbers.</strong> Each form window includes the shorter windows. A 5/5 run can end in the next game. Historical hit rates don’t give tonight’s win probability. SOG means shots on goal.</p>
+<p><strong>Sources.</strong> The December 19 SSQ lock supplies the four singles, books and prices. All form counts come from the saved pregame player logs. Linked BetSharp pages can change after the snapshot. Game times are Central.</p>
+</footer>
+</section></main></body></html>
