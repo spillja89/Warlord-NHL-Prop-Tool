@@ -216,6 +216,7 @@ def render(st,frame):
             st.caption(str(r.get('Game',''))+' · Book break-even '+format(1/(1+(price/100 if price>0 else -100/price)),'.1%'))
             st.write(f'**{name}** · {h:.0f}/{n:.0f} · {h/n:.1%} · {units:+.2f}u · {roi:+.1f}% ROI')
             st.caption(why)
+            if m=="PPP":st.markdown(pp_panel(r),unsafe_allow_html=True)
             with st.expander('Inspect · conditions, recent results and other matches'):
                 for move,*_ in sorted(group,key=priority,reverse=True):
                     _,market,_,floor,key,why=records[move]
@@ -227,3 +228,100 @@ def render(st,frame):
                         h,n,games,units,roi,be,players=info[key,sec]
                         st.caption(f'{title} · {h:.0f}/{n:.0f} · {h/n:.1%} · BE {be:.1f}% · {players:.0f} players · {games:.0f} games · {units:+.2f}u · {roi:+.1f}% ROI')
     st.caption('Source · MoneyPuck.com and NHL game reports. Changes compare the last five appearances with the previous five. Missing inputs skip the affected move.')
+
+# Display only. These summaries are never passed to matches, capture or ranking.
+def _pp_windows(src,day):
+    players,teams,official={},{},{}
+    stop=int(day.replace('-',''))
+    for kind in ('skaters','teams'):
+        df=src.get(kind)
+        if df is None:continue
+        df=df[df.gameId.between(2026020001,2026029999)&(df.gameDate<stop)]
+        if kind=='skaters':
+            for pid,g in df[df.situation=='5on4'].groupby('playerId'):
+                h=g.sort_values('gameDate')
+                if h.gameDate.duplicated().any() or h.gameId.duplicated().any():continue
+                v=h.OnIce_F_xGoals
+                players[pid]=(list(h.gameDate),[v.tail(n).mean(skipna=False) if len(v)>=n else None for n in (20,10,5)])
+        else:
+            # Opposing 4v5 xGA is the attacking side's 5v4 xGF in the same game.
+            pk=df[df.situation=='4on5']
+            pairs=pk.merge(pk,on=['gameId','gameDate'],suffixes=('','_other'))
+            pairs=pairs[pairs.team!=pairs.team_other]
+            for code,g in pairs.groupby('team'):
+                h=g.sort_values('gameDate')
+                if h.gameId.duplicated().any() or h.gameDate.duplicated().any():continue
+                for side,suffix in [('PP','_other'),('PK','')]:
+                    rates=[]
+                    for n in (20,10,5):
+                        z=h.tail(n)
+                        secs=z['iceTime'+suffix].sum(skipna=False)
+                        xg=z['xGoalsAgainst'+suffix].sum(skipna=False)
+                        rates.append(3600*xg/secs if len(z)==n and secs>0 else None)
+                    teams[code,side]=(len(h),rates)
+    for gid,d,a,b,x,y in src.get('official',[]):
+        if d<day:
+            official.setdefault(a,[]).append((d,gid,y))
+            official.setdefault(b,[]).append((d,gid,x))
+    return players,teams,official
+
+@lru_cache(maxsize=2)
+def _pp_display_source(day,hour):
+    return _pp_windows(sources(day),day)
+
+def pp_panel(row):
+    from html import escape
+    day=str(row.get('Date',''))[:10]
+    team,opp=str(row.get('Team','')),str(row.get('Opp',''))
+    players,teams,official={},{},{}
+    if '2026-09-29'<=day<'2027-05-01':
+        try:
+            players,teams,official=_pp_display_source(day,int(time.time()/3600))
+        except Exception:
+            # A source outage must leave the saved values and the card usable.
+            pass
+    def number(x):
+        v=_num(x)
+        return v if v>=0 else None
+    dates,values=players.get(_num(row.get('Player_ID')),([],[]))
+    try:
+        log=json.loads(row.get('Form_Log'))
+        if log['season']!='2026-27' or sorted(int(x['d'].replace('-','')) for x in log['games'])!=dates:
+            values=[]
+    except (KeyError,TypeError,ValueError):values=[]
+    player=[number(row.get('PP_OnIce_xG_per_game'))]
+    for i,n in enumerate((20,10,5)):
+        key=f'PP_OnIce_xG_L{n}'
+        v=number(row.get(key+'_per_game'))
+        if row.get(key+'_Status','Ready')!='Ready' or _num(row.get(key+'_Games',n))!=n:v=None
+        player.append(v if v is not None else number(values[i]) if values else None)
+    def side(code,mode,gp,base):
+        count,rates=teams.get((code,mode),(None,[]))
+        return [number(row.get(base))]+([number(v) for v in rates] if count==_num(row.get(gp)) else [None]*3)
+    attack=side(team,'PP','Team_GP','Team_PP_xGF60')
+    defense=side(opp,'PK','Opp_Team_GP','Opp_PK_xGA60')
+    def fmt(x,d):
+        return '—' if x is None else f'{x:.{d}f}'
+    def line(label,vals,d=2):
+        return '<span style="text-align:left">'+escape(label)+'</span>'+''.join('<strong>'+fmt(x,d)+'</strong>' for x in vals)
+    delta=player[2]/player[0]-1 if player[0] and player[2] is not None else None
+    trend='—' if delta is None else ('↑ ' if delta>0 else '↓ ' if delta<0 else '')+f'{delta:+.1%}'
+    hist=sorted(official.get(opp,[]))
+    pk=[None]*4
+    hits='—'
+    if len(hist)==_num(row.get('Opp_Team_GP')) and len(set(x[1] for x in hist))==len(hist):
+        for i,n in enumerate((len(hist),20,10,5)):
+            if n and len(hist)>=n:
+                goals=sum(x[2][0] for x in hist[-n:])
+                chances=sum(x[2][1] for x in hist[-n:])
+                if chances:pk[i]=100*(1-goals/chances)
+                if n==10:hits=str(sum(x[2][0]>0 for x in hist[-10:]))+'/10'
+    return (
+        '<div style="border:1px solid #8296b877;border-radius:10px;padding:10px;margin:10px 0;line-height:1.55">'
+        '<div style="font-size:13px;font-weight:700">PP on-ice xG/game · L10 vs season '+trend+'</div>'
+        '<div style="display:grid;grid-template-columns:minmax(0,1.9fr) repeat(4,minmax(0,1fr));gap:4px;text-align:right;font-size:clamp(10px,2.6vw,13px)">'
+        '<span></span><span>Season</span><span>L20</span><span>L10</span><span>L5</span>'
+        +line('Player on ice',player,3)+line(team+' PP xGF/60',attack)+line(opp+' PK xGA/60',defense)
+        +line(opp+' PK %',pk,1)+'</div><div style="font-size:12px;margin-top:5px">'
+        +escape(opp)+' allowed 1+ PP goal · '+hits+' last 10</div>'
+        '<div style="font-size:11px;opacity:.82">5v4 offense · 4v5 defense · NHL PK across all strengths · — unavailable</div></div>')
