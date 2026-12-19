@@ -6049,6 +6049,11 @@ def build_tracker(today_local: date, debug: bool = False, api_key: str | None = 
     # Research capture only, after all existing move rules have been evaluated.
     from individual_xg_windows import attach_capture
     tracker = attach_capture(tracker, recent_goal_form, today_local.isoformat(), season_start)
+    try:
+        from forge_live import capture as capture_forge_profiles
+        tracker = capture_forge_profiles(tracker, today_local.isoformat())
+    except Exception as exc:
+        print(f"[Forge] Capture unavailable ({type(exc).__name__})")
 
     out_path = os.path.join(OUTPUT_DIR, f"tracker_{today_local.isoformat()}_{stamp}.csv")
     from slate_snapshot_store import atomic_tracker_csv
