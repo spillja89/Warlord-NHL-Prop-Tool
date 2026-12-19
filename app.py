@@ -5414,7 +5414,13 @@ if page == "⚔️ Warlords of the Night":
     if source == "latest" and "StartTimeUTC" in _hot_frame:
         _hot_starts = pd.to_datetime(_hot_frame["StartTimeUTC"], utc=True, errors="coerce")
         _hot_frame = _hot_frame.loc[~(_hot_starts.notna() & _hot_starts.add(pd.Timedelta(minutes=10)).le(pd.Timestamp.now(tz="UTC")))].copy()
-    hot_players_banner(_hot_frame)
+    if source == 'latest' and 'Forge_Version' in night_df.columns:
+        from forge_live import render as render_forge_moves
+        render_forge_moves(st, night_df)
+        from hot_players import scan as scan_hot
+        st.info(f"🔥 Hot Players · {len(scan_hot(_hot_frame.to_dict('records'))['hot'])} priced props hit at least 7/10. Open Hot Players in the sidebar.")
+    else:
+        hot_players_banner(_hot_frame)
     priced_boards = rank_priced_slate(night_df)
     position_data, _position_error = _position_sog_for_day(slate_day)
     _add_position_sog_to_cards(priced_boards["Jungle"], position_data)
@@ -7885,6 +7891,15 @@ elif page == "📊 Results":
                 st.warning(f"Could not read {price_file.name} for the price audit: {error}")
         if research_frames:
             research_grades = pd.concat(research_frames, ignore_index=True)
+            if "Forge_Version" in research_grades:
+                from forge_live import returns as forge_forward_returns
+                st.subheader("⚒ Forge · forward results")
+                st.caption("Only finalized frozen matches from Dec 19 onward. One unit per recorded price. Overlapping moves are reported separately.")
+                _forge_results = forge_forward_returns(research_grades)
+                if _forge_results:
+                    st.dataframe(pd.DataFrame(_forge_results), hide_index=True, width="stretch")
+                else:
+                    st.caption("Waiting for settled Forge matches.")
             from pp_tracking import tracking_summary as _pp_tracking_summary
             from grade_daily_tracker import move_results as _frozen_move_results
             pp_tracking = _pp_tracking_summary(research_grades, _frozen_move_results(research_grades))
