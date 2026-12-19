@@ -52,8 +52,86 @@ def _shown(q):
     f=q['form'];r=q['row'];avg=f['L10']['average']
     return {'Player':q['Player'],'Matchup · CT':q['matchup'],'Over line':q['line'],'Odds':f"{q['odds']:+g}",'Book':q['book'],'L5':f['L5']['rate'],'L10':f['L10']['rate'],'L20':f['L20']['rate'],'Records · L5 / L10 / L20':' / '.join(_record(f[w]) for w in ('L5','L10','L20')),'L10 average':round(avg,2),'BE %':round(q['BE'],1),'L10 − BE (pp)':round(q['L10_minus_BE'],1),'Streak':f['streak'],'Lineup':text(r.get('Lineup_Status')) or 'Not verified'}
 
+def _forge_match(r, market, now):
+    """Only evaluate a complete saved 2026-27 pregame record."""
+    from math import isfinite
+    def val(key):
+        try:
+            x=float(r.get(key))
+            return x if isfinite(x) else None
+        except (ValueError,TypeError):
+            return None
+    assist=market=='Assists'
+    day=str(r.get('Date'))[:10]
+    if str(r.get('Matrix_'+market))!='Green':return
+    start=pd.to_datetime(r.get('StartTimeUTC'),utc=True,errors='coerce')
+    checked=pd.to_datetime(r.get('Odds_Checked_UTC'),utc=True,errors='coerce')
+    if not checked<=now<start:
+        return
+    conf=val('Conf_'+market)
+    if conf is None or conf<(88 if assist else 77):
+        return
+    prices=[]
+    for s in ('','_1','_2','_3','_4','main'):
+        prefix=market if s=='main' else 'BDL_'+market
+        line,odds,book=('_Line','_Odds_Over','_Book') if s=='main' else ('_Line'+s,'_Odds'+s,'_Book'+s)
+        price=val(prefix+odds)
+        if val(prefix+line)==.5 and price is not None and abs(price)>=100:
+            prices.append((price,str(r.get(prefix+book,''))))
+    if not prices:return
+    try:
+        log=json.loads(r.get('Form_Log'))
+        if log['season']!='2026-27':return
+        games=sorted(log['games'],key=lambda g:g['d'],reverse=True)
+        if len(games)<5 or len(set(g['d'] for g in games))!=len(games):return
+        if any(not '2026-09-01'<=g['d']<day for g in games):return
+        if any(type(g[k]) is not int or g[k]<0 for g in games for k in ('g','a')):return
+        pts=[g['g']+g['a'] for g in games]
+    except (ValueError,KeyError,TypeError,OverflowError,AttributeError):
+        return
+    if assist:
+        x=val('PP_OnIce_xG_L5_per_game')
+        if x is None or x<.41 or val('PP_OnIce_xG_L5_Games')!=5:return
+        if str(r.get('PP_OnIce_xG_L5_Status'))!='Ready' or str(r.get('PP_OnIce_xG_Recent_AsOf'))[:10]!=day:return
+        if not games[0]['d']<=str(r.get('PP_OnIce_xG_Recent_SourceDate'))[:10]<day:return
+        if val('Model_Player_GP')!=len(pts):return
+        multi=sum(p>=2 for p in pts)
+        if 100*multi>38*len(pts):return
+        reason=f'{multi}/{len(pts)} multi-point games · L5 PP xGF/g {x:.3f}'
+    else:
+        x=val('PP_OnIce_xG_per_game')
+        if x is None or x<.58 or sum(pts[:5])>5:return
+        reason=f'{sum(pts[:5])/5:.2f} points/g L5 · season PP xGF/g {x:.3f}'
+    price,book=max(prices,key=lambda item:item[0])
+    be=100/(1+(price/100 if price>0 else -100/price))
+    return {'Player':str(r.get('Player','')),'Over 0.5':market,'Game':str(r.get('Game','')),
+            'Odds':f'{price:+.0f}','Book':book if book not in ('nan','None','') else '—',
+            'BE':f'{be:.1f}%','Confidence':int(conf),'Match':reason}
+
+
+def _forge_panel(frame):
+    now=pd.Timestamp.now(tz='UTC')
+    today=now.tz_convert('America/Chicago').date().isoformat()
+    if not '2026-10-01'<=today<'2027-05-01':return
+    picks=[]
+    for r in frame.to_dict('records'):
+        if str(r.get('Date'))[:10]!=today:continue
+        for market in ('Assists','Points'):
+            row=_forge_match(r,market,now)
+            if row:picks.append(row)
+    st.subheader(f'⚒ Forge · {len(picks)} pregame matches')
+    st.caption('New profiles · saved over 0.5 prices · historical research only · forward results pending. A player can also appear on an existing card.')
+    if picks:
+        st.dataframe(pd.DataFrame(picks),hide_index=True,width='stretch')
+    with st.expander('How these matches qualify'):
+        st.write('Assists · Green 88+ · multi-point games ≤38% this season · L5 on-ice power-play xGF/game ≥0.41')
+        st.write('Points · Green 77+ · L5 points/game ≤1.00 · season on-ice power-play xGF/game ≥0.58')
+        st.caption('Uses saved pregame logs and prices. Missing required values skip a match. The table is separate from Champion rankings and the graded move records.')
+
+
 def render_banner(frame):
     if frame.empty:return
+    _forge_panel(frame)
     result=scan(frame.to_dict('records'));c=result['coverage']
     st.info(f"🔥 Hot Players · {len(result['hot'])} priced props hit at least7/10 in saved history. Open Hot Players in the sidebar—confidence and matrix do not filter that page.")
     if c['unresolved_props']:st.caption(f"Saved-history coverage: {c['complete_L10_props']}/{c['priced_props']} priced props have a complete L10. Hot Players checks missing histories separately.")
