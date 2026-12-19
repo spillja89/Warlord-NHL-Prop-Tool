@@ -4157,6 +4157,24 @@ def show_table(df: pd.DataFrame, cols: list[str], title: str):
 # =========================
 # APP
 # =========================
+# Navigation
+page = st.sidebar.radio(
+    "Page",
+    ["⚔️ Warlords of the Night", "SSQ 2.0 Picks", "Scout Board", "🔥 Hot Players", "Points", "Assists", "SOG", "GOALS (0.5)", "Power Play", "✓ My Played picks", "📣 Tail list", "📊 Results", "🧪 Dagger Lab", "🪜 Ladder Alerts", "Guide", "Ledger", "Raw CSV", "📟 Calculator", "🧾 Log Bet"],
+    index=0,
+    format_func=lambda x: {
+        "Points": "Points (🛡️ Tank)",
+        "Assists": "Assists (🪄 Support)",
+        "SOG": "SOG (🌿 Jungle)",
+        "GOALS (0.5)": "GOALS (0.5) (⚔️ Carry)",
+    }.get(x, x)
+)
+
+if page == "SSQ 2.0 Picks":
+    from ssq_board import render as render_ssq_picks
+    render_ssq_picks()
+    st.stop()
+
 inject_vengeance_css()
 render_vengeance_banner()
 from prop_update_notes import render as render_prop_update_notes
@@ -5343,19 +5361,6 @@ def _render_season_skater_form(df_f: pd.DataFrame, slate_day: str) -> None:
             st.info("No completed current-season games are in this tracker yet.")
         else:
             st.dataframe(pd.DataFrame(season_stats).drop(columns="_key"), width="stretch", hide_index=True)
-
-# Navigation
-page = st.sidebar.radio(
-    "Page",
-    ["⚔️ Warlords of the Night", "Scout Board", "🔥 Hot Players", "Points", "Assists", "SOG", "GOALS (0.5)", "Power Play", "✓ My Played picks", "📣 Tail list", "📊 Results", "🧪 Dagger Lab", "🪜 Ladder Alerts", "Guide", "Ledger", "Raw CSV", "📟 Calculator", "🧾 Log Bet"],
-    index=0,
-    format_func=lambda x: {
-        "Points": "Points (🛡️ Tank)",
-        "Assists": "Assists (🪄 Support)",
-        "SOG": "SOG (🌿 Jungle)",
-        "GOALS (0.5)": "GOALS (0.5) (⚔️ Carry)",
-    }.get(x, x)
-)
 
 slate_sort = "Top ranked"
 if page in {"⚔️ Warlords of the Night", "Scout Board", "Points", "Assists", "SOG",
