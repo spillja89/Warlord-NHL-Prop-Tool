@@ -1,0 +1,44 @@
+name: Grade SSQ 2.0 Picks
+
+on:
+  schedule:
+    - cron: '35 7,9,12 * * *'
+      timezone: America/Chicago
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/ssq_morning.yml]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: nhl-repository-writes
+  cancel-in-progress: false
+
+jobs:
+  score:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: launch/2026-warlord-readiness
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Verify SSQ lock and grading behavior
+        run: python -m unittest discover -p 'test_ssq_*.py'
+      - name: Grade prior SSQ slates and publish only the SSQ results
+        shell: bash
+        run: |
+          set -euo pipefail
+          rc=0
+          python ssq_morning.py || rc=$?
+          if ! git diff --quiet -- ssq/results.json; then
+            git add -- ssq/results.json
+            git -c user.name=github-actions[bot] -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m "Grade SSQ paper tickets from official NHL results" -- ssq/results.json
+            git push origin HEAD:launch/2026-warlord-readiness
+          fi
+          exit "$rc"
