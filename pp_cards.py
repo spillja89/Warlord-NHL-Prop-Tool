@@ -227,6 +227,7 @@ def _rule_checks(row, move, xg):
 @record_snapshot()
 def render_pp_cards(cards, portrait_uri='', form_renderer=None, row_controls=None, character_override=None):
     """Compact front; dated PPP form and distinct routes are inside Inspect."""
+    from forge_live import pp_panel
     articles = []
     from pp_v2_display import card_qualified
     visible = []
@@ -291,10 +292,10 @@ def render_pp_cards(cards, portrait_uri='', form_renderer=None, row_controls=Non
             f'<div class="pp-w-character">{_h(character)}</div>'
             f'<p class="pp-w-price">OVER 0.5 POWER-PLAY POINTS <b>{odds:+.0f}</b> · {_h(quote["Book"])}</p>'
             f'<p>BOOK BREAK-EVEN <b>{card["be"]:.1f}%</b></p>'
-            f'<p class="pp-w-quick">PP on-ice xG/game <b>{card["xg"]:.3f}</b> · '
+            f'<p class="pp-w-quick">Season PP on-ice xG/game <b>{card["xg"]:.3f}</b> · '
             f'PP <b>{_value(quote.get("PP TOI/game"), 1)} min/game</b> · {_h(quote.get("PP unit", "Unit unknown"))}'
             f' · <b>{len(families)}</b> route {"family" if len(families) == 1 else "families"}</p>'
-            f'{controls}{combo_html(move, {k:v[0] for k,v in LABELS.items()})}{optional_badges(card)}{_goalie_summary(row)}'
+            f'{pp_panel(row)}{controls}{combo_html(move, {k:v[0] for k,v in LABELS.items()})}{optional_badges(card)}{_goalie_summary(row)}'
             f'{pp_return_panel(move)}</div>' 
             f'<div class="pp-w-record"><strong>{record["rate"]:.1f}%</strong>'
             f'<b>{record["hits"]}/{record["plays"]}</b><small>{_h(record_label)}</small></div>{image}</div>'
@@ -330,5 +331,4 @@ def render_pp_cards(cards, portrait_uri='', form_renderer=None, row_controls=Non
     .pp-w .wn-form{margin-top:10px;font-size:13px}.pp-w .wn-form summary{cursor:pointer;color:#f0d59b}.pp-w .wn-form-tiles{display:flex;flex-wrap:wrap;gap:6px}.pp-w .wn-form-tiles>div{background:#101b2c;padding:8px;border-radius:5px;min-width:110px}.pp-w .wn-form-tiles small,.pp-w .wn-form-tiles strong{display:block}.pp-w .wn-form-meta{margin:7px 0}.pp-w .wn-form-strip{display:flex;flex-wrap:wrap;gap:4px}.pp-w .wn-form-strip>span{padding:7px;border-radius:5px}.pp-w .wn-form-strip .hit{background:#245744}.pp-w .wn-form-strip .miss{background:#663540}.pp-w .wn-form-strip b,.pp-w .wn-form-strip small{display:block;text-align:center}.pp-w .wn-form-strip small{font-size:11px;margin-top:4px}
     @container(max-width:600px){.pp-w-front{grid-template-columns:minmax(0,1fr) 75px}.pp-w-portrait{display:none}.pp-w-record strong{font-size:25px}.pp-w-heading>strong{font-size:17px}.pp-w-name small{display:inline-block;margin:4px 0}.pp-w-price{overflow-wrap:anywhere}}
     </style><section class="pp-w"><h3 class="pp-w-title">ϟ Power Play · Spellbook</h3><div class="pp-w-caption">Cards require a current combined hit rate of 50% rounded (49.5% minimum) and at least a 15-point gap between updated historical hit rate and the move’s historical average book break-even. Strongest return-ranked qualifying move leads; tonight’s posted BE stays beside the price. Inspect groups other routes and tracked lower-gap levels. Overlapping records are not additive.</div>''' + ''.join(articles) + '</section>'
-
 
