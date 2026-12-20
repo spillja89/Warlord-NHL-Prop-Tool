@@ -1,4 +1,690 @@
 {
+  "reports": {
+    "2026-12-19": {
+      "games": {
+        "2026020572": [
+          {
+            "Actual_Assists": 0,
+            "Actual_Goal": 3,
+            "Actual_PPP": 1,
+            "Actual_Points": 3,
+            "Actual_SOG": 3,
+            "Date": "2026-12-19",
+            "Game_ID": 2026020572,
+            "Grade_Status": "FINAL",
+            "Player_ID": 8482155,
+            "Resolved_Game_ID": 2026020572,
+            "Resolved_Player_ID": 8482155,
+            "StartTimeUTC": "2026-12-20T00:00:00+00:00"
+          }
+        ],
+        "2026020573": [
+          {
+            "Actual_Assists": 2,
+            "Actual_Goal": 0,
+            "Actual_PPP": 2,
+            "Actual_Points": 2,
+            "Actual_SOG": 2,
+            "Date": "2026-12-19",
+            "Game_ID": 2026020573,
+            "Grade_Status": "FINAL",
+            "Player_ID": 8480800,
+            "Resolved_Game_ID": 2026020573,
+            "Resolved_Player_ID": 8480800,
+            "StartTimeUTC": "2026-12-20T00:00:00+00:00"
+          },
+          {
+            "Actual_Assists": 1,
+            "Actual_Goal": 0,
+            "Actual_PPP": 0,
+            "Actual_Points": 1,
+            "Actual_SOG": 1,
+            "Date": "2026-12-19",
+            "Game_ID": 2026020573,
+            "Grade_Status": "FINAL",
+            "Player_ID": 8483457,
+            "Resolved_Game_ID": 2026020573,
+            "Resolved_Player_ID": 8483457,
+            "StartTimeUTC": "2026-12-20T00:00:00+00:00"
+          }
+        ],
+        "2026020574": [
+          {
+            "Actual_Assists": 1,
+            "Actual_Goal": 0,
+            "Actual_PPP": 1,
+            "Actual_Points": 1,
+            "Actual_SOG": 5,
+            "Date": "2026-12-19",
+            "Game_ID": 2026020574,
+            "Grade_Status": "FINAL",
+            "Player_ID": 8480027,
+            "Resolved_Game_ID": 2026020574,
+            "Resolved_Player_ID": 8480027,
+            "StartTimeUTC": "2026-12-20T00:00:00+00:00"
+          }
+        ],
+        "2026020575": [
+          {
+            "Actual_Assists": 0,
+            "Actual_Goal": 1,
+            "Actual_PPP": 0,
+            "Actual_Points": 1,
+            "Actual_SOG": 1,
+            "Date": "2026-12-19",
+            "Game_ID": 2026020575,
+            "Grade_Status": "FINAL",
+            "Player_ID": 8486103,
+            "Resolved_Game_ID": 2026020575,
+            "Resolved_Player_ID": 8486103,
+            "StartTimeUTC": "2026-12-20T03:00:00+00:00"
+          },
+          {
+            "Actual_Assists": 1,
+            "Actual_Goal": 0,
+            "Actual_PPP": 0,
+            "Actual_Points": 1,
+            "Actual_SOG": 3,
+            "Date": "2026-12-19",
+            "Game_ID": 2026020575,
+            "Grade_Status": "FINAL",
+            "Player_ID": 8484801,
+            "Resolved_Game_ID": 2026020575,
+            "Resolved_Player_ID": 8484801,
+            "StartTimeUTC": "2026-12-20T03:00:00+00:00"
+          },
+          {
+            "Actual_Assists": 1,
+            "Actual_Goal": 0,
+            "Actual_PPP": 0,
+            "Actual_Points": 1,
+            "Actual_SOG": 2,
+            "Date": "2026-12-19",
+            "Game_ID": 2026020575,
+            "Grade_Status": "FINAL",
+            "Player_ID": 8484227,
+            "Resolved_Game_ID": 2026020575,
+            "Resolved_Player_ID": 8484227,
+            "StartTimeUTC": "2026-12-20T03:00:00+00:00"
+          }
+        ]
+      },
+      "lock": {
+        "combos": [
+          {
+            "kind": "SGP+",
+            "note": "Celebrini can set up Stenberg on one goal. The pair hit together in 5 of their last 5, 8 of 10 and 12 of 20 shared games. Laferriere’s shots can cash even if the Kings don’t score. The boost must allow the two-game combination and meet the book’s minimum odds.",
+            "refs": [
+              "mac_ast",
+              "ivar_pt",
+              "laf"
+            ],
+            "title": "My pick for the boost"
+          },
+          {
+            "kind": "SGP",
+            "note": "One Stenberg goal with both linemates assisting could cover all three. The full trio hit in 5 of 5, 7 of 10 and 9 of 20 common games. That leaves only 2 of the prior 10. A quiet night from this line can sink the entire ticket.",
+            "refs": [
+              "mac_ast",
+              "ivar_pt",
+              "smith"
+            ],
+            "title": "San Jose at Vancouver"
+          },
+          {
+            "kind": "Parlay",
+            "note": "Three games and no Sharks exposure. Hughes has the strongest 20-game history, Laferriere supplies shot volume and Robertson is the plus-money leg. Multiplying the three listed prices gives about +501 and 16.6% break-even as an illustration. The actual ticket price is unverified.",
+            "refs": [
+              "robo",
+              "laf",
+              "hughes"
+            ],
+            "title": "Parlay of the night"
+          }
+        ],
+        "date": "2026-12-19",
+        "extra": [
+          "hughes",
+          "mac_ast",
+          "smith",
+          "lane"
+        ],
+        "locked_utc": "2026-12-19T21:18:09Z",
+        "schema": 1,
+        "tickets": [
+          {
+            "book": "BetMGM",
+            "category": "Single",
+            "date": "2026-12-19",
+            "hits": [
+              5,
+              10,
+              15
+            ],
+            "id": "ivar_pt",
+            "legs": [
+              {
+                "game": "SJS@VAN",
+                "game_id": 2026020575,
+                "line": 0.5,
+                "market": "Points",
+                "odds_utc": "2026-12-19T21:17:28Z",
+                "player": "Ivar Stenberg",
+                "player_id": 8486103,
+                "start_utc": "2026-12-20T03:00:00Z",
+                "team": "SJS"
+              }
+            ],
+            "locked_utc": "2026-12-19T21:18:09Z",
+            "odds": -185,
+            "rationale": "A goal or assist counts. Stenberg is listed with Celebrini and Smith at even strength and on the first power play. He had a point in 5 of the 10 games before this 10-game run, which puts the recent streak in perspective.",
+            "source": "https://betsharp.com/nhl/player/ivar-stenberg"
+          },
+          {
+            "book": "FanDuel",
+            "category": "Single",
+            "date": "2026-12-19",
+            "hits": [
+              3,
+              6,
+              12
+            ],
+            "id": "mac_two",
+            "legs": [
+              {
+                "game": "SJS@VAN",
+                "game_id": 2026020575,
+                "line": 1.5,
+                "market": "Points",
+                "odds_utc": "2026-12-19T21:17:28Z",
+                "player": "Macklin Celebrini",
+                "player_id": 8484801,
+                "start_utc": "2026-12-20T03:00:00Z",
+                "team": "SJS"
+              }
+            ],
+            "locked_utc": "2026-12-19T21:18:09Z",
+            "odds": 108,
+            "rationale": "Celebrini posted two or more points in 6 of the last 10 games and 6 of the previous 10. The matchup helps, but one scoring play can only give him one point. This leg needs at least two San Jose goals.",
+            "source": "https://betsharp.com/nhl/player/macklin-celebrini"
+          },
+          {
+            "book": "BetMGM",
+            "category": "Single",
+            "date": "2026-12-19",
+            "hits": [
+              3,
+              6,
+              12
+            ],
+            "id": "robo",
+            "legs": [
+              {
+                "game": "DAL@WPG",
+                "game_id": 2026020574,
+                "line": 0.5,
+                "market": "Assists",
+                "odds_utc": "2026-12-19T21:17:28Z",
+                "player": "Jason Robertson",
+                "player_id": 8480027,
+                "start_utc": "2026-12-20T00:00:00Z",
+                "team": "DAL"
+              }
+            ],
+            "locked_utc": "2026-12-19T21:18:09Z",
+            "odds": 115,
+            "rationale": "My preferred price. Robertson has 6 assist games in each of the last two 10-game stretches. He shares the first power play with Rantanen, even though the projected even-strength lines split them. A Robertson goal alone doesn’t cash an assist.",
+            "source": "https://betsharp.com/nhl/player/jason-robertson"
+          },
+          {
+            "book": "DraftKings",
+            "category": "Single",
+            "date": "2026-12-19",
+            "hits": [
+              4,
+              6,
+              10
+            ],
+            "id": "ivar_g",
+            "legs": [
+              {
+                "game": "SJS@VAN",
+                "game_id": 2026020575,
+                "line": 0.5,
+                "market": "Goal",
+                "odds_utc": "2026-12-19T21:17:28Z",
+                "player": "Ivar Stenberg",
+                "player_id": 8486103,
+                "start_utc": "2026-12-20T03:00:00Z",
+                "team": "SJS"
+              }
+            ],
+            "locked_utc": "2026-12-19T21:18:09Z",
+            "odds": 185,
+            "rationale": "His individual expected goals rose to 0.49 per game in the last five from 0.35 across 20. He scored in four of five. That pace is well above his chance volume, so I prefer his point if picking only one market.",
+            "source": "https://betsharp.com/nhl/player/ivar-stenberg"
+          },
+          {
+            "book": "BetMGM",
+            "category": "Single",
+            "date": "2026-12-19",
+            "hits": [
+              4,
+              8,
+              15
+            ],
+            "id": "laf",
+            "legs": [
+              {
+                "game": "LAK@CBJ",
+                "game_id": 2026020572,
+                "line": 2.5,
+                "market": "SOG",
+                "odds_utc": "2026-12-19T21:17:28Z",
+                "player": "Alex Laferriere",
+                "player_id": 8482155,
+                "start_utc": "2026-12-20T00:00:00Z",
+                "team": "LAK"
+              }
+            ],
+            "locked_utc": "2026-12-19T21:18:09Z",
+            "odds": -135,
+            "rationale": "His top-line and first-unit power-play assignments give him two ways to generate volume. He reached three shots in 8 of the last 10 and 7 of the prior 10. Blocks and misses don’t count. This is my favorite leg outside San Jose for the boost.",
+            "source": "https://betsharp.com/nhl/player/alex-laferriere"
+          },
+          {
+            "book": "BetMGM",
+            "category": "Single",
+            "date": "2026-12-19",
+            "hits": [
+              3,
+              6,
+              9
+            ],
+            "id": "mac_pp",
+            "legs": [
+              {
+                "game": "SJS@VAN",
+                "game_id": 2026020575,
+                "line": 0.5,
+                "market": "PPP",
+                "odds_utc": "2026-12-19T21:17:28Z",
+                "player": "Macklin Celebrini",
+                "player_id": 8484801,
+                "start_utc": "2026-12-20T03:00:00Z",
+                "team": "SJS"
+              }
+            ],
+            "locked_utc": "2026-12-19T21:18:09Z",
+            "odds": 130,
+            "rationale": "Vancouver’s penalty kill allowed 11.15 expected goals per 60 minutes in the pregame season data. Celebrini has six power-play point games in his last 10, up from three in the prior 10. Few penalties could erase that advantage. The 20-game rate is only just above break-even.",
+            "source": "https://betsharp.com/nhl/player/macklin-celebrini"
+          },
+          {
+            "book": "BetMGM",
+            "category": "Single",
+            "date": "2026-12-19",
+            "hits": [
+              5,
+              8,
+              15
+            ],
+            "id": "mac_ast",
+            "legs": [
+              {
+                "game": "SJS@VAN",
+                "game_id": 2026020575,
+                "line": 0.5,
+                "market": "Assists",
+                "odds_utc": "2026-12-19T21:17:28Z",
+                "player": "Macklin Celebrini",
+                "player_id": 8484801,
+                "start_utc": "2026-12-20T03:00:00Z",
+                "team": "SJS"
+              }
+            ],
+            "locked_utc": "2026-12-19T21:18:09Z",
+            "odds": -160,
+            "rationale": "The Sharks’ top line gives him two finishers. He has an assist in each of his last five games. A goal without an assist leaves this short.",
+            "source": "https://betsharp.com/nhl/player/macklin-celebrini"
+          },
+          {
+            "book": "BetMGM",
+            "category": "Single",
+            "date": "2026-12-19",
+            "hits": [
+              5,
+              8,
+              13
+            ],
+            "id": "smith",
+            "legs": [
+              {
+                "game": "SJS@VAN",
+                "game_id": 2026020575,
+                "line": 0.5,
+                "market": "Points",
+                "odds_utc": "2026-12-19T21:17:28Z",
+                "player": "Will Smith",
+                "player_id": 8484227,
+                "start_utc": "2026-12-20T03:00:00Z",
+                "team": "SJS"
+              }
+            ],
+            "locked_utc": "2026-12-19T21:18:09Z",
+            "odds": -165,
+            "rationale": "Smith shares the projected first line and PP1. His return to 8 point games in 10 follows 5 in the previous 10. He is the leg I would leave out of the boost.",
+            "source": "https://betsharp.com/nhl/player/will-smith"
+          },
+          {
+            "book": "BetMGM",
+            "category": "Single",
+            "date": "2026-12-19",
+            "hits": [
+              3,
+              8,
+              17
+            ],
+            "id": "hughes",
+            "legs": [
+              {
+                "game": "MTL@MIN",
+                "game_id": 2026020573,
+                "line": 0.5,
+                "market": "Assists",
+                "odds_utc": "2026-12-19T21:17:28Z",
+                "player": "Quinn Hughes",
+                "player_id": 8480800,
+                "start_utc": "2026-12-20T00:00:00Z",
+                "team": "MIN"
+              }
+            ],
+            "locked_utc": "2026-12-19T21:18:09Z",
+            "odds": -165,
+            "rationale": "Hughes is listed on Minnesota’s first pair and PP1. He had an assist in 17 of 20 but only 3 of 5, so the case rests on his longer role and production.",
+            "source": "https://betsharp.com/nhl/player/quinn-hughes"
+          },
+          {
+            "book": "BetMGM",
+            "category": "Single",
+            "date": "2026-12-19",
+            "hits": [
+              3,
+              4,
+              6
+            ],
+            "id": "lane",
+            "legs": [
+              {
+                "game": "MTL@MIN",
+                "game_id": 2026020573,
+                "line": 0.5,
+                "market": "PPP",
+                "odds_utc": "2026-12-19T21:17:28Z",
+                "player": "Lane Hutson",
+                "player_id": 8483457,
+                "start_utc": "2026-12-20T00:00:00Z",
+                "team": "MTL"
+              }
+            ],
+            "locked_utc": "2026-12-19T21:18:09Z",
+            "odds": 310,
+            "rationale": "Hutson runs Montreal’s first power play. His 3 of 5 run accounts for half his hits in the last 20. This is the longshot. Montreal needs a power-play goal and Hutson must get scoring credit.",
+            "source": "https://betsharp.com/nhl/player/lane-hutson"
+          }
+        ],
+        "top": [
+          "ivar_pt",
+          "mac_two",
+          "robo",
+          "ivar_g",
+          "laf",
+          "mac_pp"
+        ]
+      },
+      "outcomes": {
+        "Parlay": "Hit",
+        "SGP": "Hit",
+        "SGP+": "Hit"
+      },
+      "props": {
+        "hughes": "WIN",
+        "ivar_g": "WIN",
+        "ivar_pt": "WIN",
+        "laf": "WIN",
+        "lane": "LOSS",
+        "mac_ast": "WIN",
+        "mac_pp": "LOSS",
+        "mac_two": "LOSS",
+        "robo": "WIN",
+        "smith": "WIN"
+      },
+      "published_utc": "2026-12-19T15:20:15-06:00"
+    }
+  },
   "schema": 1,
-  "slates": {}
+  "slates": {
+    "2026-12-19": {
+      "games": {
+        "2026020572": [
+          {
+            "Actual_Assists": 0,
+            "Actual_Goal": 3,
+            "Actual_PPP": 1,
+            "Actual_Points": 3,
+            "Actual_SOG": 3,
+            "Date": "2026-12-19",
+            "Game_ID": 2026020572,
+            "Grade_Status": "FINAL",
+            "Player_ID": 8482155,
+            "Resolved_Game_ID": 2026020572,
+            "Resolved_Player_ID": 8482155,
+            "StartTimeUTC": "2026-12-20T00:00:00+00:00"
+          }
+        ],
+        "2026020573": [
+          {
+            "Actual_Assists": 1,
+            "Actual_Goal": 0,
+            "Actual_PPP": 0,
+            "Actual_Points": 1,
+            "Actual_SOG": 1,
+            "Date": "2026-12-19",
+            "Game_ID": 2026020573,
+            "Grade_Status": "FINAL",
+            "Player_ID": 8483457,
+            "Resolved_Game_ID": 2026020573,
+            "Resolved_Player_ID": 8483457,
+            "StartTimeUTC": "2026-12-20T00:00:00+00:00"
+          }
+        ],
+        "2026020574": [
+          {
+            "Actual_Assists": 1,
+            "Actual_Goal": 0,
+            "Actual_PPP": 1,
+            "Actual_Points": 1,
+            "Actual_SOG": 5,
+            "Date": "2026-12-19",
+            "Game_ID": 2026020574,
+            "Grade_Status": "FINAL",
+            "Player_ID": 8480027,
+            "Resolved_Game_ID": 2026020574,
+            "Resolved_Player_ID": 8480027,
+            "StartTimeUTC": "2026-12-20T00:00:00+00:00"
+          }
+        ],
+        "2026020575": [
+          {
+            "Actual_Assists": 1,
+            "Actual_Goal": 0,
+            "Actual_PPP": 0,
+            "Actual_Points": 1,
+            "Actual_SOG": 3,
+            "Date": "2026-12-19",
+            "Game_ID": 2026020575,
+            "Grade_Status": "FINAL",
+            "Player_ID": 8484801,
+            "Resolved_Game_ID": 2026020575,
+            "Resolved_Player_ID": 8484801,
+            "StartTimeUTC": "2026-12-20T03:00:00+00:00"
+          }
+        ]
+      },
+      "lock": {
+        "date": "2026-12-19",
+        "locked_utc": "2026-12-19T21:09:10Z",
+        "schema": 1,
+        "tickets": [
+          {
+            "book": "BetMGM",
+            "category": "Single",
+            "date": "2026-12-19",
+            "id": "2026-12-19-01",
+            "legs": [
+              {
+                "game": "DAL@WPG",
+                "game_id": 2026020574,
+                "line": 0.5,
+                "market": "Assists",
+                "odds_utc": "2026-12-19T21:08:48Z",
+                "player": "Jason Robertson",
+                "player_id": 8480027,
+                "start_utc": "2026-12-20T00:00:00Z",
+                "team": "DAL"
+              }
+            ],
+            "locked_utc": "2026-12-19T21:09:10Z",
+            "odds": 115,
+            "rationale": "Robertson recorded an assist in 6 of his last 10 games and 12 of 20. At +115 I prefer his price to a second Dallas assist pick in the same matchup.",
+            "source": "https://betsharp.com/nhl/player/jason-robertson"
+          },
+          {
+            "book": "BetMGM",
+            "category": "Single",
+            "date": "2026-12-19",
+            "id": "2026-12-19-02",
+            "legs": [
+              {
+                "game": "LAK@CBJ",
+                "game_id": 2026020572,
+                "line": 2.5,
+                "market": "SOG",
+                "odds_utc": "2026-12-19T21:08:48Z",
+                "player": "Alex Laferriere",
+                "player_id": 8482155,
+                "start_utc": "2026-12-20T00:00:00Z",
+                "team": "LAK"
+              }
+            ],
+            "locked_utc": "2026-12-19T21:09:10Z",
+            "odds": -135,
+            "rationale": "Laferriere put at least three shots on net in 4 of his last 5 games, 8 of 10 and 15 of 20. His shot volume is the reason for this pick in Columbus.",
+            "source": "https://betsharp.com/nhl/player/alex-laferriere"
+          },
+          {
+            "book": "FanDuel",
+            "category": "Single",
+            "date": "2026-12-19",
+            "id": "2026-12-19-03",
+            "legs": [
+              {
+                "game": "SJS@VAN",
+                "game_id": 2026020575,
+                "line": 1.5,
+                "market": "Points",
+                "odds_utc": "2026-12-19T21:08:48Z",
+                "player": "Macklin Celebrini",
+                "player_id": 8484801,
+                "start_utc": "2026-12-20T03:00:00Z",
+                "team": "SJS"
+              }
+            ],
+            "locked_utc": "2026-12-19T21:09:10Z",
+            "odds": 108,
+            "rationale": "Celebrini had multiple points in 6 of his last 10 games and 12 of 20. Vancouver’s penalty kill has allowed 11.15 expected goals per 60 minutes this season, giving him another route to a second point.",
+            "source": "https://betsharp.com/nhl/player/macklin-celebrini"
+          },
+          {
+            "book": "BetMGM",
+            "category": "Longshot",
+            "date": "2026-12-19",
+            "id": "2026-12-19-04",
+            "legs": [
+              {
+                "game": "MTL@MIN",
+                "game_id": 2026020573,
+                "line": 0.5,
+                "market": "PPP",
+                "odds_utc": "2026-12-19T21:08:48Z",
+                "player": "Lane Hutson",
+                "player_id": 8483457,
+                "start_utc": "2026-12-20T00:00:00Z",
+                "team": "MTL"
+              }
+            ],
+            "locked_utc": "2026-12-19T21:09:10Z",
+            "odds": 310,
+            "rationale": "Hutson recorded a power-play point in 3 of his last 5 games, 4 of 10 and 6 of 20. At +310 the price is the draw. This depends heavily on Montreal getting power plays.",
+            "source": "https://betsharp.com/nhl/player/lane-hutson"
+          }
+        ]
+      },
+      "published_utc": "2026-12-19T15:10:11-06:00"
+    }
+  },
+  "totals": [
+    {
+      "be_pct": 50.67845316484604,
+      "bets": 3,
+      "category": "Single",
+      "hit_pct": 66.66666666666667,
+      "invalid": 0,
+      "losses": 1,
+      "pending": 0,
+      "roi_pct": 29.691358024691354,
+      "units": 0.8907407407407406,
+      "void": 0,
+      "wins": 2
+    },
+    {
+      "be_pct": 24.390243902439025,
+      "bets": 1,
+      "category": "Longshot",
+      "hit_pct": 0.0,
+      "invalid": 0,
+      "losses": 1,
+      "pending": 0,
+      "roi_pct": -100.0,
+      "units": -1.0,
+      "void": 0,
+      "wins": 0
+    },
+    {
+      "be_pct": null,
+      "bets": 0,
+      "category": "Parlay",
+      "hit_pct": null,
+      "invalid": 0,
+      "losses": 0,
+      "pending": 0,
+      "roi_pct": null,
+      "units": 0.0,
+      "void": 0,
+      "wins": 0
+    },
+    {
+      "be_pct": 44.10640084924429,
+      "bets": 4,
+      "category": "Overall",
+      "hit_pct": 50.0,
+      "invalid": 0,
+      "losses": 2,
+      "pending": 0,
+      "roi_pct": -2.7314814814814845,
+      "units": -0.10925925925925939,
+      "void": 0,
+      "wins": 2
+    }
+  ]
 }
