@@ -7,7 +7,7 @@ import requests
 import streamlit as st
 
 from ssq_grading import _utc
-from ssq_reports import reports, check_report, evaluate
+from ssq_reports import COMBO_KINDS, check_report, combo_record, reports
 from ssq_store import ROOT, CT, check_lock, local_locks, local_results, replay
 
 _BASE = "https://raw.githubusercontent.com/spillja89/Warlord-NHL-Prop-Tool/launch/2026-warlord-readiness/ssq"
@@ -73,12 +73,12 @@ def _stats(totals):
         '<div style="background:linear-gradient(115deg,#102032,#192f45);border-radius:16px;'
         'padding:22px 26px;margin:0 0 14px;border-top:4px solid #44dfb4">'
         '<div style="color:#79f0c8;font-weight:760;font-size:.8rem;letter-spacing:.12em">'
-        f'ALL SLATES &nbsp; / &nbsp; {t["bets"]} SETTLED &nbsp; · &nbsp; {t["pending"]} PENDING</div>'
+        f'PRICED PICKS · ALL SLATES &nbsp; / &nbsp; {t["bets"]} SETTLED &nbsp; · &nbsp; {t["pending"]} PENDING</div>'
         f'<div style="display:flex;flex-wrap:wrap;gap:16px;margin-top:16px">{tiles}</div></div>',
         unsafe_allow_html=True)
     if t["invalid"]:
         st.warning(f'{t["invalid"]} ticket(s) failed a lock check and are excluded.')
-    st.caption("One unit per ticket. Hit rate, average break-even and ROI use settled wins and losses only.")
+    st.caption("One unit per priced ticket. Hit rate, average break-even and ROI use settled wins and losses only.")
 
 
 def _analysis(day, group):
@@ -192,6 +192,86 @@ def _card(t, story=None):
                 st.caption("Graded once at the quoted price for the whole parlay.")
 
 
+def _load_combos(now, saved):
+    docs = reports()
+    today = now.date().isoformat()
+    if today not in docs and today not in saved:
+        try:
+            fresh = _get(f"reports/{today}.json", int(now.timestamp()) // 120)
+            if fresh:
+                docs[today] = check_report(fresh, today)
+        except requests.RequestException:
+            st.caption("Couldn’t check for today’s new combos. Showing saved reports only.")
+    return combo_record(docs, saved)
+
+
+def _wl(t):
+    return f'{t["wins"]}–{t["losses"]}'
+
+
+def _combo_score(t):
+    n = t["wins"] + t["losses"]
+    return f'{t["wins"]}/{n} hit' if n else "Awaiting results"
+
+
+def _combo_banner(record):
+    totals = record["totals"]
+    overall = totals["Overall"]
+    latest = next(((day, data) for day, data in record["days"].items()
+                   if any(s in ("Hit", "Miss") for s in data["outcomes"].values())), None)
+    if not latest and not (overall["pending"] or overall["review"]):
+        return
+    detail = f'{overall["pending"]} pending'
+    if overall["review"]:
+        detail += f' · {overall["review"]} under review'
+    tiles = ""
+    for kind in ("Overall", *COMBO_KINDS):
+        row = totals[kind]
+        label = "All combos" if kind == "Overall" else kind
+        score = _wl(row) if row["wins"] + row["losses"] else "—"
+        rate = _pct(row["hit_pct"]) if row["hit_pct"] is not None else "No decisions"
+        tiles += (
+            '<div style="flex:1 0 112px"><div style="color:#c2cfdf;font-size:.86rem">'
+            f'{label}</div><strong style="font-size:1.4rem;color:white">{score}</strong>'
+            f'<span style="margin-left:10px;color:#d8e2ef;font-size:.9rem">{rate}</span></div>')
+    line = ""
+    if latest:
+        day, data = latest
+        date_text = datetime.fromisoformat(day).strftime("%b %d, %Y").replace(" 0", " ")
+        statuses = " &nbsp; · &nbsp; ".join(
+            f'{kind} {data["outcomes"][kind]}' for kind in COMBO_KINDS if kind in data["outcomes"])
+        line = ('<div style="border-top:1px solid #ffffff30;padding-top:10px;margin-top:14px;'
+                'font-size:.94rem;color:#e2e8f0">'
+                f'<b style="color:#ffda82">{date_text} · {_combo_score(data["totals"]["Overall"])}</b>'
+                f' &nbsp; {statuses}</div>')
+    st.markdown(
+        '<div style="background:linear-gradient(115deg,#102032,#192f45);border-radius:16px;'
+        'padding:17px 26px;margin:0 0 10px;border-top:4px solid #ffda82">'
+        '<div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px">'
+        '<b style="color:#ffda82;font-size:.82rem;letter-spacing:.1em">PARLAYS &amp; SGPs · ALL SLATES</b>'
+        f'<span style="color:#d8e2ef;font-size:.9rem">{detail}</span></div>'
+        f'<div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:10px">{tiles}</div>{line}</div>',
+        unsafe_allow_html=True)
+    st.caption("Each three-leg ticket counts once. Only settled tickets count toward the hit rate. "
+               "Combos without a saved ticket price have no units or ROI.")
+
+
+def _combo_history(record):
+    rows = []
+    for day, data in record["days"].items():
+        if not data["outcomes"]:
+            continue
+        t = data["totals"]["Overall"]
+        rows.append({"Date": day, **{k: data["outcomes"].get(k, "—") for k in COMBO_KINDS},
+                     "W–L": _wl(t), "Hit rate": _pct(t["hit_pct"]),
+                     "Pending": t["pending"], "Review": t["review"]})
+    if not rows:
+        return
+    st.subheader("Parlays & SGPs by date")
+    st.dataframe(rows, hide_index=True, width="stretch")
+    st.caption("Open Top props & parlays and choose a date to see all three legs of each ticket.")
+
+
 def render():
     now = datetime.now(CT)
     st.title("SSQ 2.0 Picks")
@@ -204,6 +284,13 @@ def render():
     if offline:
         st.warning("Couldn’t check the latest SSQ files. Showing the saved copy.")
     _stats(totals)
+    combos = None
+    try:
+        combos = _load_combos(now, saved)
+    except (KeyError, ValueError, OSError, TypeError, IndexError):
+        st.warning("Couldn’t verify the combo reports. Their record is withheld until the files agree.")
+    if combos:
+        _combo_banner(combos)
     slate, report, record = st.tabs(["Picks by date", "Top props & parlays", "Results and history"])
     with slate:
         today = now.date().isoformat()
@@ -227,18 +314,24 @@ def render():
             _card(t, cases.get(t["id"]))
     with report:
         try:
-            _reports(now, saved)
+            if combos:
+                _reports(combos)
+            else:
+                st.info("Combo reports are unavailable.")
         except (KeyError, ValueError, OSError, TypeError, IndexError):
             st.warning("The latest SSQ write-up could not be verified. The paper record is separate.")
     with record:
-        st.subheader("Performance by ticket type")
+        if combos:
+            _combo_history(combos)
+        st.subheader("Priced tickets by type")
         st.dataframe([{"Type": t["category"], "W–L": f'{t["wins"]}–{t["losses"]}',
                        "Hit rate": _pct(t["hit_pct"]), "Avg. BE": _pct(t["be_pct"]),
                        "Net": _net(t), "ROI": _pct(t["roi_pct"]), "Pending": t["pending"],
-                       "Void": t["void"], "Invalid": t["invalid"]} for t in totals],
+                       "Void": t["void"], "Invalid": t["invalid"]} for t in totals
+                      if t["category"] != "Parlay" or any(x["category"] == "Parlay" for x in tickets)],
                      hide_index=True, width="stretch")
         if tickets:
-            st.subheader("All locked tickets")
+            st.subheader("All priced tickets")
             st.dataframe([{"Date": t["date"], "Type": t["category"],
                            "Pick": " + ".join(map(_leg, t["legs"])), "Book": t["book"],
                            "Odds": f'{t["odds"]:+d}', "BE": _pct(t["be_pct"]),
@@ -249,24 +342,17 @@ def render():
                "SSQ records stay separate from Warlord, Played and Tail.")
 
 
-def _reports(now, saved):
-    docs = reports()
-    for day, entry in saved.items():
-        docs.setdefault(day, entry["lock"])
-    today = now.date().isoformat()
-    if today not in docs:
-        try:
-            fresh = _get(f"reports/{today}.json", int(now.timestamp()) // 120)
-            if fresh:
-                docs[today] = check_report(fresh, today)
-        except requests.RequestException:
-            st.caption("Couldn’t check for a new report. Showing saved reports only.")
-    if not docs:
+def _reports(record):
+    days = record["days"]
+    if not days:
         st.info("No pregame reports yet.")
         return
-    day = st.selectbox("Pregame report", sorted(docs, reverse=True), key="ssq_report_date")
-    doc = docs[day]
-    refs, outcomes = evaluate(doc, saved.get(day))
+    day = st.selectbox("Pregame report", list(days), key="ssq_report_date")
+    data = days[day]
+    doc, refs, outcomes = data["doc"], data["refs"], data["outcomes"]
+    if outcomes:
+        t = data["totals"]["Overall"]
+        st.markdown(f'**{day} · {_combo_score(t)}** · {t["pending"]} pending · {t["review"]} under review')
     by_id = {t["id"]: t for t in doc["tickets"]}
     st.caption(f'Frozen {_time(doc["locked_utc"])} · Standalone prices checked pregame · '
                'Combo outcomes are tracked separately. Only priced tickets in Picks by date count toward ROI.')
@@ -295,6 +381,8 @@ def _reports(now, saved):
                 t, ref = by_id[key], refs[key]
                 leg = t["legs"][0]
                 status = "" if ref["status"] == "PENDING" else " · " + ref["status"].title()
+                if ref["leg_results"] and ref["leg_results"][0].get("actual") is not None:
+                    status += f' · Final {ref["leg_results"][0]["actual"]} {_MARKET[leg["market"]]}'
                 st.markdown(f'[{_leg(leg)}]({t["source"]}) · **{t["odds"]:+d}** · '
                             f'{t["book"]} · {leg["game"]} · {_time(leg["start_utc"])}{status}')
             st.write(ticket["note"])

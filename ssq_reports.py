@@ -71,5 +71,40 @@ def evaluate(doc, entry=None):
     return refs, outcomes
 
 
+COMBO_KINDS = ("Parlay", "SGP", "SGP+")
+
+
+def _combo_totals(outcomes):
+    counts = {}
+    for kind in (*COMBO_KINDS, "Overall"):
+        states = [status for name, status in outcomes if kind == "Overall" or name == kind]
+        wins, losses = states.count("Hit"), states.count("Miss")
+        counts[kind] = dict(wins=wins, losses=losses, pending=states.count("Pending"),
+                            review=states.count("Review"),
+                            hit_pct=100 * wins / (wins + losses) if wins + losses else None)
+    return counts
+
+
+def combo_record(docs, saved):
+    """Count each dated report slip once, independently of priced tickets."""
+    days, all_outcomes = {}, []
+    for day in sorted(docs.keys() | saved.keys(), reverse=True):
+        entry = saved.get(day)
+        doc = docs[day] if day in docs else saved[day]["lock"]
+        if doc["date"] != day or (entry is not None and entry["lock"] != doc):
+            raise ValueError(f"Conflicting SSQ report on {day}")
+        refs, outcomes = evaluate(doc, entry)
+        if len(outcomes) != len(doc["combos"]):
+            raise ValueError(f"Ambiguous SSQ combo type on {day}")
+        if entry is not None:
+            props = {key: ref["status"] for key, ref in refs.items()}
+            if entry.get("outcomes", outcomes) != outcomes or entry.get("props", props) != props:
+                raise ValueError(f"SSQ report grades disagree on {day}")
+        days[day] = dict(doc=doc, refs=refs, outcomes=outcomes,
+                         totals=_combo_totals(outcomes.items()))
+        all_outcomes.extend(outcomes.items())
+    return dict(days=days, totals=_combo_totals(all_outcomes))
+
+
 if __name__ == "__main__":
     print(freeze_report(json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))))
