@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-20",
+  "locked_utc": "2026-12-20T18:09:33Z",
+  "schema": 1,
+  "tickets": [
+    {
+      "book": "BetRivers",
+      "category": "Single",
+      "date": "2026-12-20",
+      "id": "2026-12-20-01",
+      "legs": [
+        {
+          "game": "LAK@BUF",
+          "game_id": 2026020579,
+          "line": 0.5,
+          "market": "Assists",
+          "odds_utc": "2026-12-20T18:08:02Z",
+          "player": "Artemi Panarin",
+          "player_id": 8478550,
+          "start_utc": "2026-12-20T23:00:00Z",
+          "team": "LAK"
+        }
+      ],
+      "locked_utc": "2026-12-20T18:09:33Z",
+      "odds": 110,
+      "rationale": "Panarin has recorded an assist in 15 of 20 games. Seven of his last 12 assists came at five-on-five and five on the power play at 5v4. At +110, that gives me two ways to get the one pass I need.",
+      "source": "https://betsharp.com/nhl/player/artemi-panarin"
+    },
+    {
+      "book": "BetMGM",
+      "category": "Single",
+      "date": "2026-12-20",
+      "id": "2026-12-20-02",
+      "legs": [
+        {
+          "game": "ANA@EDM",
+          "game_id": 2026020583,
+          "line": 0.5,
+          "market": "Assists",
+          "odds_utc": "2026-12-20T18:08:02Z",
+          "player": "Evan Bouchard",
+          "player_id": 8480803,
+          "start_utc": "2026-12-21T00:00:00Z",
+          "team": "EDM"
+        }
+      ],
+      "locked_utc": "2026-12-20T18:09:33Z",
+      "odds": -155,
+      "rationale": "Bouchard registered an assist in 31 of 38 games and in 15 of his last 20. He averaged 21.2 minutes at 5v5 in the last 10, where he picked up seven of his 11 assists. That gives him time to produce even in a game with few penalties.",
+      "source": "https://betsharp.com/nhl/player/evan-bouchard"
+    },
+    {
+      "book": "FanDuel",
+      "category": "Single",
+      "date": "2026-12-20",
+      "id": "2026-12-20-03",
+      "legs": [
+        {
+          "game": "DAL@WPG",
+          "game_id": 2026020580,
+          "line": 3.5,
+          "market": "SOG",
+          "odds_utc": "2026-12-20T18:08:02Z",
+          "player": "Jason Robertson",
+          "player_id": 8480027,
+          "start_utc": "2026-12-20T22:00:00Z",
+          "team": "DAL"
+        }
+      ],
+      "locked_utc": "2026-12-20T18:09:33Z",
+      "odds": 134,
+      "rationale": "Robertson went from 5.2 to 7.4 attempts a game across the last two 10-game stretches. At 5v5 alone he averaged 3.2 shots on goal in the latest stretch. Winnipeg allowed 29.9 per 60 at that strength. I like the chance at four shots at +134.",
+      "source": "https://betsharp.com/nhl/player/jason-robertson"
+    },
+    {
+      "book": "BetMGM",
+      "category": "Longshot",
+      "date": "2026-12-20",
+      "id": "2026-12-20-04",
+      "legs": [
+        {
+          "game": "LAK@BUF",
+          "game_id": 2026020579,
+          "line": 0.5,
+          "market": "Goal",
+          "odds_utc": "2026-12-20T18:08:02Z",
+          "player": "Alex Laferriere",
+          "player_id": 8482155,
+          "start_utc": "2026-12-20T23:00:00Z",
+          "team": "LAK"
+        }
+      ],
+      "locked_utc": "2026-12-20T18:09:33Z",
+      "odds": 230,
+      "rationale": "At +230 I am taking Laferriere for one goal. He generated 0.35 individual xG a game at 5v5 alone over the last 10. He also projects alongside Panarin on the top line and first power play. That overlap makes this the higher-risk part of the card.",
+      "source": "https://betsharp.com/nhl/player/alex-laferriere"
+    }
+  ]
+}

@@ -1,0 +1,1215 @@
+{
+  "date": "2026-12-20",
+  "locked_utc": "2026-12-20T18:09:33Z",
+  "stories": [
+    {
+      "book": "BetRivers",
+      "forms": [
+        [
+          "L5",
+          "4/5",
+          "80.0%",
+          "1.40"
+        ],
+        [
+          "L10",
+          "8/10",
+          "80.0%",
+          "1.20"
+        ],
+        [
+          "L20",
+          "15/20",
+          "75.0%",
+          "1.10"
+        ],
+        [
+          "Season",
+          "17/29",
+          "58.6%",
+          "0.86"
+        ]
+      ],
+      "game": "LAK@BUF",
+      "game_id": 2026020579,
+      "id": "2026-12-20-01",
+      "intro": "Panarin has recorded an assist in 15 of 20 games. Seven of his last 12 assists came at five-on-five and five on the power play at 5v4. At +110, that gives me two ways to get the one pass I need.",
+      "line": 0.5,
+      "log": [
+        [
+          "2026-12-19",
+          "CBJ",
+          4,
+          "18:59"
+        ],
+        [
+          "2026-12-17",
+          "PIT",
+          1,
+          "21:22"
+        ],
+        [
+          "2026-12-15",
+          "DET",
+          0,
+          "22:05"
+        ],
+        [
+          "2026-12-12",
+          "VAN",
+          1,
+          "21:03"
+        ],
+        [
+          "2026-12-11",
+          "SJS",
+          1,
+          "19:49"
+        ],
+        [
+          "2026-12-09",
+          "SJS",
+          1,
+          "18:22"
+        ],
+        [
+          "2026-12-05",
+          "UTA",
+          1,
+          "18:53"
+        ],
+        [
+          "2026-12-03",
+          "MIN",
+          0,
+          "18:49"
+        ],
+        [
+          "2026-12-01",
+          "VGK",
+          1,
+          "23:03"
+        ],
+        [
+          "2026-11-28",
+          "ANA",
+          2,
+          "16:58"
+        ],
+        [
+          "2026-11-27",
+          "ANA",
+          1,
+          "17:16"
+        ],
+        [
+          "2026-11-23",
+          "MTL",
+          1,
+          "19:45"
+        ],
+        [
+          "2026-11-12",
+          "NYI",
+          1,
+          "20:25"
+        ],
+        [
+          "2026-11-10",
+          "NSH",
+          0,
+          "18:38"
+        ],
+        [
+          "2026-11-07",
+          "PIT",
+          1,
+          "21:12"
+        ],
+        [
+          "2026-11-04",
+          "SJS",
+          4,
+          "18:02"
+        ],
+        [
+          "2026-10-31",
+          "BUF",
+          0,
+          "24:50"
+        ],
+        [
+          "2026-10-29",
+          "OTT",
+          1,
+          "24:07"
+        ],
+        [
+          "2026-10-27",
+          "CHI",
+          0,
+          "23:54"
+        ],
+        [
+          "2026-10-26",
+          "NYR",
+          1,
+          "19:52"
+        ]
+      ],
+      "market": "Assists",
+      "marketnote": "Buffalo had Luukkonen listed as likely at the check. A quieter Kings game also hurts the Laferriere longshot. The two selections share that risk.",
+      "matchup": [
+        [
+          "LAK 5v5 xGF",
+          "2.39",
+          "2.50",
+          "2.44",
+          "2.56",
+          "2.77"
+        ],
+        [
+          "BUF 5v5 xGA",
+          "2.61",
+          "2.68",
+          "2.64",
+          "2.71",
+          "2.41"
+        ],
+        [
+          "LAK 5v5 shots for",
+          "24.98",
+          "25.24",
+          "23.15",
+          "27.19",
+          "30.36"
+        ],
+        [
+          "BUF 5v5 shots against",
+          "25.03",
+          "26.38",
+          "27.18",
+          "25.62",
+          "23.63"
+        ],
+        [
+          "LAK PP xGF",
+          "8.25",
+          "8.69",
+          "7.64",
+          "9.85",
+          "7.92"
+        ],
+        [
+          "BUF PK xGA",
+          "9.02",
+          "9.08",
+          "8.70",
+          "9.75",
+          "8.76"
+        ]
+      ],
+      "origin": "Single",
+      "player": "Artemi Panarin",
+      "player_id": 8478550,
+      "price": 110,
+      "price_text": "BetRivers +110 requires 47.6% to break even. He reached one assist in 17 of 29 this season and 8 of 14 on the road. Even the prior 10 were 7/10. The comparable BetMGM quote was +100, which needs 50%.",
+      "sections": [
+        [
+          "Why I like the assist",
+          "Panarin made the primary pass on seven goals in the last 10 games, up from four in the previous 10. His total on-ice expected goals actually fell from 1.95 to 1.68 a game. I like his share of the creation more than the idea that the whole line is heating up."
+        ],
+        [
+          "Who can finish it",
+          "Daily Faceoff projects him alongside Laferriere at even strength and on the first power play. In the last 10 games the Kings created 9.85 xG per 60 at 5v4 and Buffalo allowed 9.75 at 4v5. The Sabres faced only 22 power plays over that stretch, so the seven 5v5 assists matter."
+        ],
+        [
+          "Power plays and penalty kills",
+          "LAK scored on 8 of 30 power plays in its last 10 games. BUF conceded 4 goals in 22 chances, a 81.8% kill. It gave up at least one in 3 of those 10 games."
+        ]
+      ],
+      "sources": [
+        [
+          "NHL log",
+          "https://api-web.nhle.com/v1/player/8478550/game-log/20262027/2"
+        ],
+        [
+          "MoneyPuck",
+          "https://moneypuck.com/data.htm"
+        ],
+        [
+          "Price",
+          "https://betsharp.com/nhl/player/artemi-panarin"
+        ],
+        [
+          "Lines",
+          "https://www.dailyfaceoff.com/teams/los-angeles-kings/line-combinations"
+        ],
+        [
+          "Goalies",
+          "https://www.dailyfaceoff.com/starting-goalies/2026-12-20"
+        ],
+        [
+          "NHL schedule",
+          "https://api-web.nhle.com/v1/schedule/2026-12-20"
+        ]
+      ],
+      "tag": "Best assist price",
+      "test": "The season check uses all 29 appearances through 2026-12-19 against the same line. The last 10 and the prior 10 are disjoint. These rates describe past games. No historical odds or projected win rate were used.",
+      "trend": [
+        [
+          "Hits",
+          "7/10",
+          "8/10"
+        ],
+        [
+          "5v5 minutes/game",
+          "15.51",
+          "15.36"
+        ],
+        [
+          "5v5 shots/game",
+          "1.80",
+          "1.40"
+        ],
+        [
+          "5v5 individual xG/game",
+          "0.16",
+          "0.13"
+        ],
+        [
+          "5v5 on-ice xGF/game",
+          "0.88",
+          "0.86"
+        ],
+        [
+          "5v4 minutes/game",
+          "3.59",
+          "3.28"
+        ],
+        [
+          "5v4 on-ice xGF/game",
+          "0.68",
+          "0.55"
+        ],
+        [
+          "All attempts/game",
+          "7.40",
+          "6.50"
+        ],
+        [
+          "All primary assists",
+          "4.00",
+          "7.00"
+        ]
+      ]
+    },
+    {
+      "book": "BetMGM",
+      "forms": [
+        [
+          "L5",
+          "4/5",
+          "80.0%",
+          "1.00"
+        ],
+        [
+          "L10",
+          "8/10",
+          "80.0%",
+          "1.10"
+        ],
+        [
+          "L20",
+          "15/20",
+          "75.0%",
+          "1.00"
+        ],
+        [
+          "Season",
+          "31/38",
+          "81.6%",
+          "1.08"
+        ]
+      ],
+      "game": "ANA@EDM",
+      "game_id": 2026020583,
+      "id": "2026-12-20-02",
+      "intro": "Bouchard registered an assist in 31 of 38 games and in 15 of his last 20. He averaged 21.2 minutes at 5v5 in the last 10, where he picked up seven of his 11 assists. That gives him time to produce even in a game with few penalties.",
+      "line": 0.5,
+      "log": [
+        [
+          "2026-12-19",
+          "UTA",
+          0,
+          "27:15"
+        ],
+        [
+          "2026-12-17",
+          "DAL",
+          2,
+          "27:19"
+        ],
+        [
+          "2026-12-14",
+          "MTL",
+          1,
+          "25:19"
+        ],
+        [
+          "2026-12-12",
+          "OTT",
+          1,
+          "25:45"
+        ],
+        [
+          "2026-12-10",
+          "BUF",
+          1,
+          "24:10"
+        ],
+        [
+          "2026-12-08",
+          "MIN",
+          0,
+          "21:47"
+        ],
+        [
+          "2026-12-06",
+          "CHI",
+          1,
+          "25:43"
+        ],
+        [
+          "2026-12-03",
+          "WSH",
+          2,
+          "22:24"
+        ],
+        [
+          "2026-12-01",
+          "BUF",
+          1,
+          "26:04"
+        ],
+        [
+          "2026-11-28",
+          "SEA",
+          2,
+          "26:36"
+        ],
+        [
+          "2026-11-27",
+          "SEA",
+          1,
+          "25:55"
+        ],
+        [
+          "2026-11-24",
+          "VGK",
+          2,
+          "28:45"
+        ],
+        [
+          "2026-11-22",
+          "STL",
+          1,
+          "32:25"
+        ],
+        [
+          "2026-11-21",
+          "CAR",
+          1,
+          "25:40"
+        ],
+        [
+          "2026-11-19",
+          "TBL",
+          0,
+          "25:32"
+        ],
+        [
+          "2026-11-17",
+          "FLA",
+          1,
+          "24:36"
+        ],
+        [
+          "2026-11-15",
+          "PHI",
+          2,
+          "20:24"
+        ],
+        [
+          "2026-11-14",
+          "TOR",
+          0,
+          "23:58"
+        ],
+        [
+          "2026-11-11",
+          "PHI",
+          1,
+          "26:31"
+        ],
+        [
+          "2026-11-09",
+          "NYR",
+          0,
+          "22:22"
+        ]
+      ],
+      "market": "Assists",
+      "marketnote": "Edmonton scored only 1.79 goals per 60 at 5v5 in the last 10. Anaheim’s projected starter Husso was unconfirmed. Some chances need to turn into goals.",
+      "matchup": [
+        [
+          "EDM 5v5 xGF",
+          "2.05",
+          "1.99",
+          "1.72",
+          "2.23",
+          "1.97"
+        ],
+        [
+          "ANA 5v5 xGA",
+          "2.78",
+          "2.69",
+          "2.84",
+          "2.54",
+          "2.40"
+        ],
+        [
+          "EDM 5v5 shots for",
+          "22.66",
+          "23.11",
+          "21.35",
+          "24.75",
+          "23.56"
+        ],
+        [
+          "ANA 5v5 shots against",
+          "24.67",
+          "24.12",
+          "23.69",
+          "24.53",
+          "24.42"
+        ],
+        [
+          "EDM PP xGF",
+          "9.54",
+          "10.35",
+          "8.77",
+          "12.56",
+          "8.47"
+        ],
+        [
+          "ANA PK xGA",
+          "6.55",
+          "5.22",
+          "3.78",
+          "6.51",
+          "3.21"
+        ]
+      ],
+      "origin": "Single",
+      "player": "Evan Bouchard",
+      "player_id": 8480803,
+      "price": -155,
+      "price_text": "BetMGM -155 requires 60.8% to break even. He cleared this in 7 of the previous 10 and 8 of the last 10. I prefer the assist to paying −250 for a point, which would require 71.4% to break even.",
+      "sections": [
+        [
+          "What changed on the puck",
+          "His primary assists rose from two to six over consecutive 10-game stretches. Edmonton generated 2.10 on-ice xG per game with him across all situations, up from 1.56. At 5v5 alone he was on the ice for 0.99 xG per game."
+        ],
+        [
+          "Why I am tempering the power-play case",
+          "He projects on the first unit with McDavid and Draisaitl. Anaheim conceded nine goals on 27 kills in its last 10, yet its 4v5 xGA was only 6.51 per 60. Edmonton generated 12.56 per 60 at 5v4. That combination supports a chance to contribute, but the Ducks may give up fewer goals than their recent kill suggests."
+        ],
+        [
+          "Power plays and penalty kills",
+          "EDM scored on 6 of 25 power plays in its last 10 games. ANA conceded 9 goals in 27 chances, a 66.7% kill. It gave up at least one in 5 of those 10 games."
+        ]
+      ],
+      "sources": [
+        [
+          "NHL log",
+          "https://api-web.nhle.com/v1/player/8480803/game-log/20262027/2"
+        ],
+        [
+          "MoneyPuck",
+          "https://moneypuck.com/data.htm"
+        ],
+        [
+          "Price",
+          "https://betsharp.com/nhl/player/evan-bouchard"
+        ],
+        [
+          "Lines",
+          "https://www.dailyfaceoff.com/teams/edmonton-oilers/line-combinations"
+        ],
+        [
+          "Goalies",
+          "https://www.dailyfaceoff.com/starting-goalies/2026-12-20"
+        ],
+        [
+          "NHL schedule",
+          "https://api-web.nhle.com/v1/schedule/2026-12-20"
+        ]
+      ],
+      "tag": "Most consistent role",
+      "test": "The season check uses all 38 appearances through 2026-12-19 against the same line. The last 10 and the prior 10 are disjoint. These rates describe past games. No historical odds or projected win rate were used.",
+      "trend": [
+        [
+          "Hits",
+          "7/10",
+          "8/10"
+        ],
+        [
+          "5v5 minutes/game",
+          "18.72",
+          "21.17"
+        ],
+        [
+          "5v5 shots/game",
+          "1.20",
+          "2.00"
+        ],
+        [
+          "5v5 individual xG/game",
+          "0.04",
+          "0.08"
+        ],
+        [
+          "5v5 on-ice xGF/game",
+          "0.67",
+          "0.99"
+        ],
+        [
+          "5v4 minutes/game",
+          "4.25",
+          "2.90"
+        ],
+        [
+          "5v4 on-ice xGF/game",
+          "0.69",
+          "0.69"
+        ],
+        [
+          "All attempts/game",
+          "6.00",
+          "6.90"
+        ],
+        [
+          "All primary assists",
+          "2.00",
+          "6.00"
+        ]
+      ]
+    },
+    {
+      "book": "FanDuel",
+      "forms": [
+        [
+          "L5",
+          "3/5",
+          "60.0%",
+          "3.80"
+        ],
+        [
+          "L10",
+          "7/10",
+          "70.0%",
+          "4.20"
+        ],
+        [
+          "L20",
+          "10/20",
+          "50.0%",
+          "3.60"
+        ],
+        [
+          "Season",
+          "15/34",
+          "44.1%",
+          "3.41"
+        ]
+      ],
+      "game": "DAL@WPG",
+      "game_id": 2026020580,
+      "id": "2026-12-20-03",
+      "intro": "Robertson went from 5.2 to 7.4 attempts a game across the last two 10-game stretches. At 5v5 alone he averaged 3.2 shots on goal in the latest stretch. Winnipeg allowed 29.9 per 60 at that strength. I like the chance at four shots at +134.",
+      "line": 3.5,
+      "log": [
+        [
+          "2026-12-19",
+          "WPG",
+          5,
+          "21:58"
+        ],
+        [
+          "2026-12-17",
+          "EDM",
+          3,
+          "18:26"
+        ],
+        [
+          "2026-12-15",
+          "WSH",
+          5,
+          "18:28"
+        ],
+        [
+          "2026-12-12",
+          "STL",
+          4,
+          "19:13"
+        ],
+        [
+          "2026-12-09",
+          "TOR",
+          2,
+          "17:46"
+        ],
+        [
+          "2026-12-05",
+          "VAN",
+          3,
+          "18:34"
+        ],
+        [
+          "2026-12-03",
+          "SEA",
+          5,
+          "20:23"
+        ],
+        [
+          "2026-12-01",
+          "SEA",
+          4,
+          "18:06"
+        ],
+        [
+          "2026-11-28",
+          "UTA",
+          5,
+          "19:31"
+        ],
+        [
+          "2026-11-27",
+          "STL",
+          6,
+          "21:39"
+        ],
+        [
+          "2026-11-25",
+          "NSH",
+          1,
+          "22:13"
+        ],
+        [
+          "2026-11-22",
+          "PIT",
+          1,
+          "21:32"
+        ],
+        [
+          "2026-11-19",
+          "VGK",
+          4,
+          "22:25"
+        ],
+        [
+          "2026-11-17",
+          "VGK",
+          3,
+          "23:43"
+        ],
+        [
+          "2026-11-15",
+          "FLA",
+          3,
+          "18:02"
+        ],
+        [
+          "2026-11-14",
+          "BUF",
+          5,
+          "18:37"
+        ],
+        [
+          "2026-11-12",
+          "WPG",
+          2,
+          "16:44"
+        ],
+        [
+          "2026-11-07",
+          "SJS",
+          3,
+          "17:40"
+        ],
+        [
+          "2026-11-05",
+          "CBJ",
+          3,
+          "20:30"
+        ],
+        [
+          "2026-11-03",
+          "WSH",
+          5,
+          "17:05"
+        ]
+      ],
+      "market": "SOG",
+      "marketnote": "Dallas is playing on consecutive days, and the projected lineup has changed. Daws was unconfirmed for Winnipeg. Three shots would still lose this ticket.",
+      "matchup": [
+        [
+          "DAL 5v5 xGF",
+          "2.34",
+          "2.45",
+          "2.33",
+          "2.56",
+          "2.34"
+        ],
+        [
+          "WPG 5v5 xGA",
+          "2.68",
+          "2.75",
+          "2.45",
+          "3.06",
+          "3.24"
+        ],
+        [
+          "DAL 5v5 shots for",
+          "24.18",
+          "25.18",
+          "23.80",
+          "26.57",
+          "25.84"
+        ],
+        [
+          "WPG 5v5 shots against",
+          "27.33",
+          "27.70",
+          "25.54",
+          "29.90",
+          "31.58"
+        ],
+        [
+          "DAL PP xGF",
+          "10.29",
+          "10.10",
+          "9.45",
+          "10.76",
+          "9.74"
+        ],
+        [
+          "WPG PK xGA",
+          "9.44",
+          "7.91",
+          "7.98",
+          "7.84",
+          "10.33"
+        ]
+      ],
+      "origin": "Single",
+      "player": "Jason Robertson",
+      "player_id": 8480027,
+      "price": 134,
+      "price_text": "FanDuel +134 requires 42.7% to break even. The same four-shot threshold at +105 would require 48.8%. His season rate is 15/34 (44.1%), so that price difference changes the case considerably.",
+      "sections": [
+        [
+          "The fourth shot",
+          "He reached four shots in 7 of 10 after going 3 of 10. The bigger change was the extra 2.2 attempts per game. Shots on net climbed from 3.0 to 4.2 while his individual xG rose from 0.34 to 0.52 a game. He put five on net in the first game of this back-to-back against Winnipeg."
+        ],
+        [
+          "Where the shots can come from",
+          "Winnipeg allowed 3.06 xGA per 60 at 5v5 over its last 10. Dallas averaged only 26.57 shots per 60 there, so I would not assume a team-wide barrage. Robertson averaged 5.2 attempts at 5v5 and another 1.3 on the first power play at 5v4. A save still counts."
+        ],
+        [
+          "Power plays and penalty kills",
+          "DAL scored on 10 of 29 power plays in its last 10 games. WPG conceded 5 goals in 26 chances, a 80.8% kill. It gave up at least one in 4 of those 10 games."
+        ]
+      ],
+      "sources": [
+        [
+          "NHL log",
+          "https://api-web.nhle.com/v1/player/8480027/game-log/20262027/2"
+        ],
+        [
+          "MoneyPuck",
+          "https://moneypuck.com/data.htm"
+        ],
+        [
+          "Price",
+          "https://betsharp.com/nhl/player/jason-robertson"
+        ],
+        [
+          "Lines",
+          "https://www.dailyfaceoff.com/teams/dallas-stars/line-combinations"
+        ],
+        [
+          "Goalies",
+          "https://www.dailyfaceoff.com/starting-goalies/2026-12-20"
+        ],
+        [
+          "NHL schedule",
+          "https://api-web.nhle.com/v1/schedule/2026-12-20"
+        ]
+      ],
+      "tag": "Shot volume",
+      "test": "The season check uses all 34 appearances through 2026-12-19 against the same line. The last 10 and the prior 10 are disjoint. These rates describe past games. No historical odds or projected win rate were used.",
+      "trend": [
+        [
+          "Hits",
+          "3/10",
+          "7/10"
+        ],
+        [
+          "5v5 minutes/game",
+          "15.35",
+          "14.55"
+        ],
+        [
+          "5v5 shots/game",
+          "2.00",
+          "3.20"
+        ],
+        [
+          "5v5 individual xG/game",
+          "0.16",
+          "0.34"
+        ],
+        [
+          "5v5 on-ice xGF/game",
+          "0.68",
+          "0.81"
+        ],
+        [
+          "5v4 minutes/game",
+          "3.29",
+          "3.31"
+        ],
+        [
+          "5v4 on-ice xGF/game",
+          "0.50",
+          "0.67"
+        ],
+        [
+          "All attempts/game",
+          "5.20",
+          "7.40"
+        ],
+        [
+          "All primary assists",
+          "3.00",
+          "6.00"
+        ]
+      ]
+    },
+    {
+      "book": "BetMGM",
+      "forms": [
+        [
+          "L5",
+          "3/5",
+          "60.0%",
+          "1.00"
+        ],
+        [
+          "L10",
+          "6/10",
+          "60.0%",
+          "0.90"
+        ],
+        [
+          "L20",
+          "9/20",
+          "45.0%",
+          "0.60"
+        ],
+        [
+          "Season",
+          "11/33",
+          "33.3%",
+          "0.42"
+        ]
+      ],
+      "game": "LAK@BUF",
+      "game_id": 2026020579,
+      "id": "2026-12-20-04",
+      "intro": "At +230 I am taking Laferriere for one goal. He generated 0.35 individual xG a game at 5v5 alone over the last 10. He also projects alongside Panarin on the top line and first power play. That overlap makes this the higher-risk part of the card.",
+      "line": 0.5,
+      "log": [
+        [
+          "2026-12-19",
+          "CBJ",
+          3,
+          "19:14"
+        ],
+        [
+          "2026-12-17",
+          "PIT",
+          0,
+          "20:16"
+        ],
+        [
+          "2026-12-15",
+          "DET",
+          0,
+          "19:46"
+        ],
+        [
+          "2026-12-12",
+          "VAN",
+          1,
+          "20:52"
+        ],
+        [
+          "2026-12-11",
+          "SJS",
+          1,
+          "20:21"
+        ],
+        [
+          "2026-12-09",
+          "SJS",
+          2,
+          "20:09"
+        ],
+        [
+          "2026-12-05",
+          "UTA",
+          0,
+          "18:22"
+        ],
+        [
+          "2026-12-03",
+          "MIN",
+          0,
+          "20:59"
+        ],
+        [
+          "2026-12-01",
+          "VGK",
+          1,
+          "21:38"
+        ],
+        [
+          "2026-11-28",
+          "ANA",
+          1,
+          "18:21"
+        ],
+        [
+          "2026-11-27",
+          "ANA",
+          0,
+          "19:43"
+        ],
+        [
+          "2026-11-23",
+          "MTL",
+          1,
+          "21:18"
+        ],
+        [
+          "2026-11-21",
+          "OTT",
+          0,
+          "23:19"
+        ],
+        [
+          "2026-11-19",
+          "TOR",
+          1,
+          "19:51"
+        ],
+        [
+          "2026-11-17",
+          "BOS",
+          0,
+          "19:48"
+        ],
+        [
+          "2026-11-14",
+          "CGY",
+          0,
+          "20:42"
+        ],
+        [
+          "2026-11-12",
+          "NYI",
+          0,
+          "19:58"
+        ],
+        [
+          "2026-11-10",
+          "NSH",
+          0,
+          "16:36"
+        ],
+        [
+          "2026-11-07",
+          "PIT",
+          1,
+          "18:39"
+        ],
+        [
+          "2026-11-04",
+          "SJS",
+          0,
+          "16:59"
+        ]
+      ],
+      "market": "Goal",
+      "marketnote": "He scored in just 4 of 17 road games. Buffalo had Luukkonen listed as likely. This longshot and Panarin’s assist can win on the same goal and can also miss together.",
+      "matchup": [
+        [
+          "LAK 5v5 xGF",
+          "2.39",
+          "2.50",
+          "2.44",
+          "2.56",
+          "2.77"
+        ],
+        [
+          "BUF 5v5 xGA",
+          "2.61",
+          "2.68",
+          "2.64",
+          "2.71",
+          "2.41"
+        ],
+        [
+          "LAK 5v5 shots for",
+          "24.98",
+          "25.24",
+          "23.15",
+          "27.19",
+          "30.36"
+        ],
+        [
+          "BUF 5v5 shots against",
+          "25.03",
+          "26.38",
+          "27.18",
+          "25.62",
+          "23.63"
+        ],
+        [
+          "LAK PP xGF",
+          "8.25",
+          "8.69",
+          "7.64",
+          "9.85",
+          "7.92"
+        ],
+        [
+          "BUF PK xGA",
+          "9.02",
+          "9.08",
+          "8.70",
+          "9.75",
+          "8.76"
+        ]
+      ],
+      "origin": "Longshot",
+      "player": "Alex Laferriere",
+      "player_id": 8482155,
+      "price": 230,
+      "price_text": "BetMGM +230 requires 30.3% to break even. He scored in 11 of 33 games this season and 9 of the past 20. The full season sits only a few points above break-even. I would give the hat trick little weight.",
+      "sections": [
+        [
+          "How much was finishing?",
+          "He scored nine goals on 37 shots in the last 10. Three came on three shots in his last game. His individual xG was 5.12 over the whole 10, only slightly higher than 4.83 in the previous 10. The chances stayed strong even though the goal spike is unlikely to hold."
+        ],
+        [
+          "Where Buffalo can give him a look",
+          "Buffalo allowed 2.71 xGA and 25.62 shots per 60 at 5v5 in the last 10. That is a modest volume matchup. The better opening is the power play, where the Kings generated 9.85 xGF per 60 against Buffalo’s 9.75 xGA per 60 on the kill. He averaged 2.59 minutes per game at 5v4."
+        ],
+        [
+          "Power plays and penalty kills",
+          "LAK scored on 8 of 30 power plays in its last 10 games. BUF conceded 4 goals in 22 chances, a 81.8% kill. It gave up at least one in 3 of those 10 games."
+        ]
+      ],
+      "sources": [
+        [
+          "NHL log",
+          "https://api-web.nhle.com/v1/player/8482155/game-log/20262027/2"
+        ],
+        [
+          "MoneyPuck",
+          "https://moneypuck.com/data.htm"
+        ],
+        [
+          "Price",
+          "https://betsharp.com/nhl/player/alex-laferriere"
+        ],
+        [
+          "Lines",
+          "https://www.dailyfaceoff.com/teams/los-angeles-kings/line-combinations"
+        ],
+        [
+          "Goalies",
+          "https://www.dailyfaceoff.com/starting-goalies/2026-12-20"
+        ],
+        [
+          "NHL schedule",
+          "https://api-web.nhle.com/v1/schedule/2026-12-20"
+        ]
+      ],
+      "tag": "Finishing chance",
+      "test": "The season check uses all 33 appearances through 2026-12-19 against the same line. The last 10 and the prior 10 are disjoint. These rates describe past games. No historical odds or projected win rate were used.",
+      "trend": [
+        [
+          "Hits",
+          "3/10",
+          "6/10"
+        ],
+        [
+          "5v5 minutes/game",
+          "15.15",
+          "15.89"
+        ],
+        [
+          "5v5 shots/game",
+          "2.40",
+          "2.70"
+        ],
+        [
+          "5v5 individual xG/game",
+          "0.24",
+          "0.35"
+        ],
+        [
+          "5v5 on-ice xGF/game",
+          "0.80",
+          "0.89"
+        ],
+        [
+          "5v4 minutes/game",
+          "3.20",
+          "2.59"
+        ],
+        [
+          "5v4 on-ice xGF/game",
+          "0.48",
+          "0.46"
+        ],
+        [
+          "All attempts/game",
+          "7.00",
+          "6.90"
+        ],
+        [
+          "All primary assists",
+          "3.00",
+          "4.00"
+        ]
+      ]
+    }
+  ],
+  "written_utc": "2026-12-20T18:09:33Z"
+}
