@@ -1,7 +1,7 @@
 {
   "version": "card-return-tracking-2026-11-10-v1",
   "seed_version": "card-return-seed-2026-11-08-v1-sog-v2-added-2026-11-10-goals-v2-2026-11-11-points15-v2-2026-11-14-assist-v2-2026-11-15-assist-all-v2-baseline-2026-11-15-points15-iron-cadence-v3-2026-11-17-points15-backbone-v4-2026-11-18-points-v5-baseline-2026-11-18-points05-v6-2026-11-18-pp-v2-2026-11-19-sog-v3-2026-11-19-pp-v3-2026-11-21+goal-v3-2026-11-23-assist-v3-2026-11-24-goal-v4-buffs-2026-11-25",
-  "through": "2026-12-18",
+  "through": "2026-12-19",
   "source_files": {
     "2026-11-11": "98a20468268ef10f34cb1fe570e318c6980c32fb42cc7291f96597fec7eee555",
     "2026-11-12": "1b9dc353de2948627c7f2abf7160dc3c75a22b010aa26bb7d45764527834c31e",
@@ -38,18 +38,19 @@
     "2026-12-15": "1d9371587707881808c7f88ed3c6d8908acdbd24b4df7c793a18f4cac5b3c181",
     "2026-12-16": "2bedbffd12612e196d568aaa1a5f71961626669f2c7d56b51334af8e0b6653b8",
     "2026-12-17": "4503ce970e5473648ecc3a85058bf711f19fdf4be730c9a571327849d87996cc",
-    "2026-12-18": "11bd32aae64d5bfdfdbd55b48923e2e7f09075e9c70ec3259213eae0b38b2fd1"
+    "2026-12-18": "11bd32aae64d5bfdfdbd55b48923e2e7f09075e9c70ec3259213eae0b38b2fd1",
+    "2026-12-19": "b453e3a8f7d92213e3d457281edbc682fad960c8e33fed31f5c933144829cc8b"
   },
   "counts": {
     "seed_outcomes_checked": 591,
-    "new_memberships": 39529,
-    "unsettled_rows": 1196,
+    "new_memberships": 40526,
+    "unsettled_rows": 1237,
     "other_kit_tags": 71,
     "noncurrent_rows": 11
   },
-  "memberships": 77428,
+  "memberships": 78425,
   "V1_fixed": true,
   "rules_unchanged": true,
-  "generation": "27581fae72f1d1c403fb79e0b1ffa34627ff738a865d9e6221e897fb7d0bc261",
-  "generated_utc": "2026-12-19T13:34:08.654876+00:00"
+  "generation": "0ccad69583a3da357bedfdf90b2e58bddfc808f2ef83efe001ecd5b45c29c70f",
+  "generated_utc": "2026-12-20T13:30:51.867275+00:00"
 }
