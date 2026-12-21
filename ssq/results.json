@@ -460,6 +460,465 @@
         "smith": "WIN"
       },
       "published_utc": "2026-12-19T15:20:15-06:00"
+    },
+    "2026-12-20": {
+      "games": {
+        "2026020579": [
+          {
+            "Actual_Assists": 0,
+            "Actual_Goal": 0,
+            "Actual_PPP": 0,
+            "Actual_Points": 0,
+            "Actual_SOG": 1,
+            "Date": "2026-12-20",
+            "Game_ID": 2026020579,
+            "Grade_Status": "FINAL",
+            "Player_ID": 8478550,
+            "Resolved_Game_ID": 2026020579,
+            "Resolved_Player_ID": 8478550,
+            "StartTimeUTC": "2026-12-20T23:00:00+00:00"
+          },
+          {
+            "Actual_Assists": 0,
+            "Actual_Goal": 0,
+            "Actual_PPP": 0,
+            "Actual_Points": 0,
+            "Actual_SOG": 2,
+            "Date": "2026-12-20",
+            "Game_ID": 2026020579,
+            "Grade_Status": "FINAL",
+            "Player_ID": 8482155,
+            "Resolved_Game_ID": 2026020579,
+            "Resolved_Player_ID": 8482155,
+            "StartTimeUTC": "2026-12-20T23:00:00+00:00"
+          }
+        ],
+        "2026020580": [
+          {
+            "Actual_Assists": 1,
+            "Actual_Goal": 0,
+            "Actual_PPP": 1,
+            "Actual_Points": 1,
+            "Actual_SOG": 6,
+            "Date": "2026-12-20",
+            "Game_ID": 2026020580,
+            "Grade_Status": "FINAL",
+            "Player_ID": 8480027,
+            "Resolved_Game_ID": 2026020580,
+            "Resolved_Player_ID": 8480027,
+            "StartTimeUTC": "2026-12-20T22:00:00+00:00"
+          },
+          {
+            "Actual_Assists": 0,
+            "Actual_Goal": 0,
+            "Actual_PPP": 0,
+            "Actual_Points": 0,
+            "Actual_SOG": 4,
+            "Date": "2026-12-20",
+            "Game_ID": 2026020580,
+            "Grade_Status": "FINAL",
+            "Player_ID": 8478449,
+            "Resolved_Game_ID": 2026020580,
+            "Resolved_Player_ID": 8478449,
+            "StartTimeUTC": "2026-12-20T22:00:00+00:00"
+          }
+        ],
+        "2026020583": [
+          {
+            "Actual_Assists": 1,
+            "Actual_Goal": 0,
+            "Actual_PPP": 0,
+            "Actual_Points": 1,
+            "Actual_SOG": 3,
+            "Date": "2026-12-20",
+            "Game_ID": 2026020583,
+            "Grade_Status": "FINAL",
+            "Player_ID": 8480803,
+            "Resolved_Game_ID": 2026020583,
+            "Resolved_Player_ID": 8480803,
+            "StartTimeUTC": "2026-12-21T00:00:00+00:00"
+          },
+          {
+            "Actual_Assists": 1,
+            "Actual_Goal": 1,
+            "Actual_PPP": 0,
+            "Actual_Points": 2,
+            "Actual_SOG": 4,
+            "Date": "2026-12-20",
+            "Game_ID": 2026020583,
+            "Grade_Status": "FINAL",
+            "Player_ID": 8478402,
+            "Resolved_Game_ID": 2026020583,
+            "Resolved_Player_ID": 8478402,
+            "StartTimeUTC": "2026-12-21T00:00:00+00:00"
+          },
+          {
+            "Actual_Assists": 1,
+            "Actual_Goal": 1,
+            "Actual_PPP": 0,
+            "Actual_Points": 2,
+            "Actual_SOG": 2,
+            "Date": "2026-12-20",
+            "Game_ID": 2026020583,
+            "Grade_Status": "FINAL",
+            "Player_ID": 8477934,
+            "Resolved_Game_ID": 2026020583,
+            "Resolved_Player_ID": 8477934,
+            "StartTimeUTC": "2026-12-21T00:00:00+00:00"
+          }
+        ]
+      },
+      "lock": {
+        "combos": [
+          {
+            "kind": "Parlay",
+            "note": "Robertson and Bouchard have assists in 7 and 8 of their last 10 games respectively. The Los Angeles leg only needs shots. The three games start an hour apart, with Dallas first.",
+            "refs": [
+              "robo",
+              "laf",
+              "bouch"
+            ],
+            "title": "One leg from each game"
+          },
+          {
+            "kind": "SGP",
+            "note": "A Draisaitl goal assisted by McDavid and Bouchard would cover two legs and half of McDavid’s line. All three requirements hit together in 2 of 5, 6 of 10 and 9 of 20 shared games. The biggest risk is that Edmonton scores only once or twice.",
+            "refs": [
+              "mac",
+              "drai",
+              "bouch"
+            ],
+            "title": "Edmonton’s first unit"
+          },
+          {
+            "kind": "SGP+",
+            "note": "Panarin scoring a point and Laferriere reaching three shots happened together in 4 of 5, 7 of 10 and 12 of 20 shared games. Robertson adds a second matchup. This overlaps the three-game parlay on two legs, so the two outcomes can move together.",
+            "refs": [
+              "breadPt",
+              "laf",
+              "robo"
+            ],
+            "title": "Kings possession plus a Dallas assist"
+          }
+        ],
+        "date": "2026-12-20",
+        "extra": [
+          "bouch",
+          "roboShots",
+          "lafGoal",
+          "robo"
+        ],
+        "locked_utc": "2026-12-20T18:09:33Z",
+        "schema": 1,
+        "tickets": [
+          {
+            "book": "BetRivers",
+            "category": "Single",
+            "date": "2026-12-20",
+            "hits": [
+              4,
+              8,
+              15
+            ],
+            "id": "bread",
+            "legs": [
+              {
+                "game": "LAK@BUF",
+                "game_id": 2026020579,
+                "line": 0.5,
+                "market": "Assists",
+                "odds_utc": "2026-12-20T18:08:02Z",
+                "player": "Artemi Panarin",
+                "player_id": 8478550,
+                "start_utc": "2026-12-20T23:00:00Z",
+                "team": "LAK"
+              }
+            ],
+            "locked_utc": "2026-12-20T18:09:33Z",
+            "odds": 110,
+            "rationale": "Panarin has recorded an assist in 15 of 20 games. Seven of his last 12 assists came at five-on-five and five on the power play at 5v4. At +110, that gives me two ways to get the one pass I need.",
+            "source": "https://betsharp.com/nhl/player/artemi-panarin"
+          },
+          {
+            "book": "BetMGM",
+            "category": "Single",
+            "date": "2026-12-20",
+            "hits": [
+              4,
+              8,
+              15
+            ],
+            "id": "bouch",
+            "legs": [
+              {
+                "game": "ANA@EDM",
+                "game_id": 2026020583,
+                "line": 0.5,
+                "market": "Assists",
+                "odds_utc": "2026-12-20T18:08:02Z",
+                "player": "Evan Bouchard",
+                "player_id": 8480803,
+                "start_utc": "2026-12-21T00:00:00Z",
+                "team": "EDM"
+              }
+            ],
+            "locked_utc": "2026-12-20T18:09:33Z",
+            "odds": -155,
+            "rationale": "Bouchard registered an assist in 31 of 38 games and in 15 of his last 20. He averaged 21.2 minutes at 5v5 in the last 10, where he picked up seven of his 11 assists. That gives him time to produce even in a game with few penalties.",
+            "source": "https://betsharp.com/nhl/player/evan-bouchard"
+          },
+          {
+            "book": "FanDuel",
+            "category": "Single",
+            "date": "2026-12-20",
+            "hits": [
+              3,
+              7,
+              10
+            ],
+            "id": "roboShots",
+            "legs": [
+              {
+                "game": "DAL@WPG",
+                "game_id": 2026020580,
+                "line": 3.5,
+                "market": "SOG",
+                "odds_utc": "2026-12-20T18:08:02Z",
+                "player": "Jason Robertson",
+                "player_id": 8480027,
+                "start_utc": "2026-12-20T22:00:00Z",
+                "team": "DAL"
+              }
+            ],
+            "locked_utc": "2026-12-20T18:09:33Z",
+            "odds": 134,
+            "rationale": "Robertson went from 5.2 to 7.4 attempts a game across the last two 10-game stretches. At 5v5 alone he averaged 3.2 shots on goal in the latest stretch. Winnipeg allowed 29.9 per 60 at that strength. I like the chance at four shots at +134.",
+            "source": "https://betsharp.com/nhl/player/jason-robertson"
+          },
+          {
+            "book": "BetMGM",
+            "category": "Single",
+            "date": "2026-12-20",
+            "hits": [
+              3,
+              6,
+              9
+            ],
+            "id": "lafGoal",
+            "legs": [
+              {
+                "game": "LAK@BUF",
+                "game_id": 2026020579,
+                "line": 0.5,
+                "market": "Goal",
+                "odds_utc": "2026-12-20T18:08:02Z",
+                "player": "Alex Laferriere",
+                "player_id": 8482155,
+                "start_utc": "2026-12-20T23:00:00Z",
+                "team": "LAK"
+              }
+            ],
+            "locked_utc": "2026-12-20T18:09:33Z",
+            "odds": 230,
+            "rationale": "At +230 I am taking Laferriere for one goal. He generated 0.35 individual xG a game at 5v5 alone over the last 10. He also projects alongside Panarin on the top line and first power play. That overlap makes this the higher-risk part of the card.",
+            "source": "https://betsharp.com/nhl/player/alex-laferriere"
+          },
+          {
+            "book": "BetMGM",
+            "category": "Single",
+            "date": "2026-12-20",
+            "hits": [
+              3,
+              7,
+              12
+            ],
+            "id": "robo",
+            "legs": [
+              {
+                "game": "DAL@WPG",
+                "game_id": 2026020580,
+                "line": 0.5,
+                "market": "Assists",
+                "odds_utc": "2026-12-20T18:08:02Z",
+                "player": "Jason Robertson",
+                "player_id": 8480027,
+                "start_utc": "2026-12-20T22:00:00Z",
+                "team": "DAL"
+              }
+            ],
+            "locked_utc": "2026-12-20T18:09:33Z",
+            "odds": -105,
+            "rationale": "Robertson has assists in 7 of 10 and 12 of 20. Five of his last nine assists came at 5v4. Dallas converted 10 of 29 power plays over its last 10, but the lineup is changing and Winnipeg allowed a power-play goal in only four of its last 10 games.",
+            "source": "https://betsharp.com/nhl/player/jason-robertson"
+          },
+          {
+            "book": "BetMGM",
+            "category": "Single",
+            "date": "2026-12-20",
+            "hits": [
+              5,
+              8,
+              15
+            ],
+            "id": "laf",
+            "legs": [
+              {
+                "game": "LAK@BUF",
+                "game_id": 2026020579,
+                "line": 2.5,
+                "market": "SOG",
+                "odds_utc": "2026-12-20T18:08:02Z",
+                "player": "Alex Laferriere",
+                "player_id": 8482155,
+                "start_utc": "2026-12-20T23:00:00Z",
+                "team": "LAK"
+              }
+            ],
+            "locked_utc": "2026-12-20T18:09:33Z",
+            "odds": -135,
+            "rationale": "Laferriere put at least three shots on net in 8 of 10 and 15 of 20. Four of his last five games landed on exactly three. That is why the three-shot line fits these combinations. A saved shot counts even if Buffalo keeps him from scoring.",
+            "source": "https://betsharp.com/nhl/player/alex-laferriere"
+          },
+          {
+            "book": "BetMGM",
+            "category": "Single",
+            "date": "2026-12-20",
+            "hits": [
+              3,
+              7,
+              10
+            ],
+            "id": "mac",
+            "legs": [
+              {
+                "game": "ANA@EDM",
+                "game_id": 2026020583,
+                "line": 1.5,
+                "market": "Points",
+                "odds_utc": "2026-12-20T18:08:02Z",
+                "player": "Connor McDavid",
+                "player_id": 8478402,
+                "start_utc": "2026-12-21T00:00:00Z",
+                "team": "EDM"
+              }
+            ],
+            "locked_utc": "2026-12-20T18:09:33Z",
+            "odds": -118,
+            "rationale": "McDavid had two or more points in 12 of 18 home games. He went from 3 of 10 to 7 of 10 across the latest stretches. Edmonton’s power play generated 12.56 xG per 60 at 5v4 over the last 10, but its 5v5 scoring rate was only 1.79 goals per 60. A single goal involving all three Oilers still leaves him one point short.",
+            "source": "https://betsharp.com/nhl/player/connor-mcdavid"
+          },
+          {
+            "book": "BetMGM",
+            "category": "Single",
+            "date": "2026-12-20",
+            "hits": [
+              2,
+              6,
+              12
+            ],
+            "id": "drai",
+            "legs": [
+              {
+                "game": "ANA@EDM",
+                "game_id": 2026020583,
+                "line": 0.5,
+                "market": "Goal",
+                "odds_utc": "2026-12-20T18:08:02Z",
+                "player": "Leon Draisaitl",
+                "player_id": 8477934,
+                "start_utc": "2026-12-21T00:00:00Z",
+                "team": "EDM"
+              }
+            ],
+            "locked_utc": "2026-12-20T18:09:33Z",
+            "odds": -111,
+            "rationale": "Draisaitl scored in six games in each of the past two 10-game windows. He averaged 0.27 individual xG at 5v4 and 0.22 at 5v5 in the latest 10. Anaheim has conceded nine power-play goals in 10 games, though that total came in just five games.",
+            "source": "https://betsharp.com/nhl/player/leon-draisaitl"
+          },
+          {
+            "book": "BetMGM",
+            "category": "Single",
+            "date": "2026-12-20",
+            "hits": [
+              4,
+              9,
+              16
+            ],
+            "id": "breadPt",
+            "legs": [
+              {
+                "game": "LAK@BUF",
+                "game_id": 2026020579,
+                "line": 0.5,
+                "market": "Points",
+                "odds_utc": "2026-12-20T18:08:02Z",
+                "player": "Artemi Panarin",
+                "player_id": 8478550,
+                "start_utc": "2026-12-20T23:00:00Z",
+                "team": "LAK"
+              }
+            ],
+            "locked_utc": "2026-12-20T18:09:33Z",
+            "odds": -185,
+            "rationale": "Panarin had a point in 16 of 20 and 11 of 14 road games. He projects alongside Laferriere at even strength and on the first unit. A goal of his own also counts here, which matters when pairing the point with a teammate’s shots.",
+            "source": "https://betsharp.com/nhl/player/artemi-panarin"
+          },
+          {
+            "book": "BetRivers",
+            "category": "Single",
+            "date": "2026-12-20",
+            "hits": [
+              3,
+              4,
+              7
+            ],
+            "id": "hintz",
+            "legs": [
+              {
+                "game": "DAL@WPG",
+                "game_id": 2026020580,
+                "line": 0.5,
+                "market": "PPP",
+                "odds_utc": "2026-12-20T18:08:02Z",
+                "player": "Roope Hintz",
+                "player_id": 8478449,
+                "start_utc": "2026-12-20T22:00:00Z",
+                "team": "DAL"
+              }
+            ],
+            "locked_utc": "2026-12-20T18:09:33Z",
+            "odds": 240,
+            "rationale": "Hintz projects on the first unit and averaged 2.79 minutes per game at 5v4 in the last 10. Dallas created 10.76 xG per 60 there. His 7 of 20 clears the 29.4% break-even mark, but the full season is 8 of 34 and Winnipeg has killed 21 of its last 26. This stays in the prop report.",
+            "source": "https://betsharp.com/nhl/player/roope-hintz"
+          }
+        ],
+        "top": [
+          "bread",
+          "laf",
+          "breadPt",
+          "mac",
+          "drai",
+          "hintz"
+        ]
+      },
+      "outcomes": {
+        "Parlay": "Miss",
+        "SGP": "Hit",
+        "SGP+": "Miss"
+      },
+      "props": {
+        "bouch": "WIN",
+        "bread": "LOSS",
+        "breadPt": "LOSS",
+        "drai": "WIN",
+        "hintz": "LOSS",
+        "laf": "LOSS",
+        "lafGoal": "LOSS",
+        "mac": "WIN",
+        "robo": "WIN",
+        "roboShots": "WIN"
+      },
+      "published_utc": "2026-12-20T12:10:31-06:00"
     }
   },
   "schema": 1,
@@ -631,32 +1090,198 @@
         ]
       },
       "published_utc": "2026-12-19T15:10:11-06:00"
+    },
+    "2026-12-20": {
+      "games": {
+        "2026020579": [
+          {
+            "Actual_Assists": 0,
+            "Actual_Goal": 0,
+            "Actual_PPP": 0,
+            "Actual_Points": 0,
+            "Actual_SOG": 1,
+            "Date": "2026-12-20",
+            "Game_ID": 2026020579,
+            "Grade_Status": "FINAL",
+            "Player_ID": 8478550,
+            "Resolved_Game_ID": 2026020579,
+            "Resolved_Player_ID": 8478550,
+            "StartTimeUTC": "2026-12-20T23:00:00+00:00"
+          },
+          {
+            "Actual_Assists": 0,
+            "Actual_Goal": 0,
+            "Actual_PPP": 0,
+            "Actual_Points": 0,
+            "Actual_SOG": 2,
+            "Date": "2026-12-20",
+            "Game_ID": 2026020579,
+            "Grade_Status": "FINAL",
+            "Player_ID": 8482155,
+            "Resolved_Game_ID": 2026020579,
+            "Resolved_Player_ID": 8482155,
+            "StartTimeUTC": "2026-12-20T23:00:00+00:00"
+          }
+        ],
+        "2026020580": [
+          {
+            "Actual_Assists": 1,
+            "Actual_Goal": 0,
+            "Actual_PPP": 1,
+            "Actual_Points": 1,
+            "Actual_SOG": 6,
+            "Date": "2026-12-20",
+            "Game_ID": 2026020580,
+            "Grade_Status": "FINAL",
+            "Player_ID": 8480027,
+            "Resolved_Game_ID": 2026020580,
+            "Resolved_Player_ID": 8480027,
+            "StartTimeUTC": "2026-12-20T22:00:00+00:00"
+          }
+        ],
+        "2026020583": [
+          {
+            "Actual_Assists": 1,
+            "Actual_Goal": 0,
+            "Actual_PPP": 0,
+            "Actual_Points": 1,
+            "Actual_SOG": 3,
+            "Date": "2026-12-20",
+            "Game_ID": 2026020583,
+            "Grade_Status": "FINAL",
+            "Player_ID": 8480803,
+            "Resolved_Game_ID": 2026020583,
+            "Resolved_Player_ID": 8480803,
+            "StartTimeUTC": "2026-12-21T00:00:00+00:00"
+          }
+        ]
+      },
+      "lock": {
+        "date": "2026-12-20",
+        "locked_utc": "2026-12-20T18:09:33Z",
+        "schema": 1,
+        "tickets": [
+          {
+            "book": "BetRivers",
+            "category": "Single",
+            "date": "2026-12-20",
+            "id": "2026-12-20-01",
+            "legs": [
+              {
+                "game": "LAK@BUF",
+                "game_id": 2026020579,
+                "line": 0.5,
+                "market": "Assists",
+                "odds_utc": "2026-12-20T18:08:02Z",
+                "player": "Artemi Panarin",
+                "player_id": 8478550,
+                "start_utc": "2026-12-20T23:00:00Z",
+                "team": "LAK"
+              }
+            ],
+            "locked_utc": "2026-12-20T18:09:33Z",
+            "odds": 110,
+            "rationale": "Panarin has recorded an assist in 15 of 20 games. Seven of his last 12 assists came at five-on-five and five on the power play at 5v4. At +110, that gives me two ways to get the one pass I need.",
+            "source": "https://betsharp.com/nhl/player/artemi-panarin"
+          },
+          {
+            "book": "BetMGM",
+            "category": "Single",
+            "date": "2026-12-20",
+            "id": "2026-12-20-02",
+            "legs": [
+              {
+                "game": "ANA@EDM",
+                "game_id": 2026020583,
+                "line": 0.5,
+                "market": "Assists",
+                "odds_utc": "2026-12-20T18:08:02Z",
+                "player": "Evan Bouchard",
+                "player_id": 8480803,
+                "start_utc": "2026-12-21T00:00:00Z",
+                "team": "EDM"
+              }
+            ],
+            "locked_utc": "2026-12-20T18:09:33Z",
+            "odds": -155,
+            "rationale": "Bouchard registered an assist in 31 of 38 games and in 15 of his last 20. He averaged 21.2 minutes at 5v5 in the last 10, where he picked up seven of his 11 assists. That gives him time to produce even in a game with few penalties.",
+            "source": "https://betsharp.com/nhl/player/evan-bouchard"
+          },
+          {
+            "book": "FanDuel",
+            "category": "Single",
+            "date": "2026-12-20",
+            "id": "2026-12-20-03",
+            "legs": [
+              {
+                "game": "DAL@WPG",
+                "game_id": 2026020580,
+                "line": 3.5,
+                "market": "SOG",
+                "odds_utc": "2026-12-20T18:08:02Z",
+                "player": "Jason Robertson",
+                "player_id": 8480027,
+                "start_utc": "2026-12-20T22:00:00Z",
+                "team": "DAL"
+              }
+            ],
+            "locked_utc": "2026-12-20T18:09:33Z",
+            "odds": 134,
+            "rationale": "Robertson went from 5.2 to 7.4 attempts a game across the last two 10-game stretches. At 5v5 alone he averaged 3.2 shots on goal in the latest stretch. Winnipeg allowed 29.9 per 60 at that strength. I like the chance at four shots at +134.",
+            "source": "https://betsharp.com/nhl/player/jason-robertson"
+          },
+          {
+            "book": "BetMGM",
+            "category": "Longshot",
+            "date": "2026-12-20",
+            "id": "2026-12-20-04",
+            "legs": [
+              {
+                "game": "LAK@BUF",
+                "game_id": 2026020579,
+                "line": 0.5,
+                "market": "Goal",
+                "odds_utc": "2026-12-20T18:08:02Z",
+                "player": "Alex Laferriere",
+                "player_id": 8482155,
+                "start_utc": "2026-12-20T23:00:00Z",
+                "team": "LAK"
+              }
+            ],
+            "locked_utc": "2026-12-20T18:09:33Z",
+            "odds": 230,
+            "rationale": "At +230 I am taking Laferriere for one goal. He generated 0.35 individual xG a game at 5v5 alone over the last 10. He also projects alongside Panarin on the top line and first power play. That overlap makes this the higher-risk part of the card.",
+            "source": "https://betsharp.com/nhl/player/alex-laferriere"
+          }
+        ]
+      },
+      "published_utc": "2026-12-20T12:10:31-06:00"
     }
   },
   "totals": [
     {
-      "be_pct": 50.67845316484604,
-      "bets": 3,
+      "be_pct": 50.52896059568644,
+      "bets": 6,
       "category": "Single",
       "hit_pct": 66.66666666666667,
       "invalid": 0,
-      "losses": 1,
+      "losses": 2,
       "pending": 0,
-      "roi_pct": 29.691358024691354,
-      "units": 0.8907407407407406,
+      "roi_pct": 31.265033851055353,
+      "units": 1.8759020310633212,
       "void": 0,
-      "wins": 2
+      "wins": 4
     },
     {
-      "be_pct": 24.390243902439025,
-      "bets": 1,
+      "be_pct": 27.346637102734665,
+      "bets": 2,
       "category": "Longshot",
       "hit_pct": 0.0,
       "invalid": 0,
-      "losses": 1,
+      "losses": 2,
       "pending": 0,
       "roi_pct": -100.0,
-      "units": -1.0,
+      "units": -2.0,
       "void": 0,
       "wins": 0
     },
@@ -674,17 +1299,17 @@
       "wins": 0
     },
     {
-      "be_pct": 44.10640084924429,
-      "bets": 4,
+      "be_pct": 44.733379722448504,
+      "bets": 8,
       "category": "Overall",
       "hit_pct": 50.0,
       "invalid": 0,
-      "losses": 2,
+      "losses": 4,
       "pending": 0,
-      "roi_pct": -2.7314814814814845,
-      "units": -0.10925925925925939,
+      "roi_pct": -1.5512246117084836,
+      "units": -0.12409796893667868,
       "void": 0,
-      "wins": 2
+      "wins": 4
     }
   ]
 }
