@@ -1,0 +1,1219 @@
+{
+  "date": "2026-12-21",
+  "locked_utc": "2026-12-21T14:21:53Z",
+  "stories": [
+    {
+      "book": "BetMGM",
+      "forms": [
+        [
+          "L5",
+          "4/5",
+          "80.0%",
+          "1.00"
+        ],
+        [
+          "L10",
+          "9/10",
+          "90.0%",
+          "1.50"
+        ],
+        [
+          "L20",
+          "15/20",
+          "75.0%",
+          "1.25"
+        ],
+        [
+          "Season",
+          "22/33",
+          "66.7%",
+          "1.00"
+        ]
+      ],
+      "game": "WSH@TOR",
+      "game_id": 2026020585,
+      "id": "2026-12-21-01",
+      "intro": "Hutson put up 15 points in 10 games. Seven of his nine assists were primary, including five at 5v4. A single point covers both his passing role on the first power play and his own shots at even strength.",
+      "line": 0.5,
+      "log": [
+        [
+          "2026-12-19",
+          "STL",
+          1,
+          "20:43"
+        ],
+        [
+          "2026-12-17",
+          "DET",
+          0,
+          "23:40"
+        ],
+        [
+          "2026-12-15",
+          "DAL",
+          1,
+          "18:31"
+        ],
+        [
+          "2026-12-12",
+          "COL",
+          1,
+          "20:20"
+        ],
+        [
+          "2026-12-10",
+          "SEA",
+          2,
+          "22:06"
+        ],
+        [
+          "2026-12-07",
+          "VAN",
+          2,
+          "16:46"
+        ],
+        [
+          "2026-12-05",
+          "CGY",
+          4,
+          "18:20"
+        ],
+        [
+          "2026-12-03",
+          "EDM",
+          2,
+          "24:03"
+        ],
+        [
+          "2026-12-01",
+          "VAN",
+          1,
+          "19:21"
+        ],
+        [
+          "2026-11-28",
+          "STL",
+          1,
+          "21:44"
+        ],
+        [
+          "2026-11-27",
+          "FLA",
+          2,
+          "16:45"
+        ],
+        [
+          "2026-11-25",
+          "PHI",
+          1,
+          "19:27"
+        ],
+        [
+          "2026-11-21",
+          "BOS",
+          0,
+          "21:43"
+        ],
+        [
+          "2026-11-19",
+          "BUF",
+          0,
+          "18:49"
+        ],
+        [
+          "2026-11-17",
+          "TBL",
+          0,
+          "21:28"
+        ],
+        [
+          "2026-11-14",
+          "NJD",
+          3,
+          "21:29"
+        ],
+        [
+          "2026-11-12",
+          "NJD",
+          1,
+          "20:34"
+        ],
+        [
+          "2026-11-10",
+          "OTT",
+          2,
+          "21:47"
+        ],
+        [
+          "2026-11-07",
+          "FLA",
+          0,
+          "16:19"
+        ],
+        [
+          "2026-11-03",
+          "DAL",
+          1,
+          "22:04"
+        ]
+      ],
+      "market": "Points",
+      "marketnote": "Toronto allowed just 2.29 expected goals per 60 at 5v5 over its last 10. Washington created 3.12. A low-penalty game gives Toronto a chance to keep this at even strength. Anthony Stolarz was projected in net at the morning check.",
+      "matchup": [
+        [
+          "WSH 5v5 xGF",
+          "3.05",
+          "3.04",
+          "2.95",
+          "3.12",
+          "3.01"
+        ],
+        [
+          "TOR 5v5 xGA",
+          "2.42",
+          "2.25",
+          "2.20",
+          "2.29",
+          "2.22"
+        ],
+        [
+          "WSH 5v5 shots for",
+          "27.96",
+          "28.59",
+          "29.49",
+          "27.72",
+          "27.74"
+        ],
+        [
+          "TOR 5v5 shots against",
+          "26.98",
+          "26.28",
+          "25.46",
+          "27.09",
+          "27.18"
+        ],
+        [
+          "WSH PP xGF",
+          "7.01",
+          "7.65",
+          "8.41",
+          "6.82",
+          "6.45"
+        ],
+        [
+          "TOR PK xGA",
+          "8.03",
+          "7.56",
+          "7.28",
+          "7.80",
+          "7.34"
+        ]
+      ],
+      "origin": "Single",
+      "player": "Cole Hutson",
+      "player_id": 8484873,
+      "price": -150,
+      "price_text": "BetMGM -150 requires 60.0% to break even. He has a point in 22 of 33 this season and 11 of 15 on the road. At the other end of the market, -225 needs 69.2%, above his season mark.",
+      "sections": [
+        [
+          "Why one point",
+          "Hutson had a point in nine of his last 10 games and six of the previous 10. Six goals on 25 shots is steep for a defenseman, especially against 3.42 individual expected goals. The passing gives him another way to clear this line if the goals slow down."
+        ],
+        [
+          "Where the chances come from",
+          "Washington generated 1.11 expected goals per game with Hutson on the ice at 5v5 in his last 10. He averaged 16.7 minutes and 4.5 shot attempts there. He also averaged 3.19 minutes at 5v4 and projects on the first unit with Ryan Leonard and Alex Tuch. Toronto gave up a power-play goal in five of 10 games, including three games with at least two."
+        ],
+        [
+          "Power plays and penalty kills",
+          "WSH scored on 8 of 27 power plays in its last 10 games. TOR conceded 8 goals in 30 chances, a 73.3% kill. It gave up at least one in 5 of those 10 games."
+        ]
+      ],
+      "sources": [
+        [
+          "NHL log",
+          "https://api-web.nhle.com/v1/player/8484873/game-log/20262027/2"
+        ],
+        [
+          "MoneyPuck",
+          "https://moneypuck.com/data.htm"
+        ],
+        [
+          "Price",
+          "https://betsharp.com/nhl/player/cole-hutson"
+        ],
+        [
+          "Lines",
+          "https://www.dailyfaceoff.com/teams/washington-capitals/line-combinations"
+        ],
+        [
+          "Goalies",
+          "https://www.dailyfaceoff.com/starting-goalies/2026-12-21"
+        ],
+        [
+          "NHL schedule",
+          "https://api-web.nhle.com/v1/schedule/2026-12-21"
+        ]
+      ],
+      "tag": "Best point pick",
+      "test": "The season check uses all 33 appearances through 2026-12-19 against the same line. The last 10 and the prior 10 are disjoint. These rates describe past games. No historical odds or projected win rate were used.",
+      "trend": [
+        [
+          "Hits",
+          "6/10",
+          "9/10"
+        ],
+        [
+          "5v5 minutes/game",
+          "16.29",
+          "16.70"
+        ],
+        [
+          "5v5 shots/game",
+          "2.20",
+          "2.00"
+        ],
+        [
+          "5v5 individual xG/game",
+          "0.15",
+          "0.26"
+        ],
+        [
+          "5v5 on-ice xGF/game",
+          "0.84",
+          "1.11"
+        ],
+        [
+          "5v4 minutes/game",
+          "2.72",
+          "3.19"
+        ],
+        [
+          "5v4 on-ice xGF/game",
+          "0.45",
+          "0.40"
+        ],
+        [
+          "All attempts/game",
+          "6.00",
+          "5.70"
+        ],
+        [
+          "All primary assists",
+          "4.00",
+          "7.00"
+        ]
+      ]
+    },
+    {
+      "book": "BetMGM",
+      "forms": [
+        [
+          "L5",
+          "4/5",
+          "80.0%",
+          "1.20"
+        ],
+        [
+          "L10",
+          "7/10",
+          "70.0%",
+          "1.20"
+        ],
+        [
+          "L20",
+          "14/20",
+          "70.0%",
+          "1.20"
+        ],
+        [
+          "Season",
+          "21/35",
+          "60.0%",
+          "0.91"
+        ]
+      ],
+      "game": "STL@FLA",
+      "game_id": 2026020586,
+      "id": "2026-12-21-02",
+      "intro": "Thomas had an assist in seven of each of his last two 10-game stretches. He made the primary pass on eight goals in the most recent 10. His line can get there even if St. Louis draws few penalties.",
+      "line": 0.5,
+      "log": [
+        [
+          "2026-12-19",
+          "WSH",
+          1,
+          "19:05"
+        ],
+        [
+          "2026-12-17",
+          "BOS",
+          1,
+          "18:11"
+        ],
+        [
+          "2026-12-13",
+          "TBL",
+          1,
+          "18:46"
+        ],
+        [
+          "2026-12-10",
+          "UTA",
+          0,
+          "4:35"
+        ],
+        [
+          "2026-12-08",
+          "COL",
+          3,
+          "17:18"
+        ],
+        [
+          "2026-12-06",
+          "NSH",
+          2,
+          "23:43"
+        ],
+        [
+          "2026-12-04",
+          "CHI",
+          2,
+          "20:26"
+        ],
+        [
+          "2026-12-02",
+          "PIT",
+          0,
+          "23:44"
+        ],
+        [
+          "2026-11-28",
+          "WSH",
+          0,
+          "19:27"
+        ],
+        [
+          "2026-11-27",
+          "DAL",
+          2,
+          "21:23"
+        ],
+        [
+          "2026-11-25",
+          "NYI",
+          1,
+          "22:52"
+        ],
+        [
+          "2026-11-22",
+          "EDM",
+          1,
+          "20:21"
+        ],
+        [
+          "2026-11-21",
+          "NJD",
+          2,
+          "16:48"
+        ],
+        [
+          "2026-11-19",
+          "PIT",
+          3,
+          "18:07"
+        ],
+        [
+          "2026-11-17",
+          "ANA",
+          2,
+          "16:55"
+        ],
+        [
+          "2026-11-14",
+          "FLA",
+          0,
+          "18:42"
+        ],
+        [
+          "2026-11-12",
+          "UTA",
+          0,
+          "22:01"
+        ],
+        [
+          "2026-11-10",
+          "DET",
+          2,
+          "19:23"
+        ],
+        [
+          "2026-11-07",
+          "NSH",
+          1,
+          "21:54"
+        ],
+        [
+          "2026-11-05",
+          "NJD",
+          0,
+          "20:57"
+        ]
+      ],
+      "market": "Assists",
+      "marketnote": "Jacob Markstrom was projected for Florida. St. Louis created just 5.86 expected goals per 60 at 5v4 against Florida’s recent 6.65 allowed at 4v5. If Markstrom shuts down the first line, there’s limited evidence the power play will make up for it.",
+      "matchup": [
+        [
+          "STL 5v5 xGF",
+          "2.61",
+          "2.63",
+          "2.61",
+          "2.66",
+          "2.86"
+        ],
+        [
+          "FLA 5v5 xGA",
+          "2.42",
+          "2.71",
+          "2.63",
+          "2.79",
+          "2.39"
+        ],
+        [
+          "STL 5v5 shots for",
+          "25.24",
+          "24.74",
+          "24.25",
+          "25.24",
+          "25.19"
+        ],
+        [
+          "FLA 5v5 shots against",
+          "24.35",
+          "26.45",
+          "26.37",
+          "26.52",
+          "26.50"
+        ],
+        [
+          "STL PP xGF",
+          "6.61",
+          "6.77",
+          "7.82",
+          "5.86",
+          "4.73"
+        ],
+        [
+          "FLA PK xGA",
+          "6.75",
+          "7.30",
+          "7.93",
+          "6.65",
+          "5.23"
+        ]
+      ],
+      "origin": "Single",
+      "player": "Robert Thomas",
+      "player_id": 8480023,
+      "price": 105,
+      "price_text": "BetMGM +105 requires 48.8% to break even. The assist landed in 21 of 35 games and 8 of 16 on the road. That road sample barely clears this price. FanDuel’s -115 requires 53.5%.",
+      "sections": [
+        [
+          "How he gets the assist",
+          "Thomas had 12 assists over his last 10 games. Eight came at 5v5, five of those on the primary pass. Only one came at 5v4. Jimmy Snuggerud projects on his line and first power play and has taken 56 shot attempts in 10 games."
+        ],
+        [
+          "Florida has been stopping good looks",
+          "Over the last 10, the Blues generated 2.66 expected goals per 60 at 5v5. Florida conceded chances worth 2.79 per 60 but allowed just 1.82 actual goals. Thomas averaged 13.9 minutes at 5v5, including a game on Dec 10 when he played only 4:35 in total. His last three games were all above 18 minutes overall."
+        ],
+        [
+          "Power plays and penalty kills",
+          "STL scored on 5 of 24 power plays in its last 10 games. FLA conceded 6 goals in 32 chances, a 81.2% kill. It gave up at least one in 6 of those 10 games."
+        ]
+      ],
+      "sources": [
+        [
+          "NHL log",
+          "https://api-web.nhle.com/v1/player/8480023/game-log/20262027/2"
+        ],
+        [
+          "MoneyPuck",
+          "https://moneypuck.com/data.htm"
+        ],
+        [
+          "Price",
+          "https://betsharp.com/nhl/player/robert-thomas"
+        ],
+        [
+          "Lines",
+          "https://www.dailyfaceoff.com/teams/st-louis-blues/line-combinations"
+        ],
+        [
+          "Goalies",
+          "https://www.dailyfaceoff.com/starting-goalies/2026-12-21"
+        ],
+        [
+          "NHL schedule",
+          "https://api-web.nhle.com/v1/schedule/2026-12-21"
+        ]
+      ],
+      "tag": "Best assist price",
+      "test": "The season check uses all 35 appearances through 2026-12-19 against the same line. The last 10 and the prior 10 are disjoint. These rates describe past games. No historical odds or projected win rate were used.",
+      "trend": [
+        [
+          "Hits",
+          "7/10",
+          "7/10"
+        ],
+        [
+          "5v5 minutes/game",
+          "15.29",
+          "13.88"
+        ],
+        [
+          "5v5 shots/game",
+          "1.20",
+          "0.80"
+        ],
+        [
+          "5v5 individual xG/game",
+          "0.20",
+          "0.08"
+        ],
+        [
+          "5v5 on-ice xGF/game",
+          "0.66",
+          "0.55"
+        ],
+        [
+          "5v4 minutes/game",
+          "2.45",
+          "2.61"
+        ],
+        [
+          "5v4 on-ice xGF/game",
+          "0.32",
+          "0.20"
+        ],
+        [
+          "All attempts/game",
+          "3.40",
+          "2.00"
+        ],
+        [
+          "All primary assists",
+          "7.00",
+          "8.00"
+        ]
+      ]
+    },
+    {
+      "book": "BetMGM",
+      "forms": [
+        [
+          "L5",
+          "3/5",
+          "60.0%",
+          "0.60"
+        ],
+        [
+          "L10",
+          "6/10",
+          "60.0%",
+          "0.60"
+        ],
+        [
+          "L20",
+          "10/20",
+          "50.0%",
+          "0.55"
+        ],
+        [
+          "Season",
+          "17/35",
+          "48.6%",
+          "0.54"
+        ]
+      ],
+      "game": "CAR@VGK",
+      "game_id": 2026020589,
+      "id": "2026-12-21-03",
+      "intro": "Aho scored in six of 10 games on 28 official shots, with 5.21 individual expected goals across all situations. Carolina’s best opening is the first power play against a Vegas penalty kill that has allowed a lot of shots.",
+      "line": 0.5,
+      "log": [
+        [
+          "2026-12-18",
+          "COL",
+          1,
+          "22:57"
+        ],
+        [
+          "2026-12-17",
+          "UTA",
+          0,
+          "16:51"
+        ],
+        [
+          "2026-12-15",
+          "CBJ",
+          1,
+          "17:41"
+        ],
+        [
+          "2026-12-13",
+          "BOS",
+          0,
+          "17:04"
+        ],
+        [
+          "2026-12-11",
+          "NYI",
+          1,
+          "20:21"
+        ],
+        [
+          "2026-12-08",
+          "NYR",
+          1,
+          "16:24"
+        ],
+        [
+          "2026-12-05",
+          "TOR",
+          0,
+          "20:43"
+        ],
+        [
+          "2026-12-03",
+          "CBJ",
+          0,
+          "24:24"
+        ],
+        [
+          "2026-11-30",
+          "NYR",
+          1,
+          "19:27"
+        ],
+        [
+          "2026-11-28",
+          "OTT",
+          1,
+          "20:22"
+        ],
+        [
+          "2026-11-25",
+          "TBL",
+          0,
+          "19:21"
+        ],
+        [
+          "2026-11-22",
+          "NYR",
+          0,
+          "17:05"
+        ],
+        [
+          "2026-11-21",
+          "EDM",
+          1,
+          "20:40"
+        ],
+        [
+          "2026-11-19",
+          "MTL",
+          0,
+          "21:08"
+        ],
+        [
+          "2026-11-14",
+          "SEA",
+          0,
+          "18:50"
+        ],
+        [
+          "2026-11-12",
+          "SEA",
+          2,
+          "17:53"
+        ],
+        [
+          "2026-11-07",
+          "CHI",
+          1,
+          "14:54"
+        ],
+        [
+          "2026-11-05",
+          "NYI",
+          0,
+          "22:09"
+        ],
+        [
+          "2026-11-03",
+          "NSH",
+          0,
+          "20:51"
+        ],
+        [
+          "2026-11-01",
+          "WPG",
+          1,
+          "21:16"
+        ]
+      ],
+      "market": "Goal",
+      "marketnote": "Aho has zero power-play points in his last five. Vegas conceded a power-play goal in just four of its last 10 despite those shot totals. Adin Hill was projected. The matchup depends on Carolina getting opportunities.",
+      "matchup": [
+        [
+          "CAR 5v5 xGF",
+          "3.32",
+          "3.41",
+          "3.27",
+          "3.57",
+          "3.10"
+        ],
+        [
+          "VGK 5v5 xGA",
+          "2.24",
+          "2.29",
+          "2.46",
+          "2.11",
+          "2.07"
+        ],
+        [
+          "CAR 5v5 shots for",
+          "32.71",
+          "33.28",
+          "32.36",
+          "34.24",
+          "33.09"
+        ],
+        [
+          "VGK 5v5 shots against",
+          "22.61",
+          "22.14",
+          "22.82",
+          "21.43",
+          "20.91"
+        ],
+        [
+          "CAR PP xGF",
+          "9.40",
+          "10.49",
+          "10.58",
+          "10.42",
+          "7.22"
+        ],
+        [
+          "VGK PK xGA",
+          "7.87",
+          "8.89",
+          "7.64",
+          "10.05",
+          "9.93"
+        ]
+      ],
+      "origin": "Longshot",
+      "player": "Sebastian Aho",
+      "player_id": 8478427,
+      "price": 230,
+      "price_text": "BetMGM +230 requires 30.3% to break even. He scored in 17 of 35 overall and 9 of 18 away. DraftKings’ +180 needs 35.7%. This price lowers that hurdle by 5.4 percentage points.",
+      "sections": [
+        [
+          "What supports the six goals",
+          "Aho averaged 5.9 attempts and 0.52 individual expected goals per game in his last 10. Of those chances, 0.17 xG per game came at 5v5 and 0.19 at 5v4. The remaining chances came in other situations. Four of his goals came at 5v5 on 1.69 xG, so I would expect less finishing there."
+        ],
+        [
+          "Why the power play matters",
+          "Vegas allowed just 21.4 shots and 2.11 xG per 60 at 5v5 over its last 10. At 4v5 it allowed 74.0 shots and 10.05 xG per 60. Carolina generated 10.42 at 5v4. Aho averaged 3.93 minutes there and projects alongside Jackson Blake and Andrei Svechnikov on the first unit."
+        ],
+        [
+          "Power plays and penalty kills",
+          "CAR scored on 8 of 36 power plays in its last 10 games. VGK conceded 6 goals in 30 chances, a 80.0% kill. It gave up at least one in 4 of those 10 games."
+        ]
+      ],
+      "sources": [
+        [
+          "NHL log",
+          "https://api-web.nhle.com/v1/player/8478427/game-log/20262027/2"
+        ],
+        [
+          "MoneyPuck",
+          "https://moneypuck.com/data.htm"
+        ],
+        [
+          "Price",
+          "https://betsharp.com/nhl/player/sebastian-aho"
+        ],
+        [
+          "Lines",
+          "https://www.dailyfaceoff.com/teams/carolina-hurricanes/line-combinations"
+        ],
+        [
+          "Goalies",
+          "https://www.dailyfaceoff.com/starting-goalies/2026-12-21"
+        ],
+        [
+          "NHL schedule",
+          "https://api-web.nhle.com/v1/schedule/2026-12-21"
+        ]
+      ],
+      "tag": "Goal scorer",
+      "test": "The season check uses all 35 appearances through 2026-12-18 against the same line. The last 10 and the prior 10 are disjoint. These rates describe past games. No historical odds or projected win rate were used.",
+      "trend": [
+        [
+          "Hits",
+          "4/10",
+          "6/10"
+        ],
+        [
+          "5v5 minutes/game",
+          "13.84",
+          "12.60"
+        ],
+        [
+          "5v5 shots/game",
+          "1.00",
+          "1.70"
+        ],
+        [
+          "5v5 individual xG/game",
+          "0.20",
+          "0.17"
+        ],
+        [
+          "5v5 on-ice xGF/game",
+          "0.80",
+          "0.67"
+        ],
+        [
+          "5v4 minutes/game",
+          "2.74",
+          "3.93"
+        ],
+        [
+          "5v4 on-ice xGF/game",
+          "0.46",
+          "0.72"
+        ],
+        [
+          "All attempts/game",
+          "5.80",
+          "5.90"
+        ],
+        [
+          "All primary assists",
+          "5.00",
+          "6.00"
+        ]
+      ]
+    },
+    {
+      "book": "BetRivers",
+      "forms": [
+        [
+          "L5",
+          "1/5",
+          "20.0%",
+          "0.20"
+        ],
+        [
+          "L10",
+          "4/10",
+          "40.0%",
+          "0.60"
+        ],
+        [
+          "L20",
+          "8/20",
+          "40.0%",
+          "0.55"
+        ],
+        [
+          "Season",
+          "11/25",
+          "44.0%",
+          "0.56"
+        ]
+      ],
+      "game": "UTA@VAN",
+      "game_id": 2026020588,
+      "id": "2026-12-21-04",
+      "intro": "Vancouver conceded a power-play goal in eight of 10. At +240, I prefer Schmaltz for his direct involvement on Utah’s first unit. He had three goals and three primary assists at 5v4 in his last 10 appearances.",
+      "line": 0.5,
+      "log": [
+        [
+          "2026-12-19",
+          "EDM",
+          0,
+          "18:33"
+        ],
+        [
+          "2026-12-17",
+          "CAR",
+          0,
+          "19:34"
+        ],
+        [
+          "2026-12-15",
+          "NYI",
+          0,
+          "18:52"
+        ],
+        [
+          "2026-12-14",
+          "COL",
+          0,
+          "17:07"
+        ],
+        [
+          "2026-12-12",
+          "CHI",
+          1,
+          "17:00"
+        ],
+        [
+          "2026-12-10",
+          "STL",
+          1,
+          "15:51"
+        ],
+        [
+          "2026-11-11",
+          "VGK",
+          0,
+          "7:19"
+        ],
+        [
+          "2026-11-07",
+          "OTT",
+          0,
+          "15:40"
+        ],
+        [
+          "2026-11-05",
+          "MTL",
+          3,
+          "17:30"
+        ],
+        [
+          "2026-11-03",
+          "TOR",
+          1,
+          "16:53"
+        ],
+        [
+          "2026-11-01",
+          "PHI",
+          2,
+          "18:26"
+        ],
+        [
+          "2026-10-29",
+          "PIT",
+          0,
+          "15:23"
+        ],
+        [
+          "2026-10-27",
+          "MIN",
+          0,
+          "18:27"
+        ],
+        [
+          "2026-10-24",
+          "TBL",
+          0,
+          "14:58"
+        ],
+        [
+          "2026-10-22",
+          "SEA",
+          0,
+          "17:49"
+        ],
+        [
+          "2026-10-19",
+          "PIT",
+          1,
+          "17:41"
+        ],
+        [
+          "2026-10-17",
+          "EDM",
+          0,
+          "17:00"
+        ],
+        [
+          "2026-10-15",
+          "EDM",
+          1,
+          "19:15"
+        ],
+        [
+          "2026-10-13",
+          "TOR",
+          0,
+          "16:53"
+        ],
+        [
+          "2026-10-10",
+          "BUF",
+          1,
+          "19:12"
+        ]
+      ],
+      "market": "PPP",
+      "marketnote": "Utah converted just four of 31 chances in 10 games. Leevi Merilainen was projected for Vancouver. Logan Cooley’s availability could change Utah’s projected unit, and a Utah power-play goal can easily leave Schmaltz without a point.",
+      "matchup": [
+        [
+          "UTA 5v5 xGF",
+          "2.72",
+          "2.55",
+          "2.82",
+          "2.28",
+          "2.33"
+        ],
+        [
+          "VAN 5v5 xGA",
+          "2.95",
+          "2.85",
+          "3.13",
+          "2.57",
+          "2.49"
+        ],
+        [
+          "UTA 5v5 shots for",
+          "25.91",
+          "24.05",
+          "26.74",
+          "21.35",
+          "21.31"
+        ],
+        [
+          "VAN 5v5 shots against",
+          "28.07",
+          "26.36",
+          "28.69",
+          "24.11",
+          "24.17"
+        ],
+        [
+          "UTA PP xGF",
+          "8.61",
+          "7.52",
+          "8.94",
+          "6.42",
+          "5.98"
+        ],
+        [
+          "VAN PK xGA",
+          "10.96",
+          "10.44",
+          "11.82",
+          "8.38",
+          "8.33"
+        ]
+      ],
+      "origin": "Longshot",
+      "player": "Nick Schmaltz",
+      "player_id": 8477951,
+      "price": 240,
+      "price_text": "BetRivers +240 requires 29.4% to break even. He recorded a power-play point in 11 of 25 games this season and 8 of 20 recently. His last five fall short of the price. This is the most matchup-dependent pick.",
+      "sections": [
+        [
+          "Why Schmaltz over Keller",
+          "Both recorded a power-play point in four of their last 10 appearances. At 5v4, Schmaltz generated 0.23 individual expected goals per game and took one shot on net per game, compared with Clayton Keller’s 0.05 xG and 0.4 shots. Keller’s +150 needs 40%. In their last 20 shared games both players hit together eight times, so I’m choosing one."
+        ],
+        [
+          "Check the gap in his game log",
+          "Schmaltz went almost a month between appearances on Nov 11 and Dec 10. Since returning, he has a power-play point in two of six and none in his last four. His 5v4 minutes rose to 4.63 per game in the last five from 3.24 in the previous five, while his on-ice xG fell from 0.82 to 0.52 per game. The extra minutes have generated fewer chances."
+        ],
+        [
+          "What Vancouver gives up",
+          "The Canucks allowed 60.7 shots and 8.38 expected goals per 60 at 4v5 over the last 10. They actually conceded 16.75 goals per 60 in those minutes. Expecting that pace to continue would overstate the matchup. Utah created 6.42 expected goals per 60 at 5v4."
+        ],
+        [
+          "Power plays and penalty kills",
+          "UTA scored on 4 of 31 power plays in its last 10 games. VAN conceded 10 goals in 22 chances, a 54.5% kill. It gave up at least one in 8 of those 10 games."
+        ]
+      ],
+      "sources": [
+        [
+          "NHL log",
+          "https://api-web.nhle.com/v1/player/8477951/game-log/20262027/2"
+        ],
+        [
+          "MoneyPuck",
+          "https://moneypuck.com/data.htm"
+        ],
+        [
+          "Price",
+          "https://betsharp.com/nhl/player/nick-schmaltz"
+        ],
+        [
+          "Lines",
+          "https://www.dailyfaceoff.com/teams/utah-mammoth/line-combinations"
+        ],
+        [
+          "Goalies",
+          "https://www.dailyfaceoff.com/starting-goalies/2026-12-21"
+        ],
+        [
+          "NHL schedule",
+          "https://api-web.nhle.com/v1/schedule/2026-12-21"
+        ]
+      ],
+      "tag": "Power-play price",
+      "test": "The season check uses all 25 appearances through 2026-12-19 against the same line. The last 10 and the prior 10 are disjoint. These rates describe past games. No historical odds or projected win rate were used.",
+      "trend": [
+        [
+          "Hits",
+          "4/10",
+          "4/10"
+        ],
+        [
+          "5v5 minutes/game",
+          "12.66",
+          "11.80"
+        ],
+        [
+          "5v5 shots/game",
+          "1.30",
+          "0.90"
+        ],
+        [
+          "5v5 individual xG/game",
+          "0.11",
+          "0.11"
+        ],
+        [
+          "5v5 on-ice xGF/game",
+          "0.46",
+          "0.50"
+        ],
+        [
+          "5v4 minutes/game",
+          "3.09",
+          "3.94"
+        ],
+        [
+          "5v4 on-ice xGF/game",
+          "0.37",
+          "0.67"
+        ],
+        [
+          "All attempts/game",
+          "3.60",
+          "3.20"
+        ],
+        [
+          "All primary assists",
+          "4.00",
+          "4.00"
+        ]
+      ]
+    }
+  ],
+  "written_utc": "2026-12-21T14:21:53Z"
+}
