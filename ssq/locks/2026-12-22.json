@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-22",
+  "locked_utc": "2026-12-22T14:32:05Z",
+  "schema": 1,
+  "tickets": [
+    {
+      "book": "BetMGM",
+      "category": "Single",
+      "date": "2026-12-22",
+      "id": "2026-12-22-01",
+      "legs": [
+        {
+          "game": "LAK@MIN",
+          "game_id": 2026020598,
+          "line": 0.5,
+          "market": "Assists",
+          "odds_utc": "2026-12-22T14:31:39Z",
+          "player": "Quinn Hughes",
+          "player_id": 8480800,
+          "start_utc": "2026-12-23T01:00:00Z",
+          "team": "MIN"
+        }
+      ],
+      "locked_utc": "2026-12-22T14:32:05Z",
+      "odds": -160,
+      "rationale": "Quinn Hughes had an assist in 17 of 20 games. Six of his last ten assists came outside the power play. His projected spot alongside Brock Faber and his first-unit role give him two ways to reach one assist.",
+      "source": "https://betsharp.com/nhl/player/quinn-hughes"
+    },
+    {
+      "book": "BetMGM",
+      "category": "Single",
+      "date": "2026-12-22",
+      "id": "2026-12-22-02",
+      "legs": [
+        {
+          "game": "SJS@SEA",
+          "game_id": 2026020599,
+          "line": 0.5,
+          "market": "Assists",
+          "odds_utc": "2026-12-22T14:31:39Z",
+          "player": "Macklin Celebrini",
+          "player_id": 8484801,
+          "start_utc": "2026-12-23T02:40:00Z",
+          "team": "SJS"
+        }
+      ],
+      "locked_utc": "2026-12-22T14:32:05Z",
+      "odds": -135,
+      "rationale": "Macklin Celebrini made eight primary assists in his last ten games, twice his count in the previous ten. Nine of his 14 assists came outside the power play. Seattle allowed 32.66 shots per 60 at five-on-five over its last ten.",
+      "source": "https://betsharp.com/nhl/player/macklin-celebrini"
+    },
+    {
+      "book": "FanDuel",
+      "category": "Single",
+      "date": "2026-12-22",
+      "id": "2026-12-22-03",
+      "legs": [
+        {
+          "game": "CGY@DAL",
+          "game_id": 2026020597,
+          "line": 3.5,
+          "market": "SOG",
+          "odds_utc": "2026-12-22T14:31:39Z",
+          "player": "Jason Robertson",
+          "player_id": 8480027,
+          "start_utc": "2026-12-23T01:00:00Z",
+          "team": "DAL"
+        }
+      ],
+      "locked_utc": "2026-12-22T14:32:05Z",
+      "odds": 102,
+      "rationale": "Jason Robertson put 42 shots on goal from 75 attempts in his last ten, up from 31 on 54. Most of the increase came at five-on-five. Calgary allowed 30.59 shots per 60 at that strength over the last ten.",
+      "source": "https://betsharp.com/nhl/player/jason-robertson"
+    },
+    {
+      "book": "BetMGM",
+      "category": "Longshot",
+      "date": "2026-12-22",
+      "id": "2026-12-22-04",
+      "legs": [
+        {
+          "game": "SJS@SEA",
+          "game_id": 2026020599,
+          "line": 0.5,
+          "market": "Goal",
+          "odds_utc": "2026-12-22T14:31:40Z",
+          "player": "Ivar Stenberg",
+          "player_id": 8486103,
+          "start_utc": "2026-12-23T02:40:00Z",
+          "team": "SJS"
+        }
+      ],
+      "locked_utc": "2026-12-22T14:32:05Z",
+      "odds": 200,
+      "rationale": "Ivar Stenberg scored in six of ten. His projected line with Celebrini and Smith also shares the first power play. The scoring chances support a longshot, but his 30% shooting over the last ten makes the streak hard to sustain.",
+      "source": "https://betsharp.com/nhl/player/ivar-stenberg"
+    }
+  ]
+}

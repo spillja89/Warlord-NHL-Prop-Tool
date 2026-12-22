@@ -1,0 +1,304 @@
+{
+  "combos": [
+    {
+      "kind": "Parlay",
+      "note": "Each needs one assist. Robertson is the most power-play dependent of the three over the last ten. His assist is separate from the priced shots ticket. All three legs use BetMGM. No combined quote was available.",
+      "refs": [
+        "hughes",
+        "robA",
+        "mack"
+      ],
+      "title": "Three playmakers in three different games"
+    },
+    {
+      "kind": "SGP",
+      "note": "A goal by either winger with the other two assisting can cover all three legs. In shared games, the three thresholds hit together in 5 of 5, 7 of 10 and 9 of 20. That includes separate scoring plays. A quiet night for the line hurts all three.",
+      "refs": [
+        "mack",
+        "ivarP",
+        "smith"
+      ],
+      "title": "San Jose’s top line"
+    },
+    {
+      "kind": "SGP+",
+      "note": "Hughes and Boldy both had assists in 3 of 5, 6 of 10 and 11 of 20 shared games. They can set up the same goal or separate goals. Stenberg needs a point in Seattle. The hit counts apply only to the Minnesota pair.",
+      "refs": [
+        "hughes",
+        "boldy",
+        "ivarP"
+      ],
+      "title": "Two Minnesota assists and a San Jose point"
+    }
+  ],
+  "date": "2026-12-22",
+  "extra": [
+    "mack",
+    "smith",
+    "robA",
+    "boldy"
+  ],
+  "locked_utc": "2026-12-22T14:32:05Z",
+  "schema": 1,
+  "tickets": [
+    {
+      "book": "BetMGM",
+      "category": "Single",
+      "date": "2026-12-22",
+      "hits": [
+        4,
+        8,
+        17
+      ],
+      "id": "hughes",
+      "legs": [
+        {
+          "game": "LAK@MIN",
+          "game_id": 2026020598,
+          "line": 0.5,
+          "market": "Assists",
+          "odds_utc": "2026-12-22T14:31:39Z",
+          "player": "Quinn Hughes",
+          "player_id": 8480800,
+          "start_utc": "2026-12-23T01:00:00Z",
+          "team": "MIN"
+        }
+      ],
+      "locked_utc": "2026-12-22T14:32:05Z",
+      "odds": -160,
+      "rationale": "Quinn Hughes had an assist in 17 of 20 games. Six of his last ten assists came outside the power play. His projected spot alongside Brock Faber and his first-unit role give him two ways to reach one assist.",
+      "source": "https://betsharp.com/nhl/player/quinn-hughes"
+    },
+    {
+      "book": "BetMGM",
+      "category": "Single",
+      "date": "2026-12-22",
+      "hits": [
+        5,
+        8,
+        15
+      ],
+      "id": "mack",
+      "legs": [
+        {
+          "game": "SJS@SEA",
+          "game_id": 2026020599,
+          "line": 0.5,
+          "market": "Assists",
+          "odds_utc": "2026-12-22T14:31:39Z",
+          "player": "Macklin Celebrini",
+          "player_id": 8484801,
+          "start_utc": "2026-12-23T02:40:00Z",
+          "team": "SJS"
+        }
+      ],
+      "locked_utc": "2026-12-22T14:32:05Z",
+      "odds": -135,
+      "rationale": "Macklin Celebrini made eight primary assists in his last ten games, twice his count in the previous ten. Nine of his 14 assists came outside the power play. Seattle allowed 32.66 shots per 60 at five-on-five over its last ten.",
+      "source": "https://betsharp.com/nhl/player/macklin-celebrini"
+    },
+    {
+      "book": "FanDuel",
+      "category": "Single",
+      "date": "2026-12-22",
+      "hits": [
+        4,
+        7,
+        10
+      ],
+      "id": "robshots",
+      "legs": [
+        {
+          "game": "CGY@DAL",
+          "game_id": 2026020597,
+          "line": 3.5,
+          "market": "SOG",
+          "odds_utc": "2026-12-22T14:31:39Z",
+          "player": "Jason Robertson",
+          "player_id": 8480027,
+          "start_utc": "2026-12-23T01:00:00Z",
+          "team": "DAL"
+        }
+      ],
+      "locked_utc": "2026-12-22T14:32:05Z",
+      "odds": 102,
+      "rationale": "Jason Robertson put 42 shots on goal from 75 attempts in his last ten, up from 31 on 54. Most of the increase came at five-on-five. Calgary allowed 30.59 shots per 60 at that strength over the last ten.",
+      "source": "https://betsharp.com/nhl/player/jason-robertson"
+    },
+    {
+      "book": "BetMGM",
+      "category": "Single",
+      "date": "2026-12-22",
+      "hits": [
+        4,
+        6,
+        10
+      ],
+      "id": "ivarG",
+      "legs": [
+        {
+          "game": "SJS@SEA",
+          "game_id": 2026020599,
+          "line": 0.5,
+          "market": "Goal",
+          "odds_utc": "2026-12-22T14:31:40Z",
+          "player": "Ivar Stenberg",
+          "player_id": 8486103,
+          "start_utc": "2026-12-23T02:40:00Z",
+          "team": "SJS"
+        }
+      ],
+      "locked_utc": "2026-12-22T14:32:05Z",
+      "odds": 200,
+      "rationale": "Ivar Stenberg scored in six of ten. His projected line with Celebrini and Smith also shares the first power play. The scoring chances support a longshot, but his 30% shooting over the last ten makes the streak hard to sustain.",
+      "source": "https://betsharp.com/nhl/player/ivar-stenberg"
+    },
+    {
+      "book": "BetMGM",
+      "category": "Single",
+      "date": "2026-12-22",
+      "hits": [
+        5,
+        10,
+        15
+      ],
+      "id": "ivarP",
+      "legs": [
+        {
+          "game": "SJS@SEA",
+          "game_id": 2026020599,
+          "line": 0.5,
+          "market": "Points",
+          "odds_utc": "2026-12-22T14:31:40Z",
+          "player": "Ivar Stenberg",
+          "player_id": 8486103,
+          "start_utc": "2026-12-23T02:40:00Z",
+          "team": "SJS"
+        }
+      ],
+      "locked_utc": "2026-12-22T14:32:05Z",
+      "odds": -165,
+      "rationale": "Stenberg had a point in all ten recent appearances and five of the ten before that. His eight assists in the recent window give this leg a second route when he gets few shots.",
+      "source": "https://betsharp.com/nhl/player/ivar-stenberg"
+    },
+    {
+      "book": "BetMGM",
+      "category": "Single",
+      "date": "2026-12-22",
+      "hits": [
+        5,
+        8,
+        13
+      ],
+      "id": "smith",
+      "legs": [
+        {
+          "game": "SJS@SEA",
+          "game_id": 2026020599,
+          "line": 0.5,
+          "market": "Points",
+          "odds_utc": "2026-12-22T14:31:40Z",
+          "player": "Will Smith",
+          "player_id": 8484227,
+          "start_utc": "2026-12-23T02:40:00Z",
+          "team": "SJS"
+        }
+      ],
+      "locked_utc": "2026-12-22T14:32:05Z",
+      "odds": -150,
+      "rationale": "Will Smith recorded a point in eight of ten and five of the ten before that. He increased his five-on-five shots from eight to 21 across those stretches and projects on Celebrini’s line and first unit.",
+      "source": "https://betsharp.com/nhl/player/will-smith"
+    },
+    {
+      "book": "BetMGM",
+      "category": "Single",
+      "date": "2026-12-22",
+      "hits": [
+        4,
+        7,
+        12
+      ],
+      "id": "robA",
+      "legs": [
+        {
+          "game": "CGY@DAL",
+          "game_id": 2026020597,
+          "line": 0.5,
+          "market": "Assists",
+          "odds_utc": "2026-12-22T14:31:39Z",
+          "player": "Jason Robertson",
+          "player_id": 8480027,
+          "start_utc": "2026-12-23T01:00:00Z",
+          "team": "DAL"
+        }
+      ],
+      "locked_utc": "2026-12-22T14:32:05Z",
+      "odds": -135,
+      "rationale": "Robertson had nine assists in ten games, including six on the power play. Dallas scored on nine of 28 opportunities. This leg is vulnerable if Calgary keeps Dallas off the power play.",
+      "source": "https://betsharp.com/nhl/player/jason-robertson"
+    },
+    {
+      "book": "BetMGM",
+      "category": "Single",
+      "date": "2026-12-22",
+      "hits": [
+        4,
+        6,
+        12
+      ],
+      "id": "boldy",
+      "legs": [
+        {
+          "game": "LAK@MIN",
+          "game_id": 2026020598,
+          "line": 0.5,
+          "market": "Assists",
+          "odds_utc": "2026-12-22T14:31:40Z",
+          "player": "Matt Boldy",
+          "player_id": 8481557,
+          "start_utc": "2026-12-23T01:00:00Z",
+          "team": "MIN"
+        }
+      ],
+      "locked_utc": "2026-12-22T14:32:05Z",
+      "odds": 100,
+      "rationale": "Matt Boldy had an assist in six games in each of his last two ten-game windows. He projects on Minnesota’s first unit with Hughes and Kaprizov. A shared goal can give both playmakers credit.",
+      "source": "https://betsharp.com/nhl/player/matt-boldy"
+    },
+    {
+      "book": "BetMGM",
+      "category": "Single",
+      "date": "2026-12-22",
+      "hits": [
+        2,
+        5,
+        11
+      ],
+      "id": "mack2",
+      "legs": [
+        {
+          "game": "SJS@SEA",
+          "game_id": 2026020599,
+          "line": 1.5,
+          "market": "Points",
+          "odds_utc": "2026-12-22T14:31:39Z",
+          "player": "Macklin Celebrini",
+          "player_id": 8484801,
+          "start_utc": "2026-12-23T02:40:00Z",
+          "team": "SJS"
+        }
+      ],
+      "locked_utc": "2026-12-22T14:32:05Z",
+      "odds": 130,
+      "rationale": "Celebrini had two or more points in five of ten and six of the prior ten. He has gone seven games without a goal. Two assists are a viable path, but he managed that only four times in ten.",
+      "source": "https://betsharp.com/nhl/player/macklin-celebrini"
+    }
+  ],
+  "top": [
+    "hughes",
+    "robshots",
+    "ivarP",
+    "ivarG",
+    "mack2"
+  ]
+}

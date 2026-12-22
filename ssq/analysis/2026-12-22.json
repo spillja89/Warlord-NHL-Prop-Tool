@@ -1,0 +1,1215 @@
+{
+  "date": "2026-12-22",
+  "locked_utc": "2026-12-22T14:32:05Z",
+  "stories": [
+    {
+      "book": "BetMGM",
+      "forms": [
+        [
+          "L5",
+          "4/5",
+          "80.0%",
+          "1.00"
+        ],
+        [
+          "L10",
+          "8/10",
+          "80.0%",
+          "1.00"
+        ],
+        [
+          "L20",
+          "17/20",
+          "85.0%",
+          "1.05"
+        ],
+        [
+          "Season",
+          "27/32",
+          "84.4%",
+          "1.03"
+        ]
+      ],
+      "game": "LAK@MIN",
+      "game_id": 2026020598,
+      "id": "2026-12-22-01",
+      "intro": "Quinn Hughes had an assist in 17 of 20 games. Six of his last ten assists came outside the power play. His projected spot alongside Brock Faber and his first-unit role give him two ways to reach one assist.",
+      "line": 0.5,
+      "log": [
+        [
+          "2026-12-19",
+          "MTL",
+          2,
+          "30:20"
+        ],
+        [
+          "2026-12-18",
+          "ANA",
+          1,
+          "29:04"
+        ],
+        [
+          "2026-12-15",
+          "TOR",
+          1,
+          "31:51"
+        ],
+        [
+          "2026-12-12",
+          "WPG",
+          1,
+          "27:44"
+        ],
+        [
+          "2026-12-10",
+          "CBJ",
+          0,
+          "30:54"
+        ],
+        [
+          "2026-12-08",
+          "EDM",
+          0,
+          "27:50"
+        ],
+        [
+          "2026-12-05",
+          "PHI",
+          1,
+          "26:54"
+        ],
+        [
+          "2026-12-03",
+          "LAK",
+          1,
+          "28:35"
+        ],
+        [
+          "2026-11-19",
+          "CGY",
+          1,
+          "23:42"
+        ],
+        [
+          "2026-11-17",
+          "NSH",
+          2,
+          "26:30"
+        ],
+        [
+          "2026-11-14",
+          "BOS",
+          1,
+          "25:12"
+        ],
+        [
+          "2026-11-12",
+          "TOR",
+          1,
+          "28:29"
+        ],
+        [
+          "2026-11-10",
+          "MTL",
+          1,
+          "29:28"
+        ],
+        [
+          "2026-11-07",
+          "TBL",
+          1,
+          "29:29"
+        ],
+        [
+          "2026-11-06",
+          "SJS",
+          2,
+          "31:00"
+        ],
+        [
+          "2026-11-03",
+          "PHI",
+          1,
+          "29:47"
+        ],
+        [
+          "2026-11-01",
+          "WSH",
+          0,
+          "29:41"
+        ],
+        [
+          "2026-10-29",
+          "NYI",
+          1,
+          "33:41"
+        ],
+        [
+          "2026-10-27",
+          "UTA",
+          2,
+          "29:54"
+        ],
+        [
+          "2026-10-25",
+          "VAN",
+          1,
+          "26:10"
+        ]
+      ],
+      "market": "Assists",
+      "marketnote": "His time on the power play is down. NHL and MoneyPuck differ on some individual totals in two games. The hit counts use official NHL assists and the ice-time splits use MoneyPuck.",
+      "matchup": [
+        [
+          "MIN 5v5 xGF",
+          "2.57",
+          "2.44",
+          "2.09",
+          "2.76",
+          "3.03"
+        ],
+        [
+          "LAK 5v5 xGA",
+          "2.33",
+          "2.29",
+          "2.19",
+          "2.38",
+          "2.75"
+        ],
+        [
+          "MIN 5v5 shots for",
+          "27.33",
+          "26.93",
+          "24.48",
+          "29.21",
+          "34.94"
+        ],
+        [
+          "LAK 5v5 shots against",
+          "27.08",
+          "27.30",
+          "26.65",
+          "27.92",
+          "28.03"
+        ],
+        [
+          "MIN PP xGF",
+          "8.11",
+          "7.00",
+          "6.40",
+          "7.78",
+          "8.16"
+        ],
+        [
+          "LAK PK xGA",
+          "7.13",
+          "5.77",
+          "4.31",
+          "7.67",
+          "3.76"
+        ]
+      ],
+      "origin": "Single",
+      "player": "Quinn Hughes",
+      "player_id": 8480800,
+      "price": -160,
+      "price_text": "BetMGM -160 requires 61.5% to break even. He recorded an assist in 27 of 32 appearances. That short season sample includes the recent streak, so I give more weight to the consistency across two separate ten-game stretches.",
+      "sections": [
+        [
+          "Why the heavy minutes matter",
+          "Hughes averaged 24.09 minutes at five-on-five over his last ten, up from 22.77 in the previous ten. That extra shift or two matters because his time at five-on-four fell from 5.07 to 3.25 minutes per game. He still cleared the line in eight of ten after nine of the previous ten."
+        ],
+        [
+          "How Los Angeles can limit him",
+          "Minnesota’s five-on-five expected goals per 60 rose from 2.09 to 2.76 between the two windows. The Kings allowed 2.38 in the latest ten. Their penalty kill conceded in only three of ten games. Hughes set up two power-play goals against Montreal, but repeating that opportunity is far from assured. Anton Forsberg was unconfirmed at the morning check."
+        ],
+        [
+          "Power plays and penalty kills",
+          "MIN scored on 6 of 25 power plays in its last 10 games. LAK conceded 4 goals in 25 chances, a 84.0% kill. It gave up at least one in 3 of those 10 games."
+        ]
+      ],
+      "sources": [
+        [
+          "NHL log",
+          "https://api-web.nhle.com/v1/player/8480800/game-log/20262027/2"
+        ],
+        [
+          "MoneyPuck",
+          "https://moneypuck.com/data.htm"
+        ],
+        [
+          "Price",
+          "https://betsharp.com/nhl/player/quinn-hughes"
+        ],
+        [
+          "Lines",
+          "https://www.dailyfaceoff.com/teams/minnesota-wild/line-combinations"
+        ],
+        [
+          "Goalies",
+          "https://www.dailyfaceoff.com/starting-goalies/2026-12-22"
+        ],
+        [
+          "NHL schedule",
+          "https://api-web.nhle.com/v1/schedule/2026-12-22"
+        ]
+      ],
+      "tag": "Two ways to set up a goal",
+      "test": "The season check uses all 32 appearances through 2026-12-19 against the same line. The last 10 and the prior 10 are disjoint. These rates describe past games. No historical odds or projected win rate were used.",
+      "trend": [
+        [
+          "Hits",
+          "9/10",
+          "8/10"
+        ],
+        [
+          "5v5 minutes/game",
+          "22.77",
+          "24.09"
+        ],
+        [
+          "5v5 shots/game",
+          "1.90",
+          "1.70"
+        ],
+        [
+          "5v5 individual xG/game",
+          "0.10",
+          "0.12"
+        ],
+        [
+          "5v5 on-ice xGF/game",
+          "1.13",
+          "1.06"
+        ],
+        [
+          "5v4 minutes/game",
+          "5.07",
+          "3.25"
+        ],
+        [
+          "5v4 on-ice xGF/game",
+          "0.70",
+          "0.43"
+        ],
+        [
+          "All attempts/game",
+          "5.70",
+          "6.30"
+        ],
+        [
+          "All primary assists",
+          "5.00",
+          "6.00"
+        ]
+      ]
+    },
+    {
+      "book": "BetMGM",
+      "forms": [
+        [
+          "L5",
+          "5/5",
+          "100.0%",
+          "1.60"
+        ],
+        [
+          "L10",
+          "8/10",
+          "80.0%",
+          "1.40"
+        ],
+        [
+          "L20",
+          "15/20",
+          "75.0%",
+          "1.15"
+        ],
+        [
+          "Season",
+          "23/37",
+          "62.2%",
+          "1.00"
+        ]
+      ],
+      "game": "SJS@SEA",
+      "game_id": 2026020599,
+      "id": "2026-12-22-02",
+      "intro": "Macklin Celebrini made eight primary assists in his last ten games, twice his count in the previous ten. Nine of his 14 assists came outside the power play. Seattle allowed 32.66 shots per 60 at five-on-five over its last ten.",
+      "line": 0.5,
+      "log": [
+        [
+          "2026-12-19",
+          "VAN",
+          1,
+          "21:33"
+        ],
+        [
+          "2026-12-16",
+          "VGK",
+          1,
+          "22:13"
+        ],
+        [
+          "2026-12-14",
+          "VAN",
+          2,
+          "18:06"
+        ],
+        [
+          "2026-12-11",
+          "LAK",
+          3,
+          "20:37"
+        ],
+        [
+          "2026-12-09",
+          "LAK",
+          1,
+          "17:25"
+        ],
+        [
+          "2026-12-08",
+          "SEA",
+          3,
+          "22:09"
+        ],
+        [
+          "2026-12-06",
+          "PIT",
+          2,
+          "20:16"
+        ],
+        [
+          "2026-12-04",
+          "NYI",
+          0,
+          "23:12"
+        ],
+        [
+          "2026-12-03",
+          "NYR",
+          1,
+          "20:07"
+        ],
+        [
+          "2026-12-01",
+          "NJD",
+          0,
+          "23:52"
+        ],
+        [
+          "2026-11-28",
+          "COL",
+          1,
+          "20:30"
+        ],
+        [
+          "2026-11-27",
+          "VGK",
+          1,
+          "20:21"
+        ],
+        [
+          "2026-11-25",
+          "ANA",
+          0,
+          "19:08"
+        ],
+        [
+          "2026-11-23",
+          "MIN",
+          2,
+          "22:28"
+        ],
+        [
+          "2026-11-21",
+          "SEA",
+          1,
+          "19:29"
+        ],
+        [
+          "2026-11-17",
+          "CGY",
+          0,
+          "23:10"
+        ],
+        [
+          "2026-11-15",
+          "NSH",
+          2,
+          "19:28"
+        ],
+        [
+          "2026-11-14",
+          "UTA",
+          1,
+          "21:57"
+        ],
+        [
+          "2026-11-11",
+          "PIT",
+          1,
+          "25:14"
+        ],
+        [
+          "2026-11-09",
+          "NYI",
+          0,
+          "25:40"
+        ]
+      ],
+      "market": "Assists",
+      "marketnote": "Stenberg and Smith still need to finish. This pick overlaps the Stenberg longshot and the Sharks combo.",
+      "matchup": [
+        [
+          "SJS 5v5 xGF",
+          "2.33",
+          "2.41",
+          "2.39",
+          "2.42",
+          "2.13"
+        ],
+        [
+          "SEA 5v5 xGA",
+          "2.82",
+          "2.87",
+          "2.77",
+          "2.96",
+          "2.78"
+        ],
+        [
+          "SJS 5v5 shots for",
+          "25.78",
+          "26.69",
+          "26.33",
+          "27.03",
+          "25.00"
+        ],
+        [
+          "SEA 5v5 shots against",
+          "29.26",
+          "29.66",
+          "26.32",
+          "32.66",
+          "31.83"
+        ],
+        [
+          "SJS PP xGF",
+          "6.30",
+          "6.69",
+          "6.36",
+          "7.24",
+          "8.37"
+        ],
+        [
+          "SEA PK xGA",
+          "8.43",
+          "8.24",
+          "9.23",
+          "7.12",
+          "8.85"
+        ]
+      ],
+      "origin": "Single",
+      "player": "Macklin Celebrini",
+      "player_id": 8484801,
+      "price": -135,
+      "price_text": "BetMGM -135 requires 57.4% to break even. The full season was 23 of 37, much closer to the price than the five-game streak suggests. His primary assists and the opportunities his line is creating are why I prefer the assist to two points.",
+      "sections": [
+        [
+          "What changed on his line",
+          "San Jose projects Ivar Stenberg and Will Smith alongside Celebrini at even strength and on the first power play. Celebrini’s five-on-five on-ice expected goals rose from 0.75 to 0.95 per game while his ice time barely changed. He had three assists in the Dec 8 meeting with Seattle. That game counts once in his eight hits."
+        ],
+        [
+          "Where Seattle can slow the line",
+          "Seattle’s five-on-five shots allowed rose from 26.32 to 32.66 per 60 between the two ten-game windows. San Jose generated 27.03 shots per 60 in the latest stretch, so the matchup depends on whether the Sharks can sustain possession. Seattle allowed power-play goals in only four of ten. Philipp Grubauer was unconfirmed."
+        ],
+        [
+          "Power plays and penalty kills",
+          "SJS scored on 9 of 27 power plays in its last 10 games. SEA conceded 5 goals in 26 chances, a 80.8% kill. It gave up at least one in 4 of those 10 games."
+        ]
+      ],
+      "sources": [
+        [
+          "NHL log",
+          "https://api-web.nhle.com/v1/player/8484801/game-log/20262027/2"
+        ],
+        [
+          "MoneyPuck",
+          "https://moneypuck.com/data.htm"
+        ],
+        [
+          "Price",
+          "https://betsharp.com/nhl/player/macklin-celebrini"
+        ],
+        [
+          "Lines",
+          "https://www.dailyfaceoff.com/teams/san-jose-sharks/line-combinations"
+        ],
+        [
+          "Goalies",
+          "https://www.dailyfaceoff.com/starting-goalies/2026-12-22"
+        ],
+        [
+          "NHL schedule",
+          "https://api-web.nhle.com/v1/schedule/2026-12-22"
+        ]
+      ],
+      "tag": "A stronger passing role at even strength",
+      "test": "The season check uses all 37 appearances through 2026-12-19 against the same line. The last 10 and the prior 10 are disjoint. These rates describe past games. No historical odds or projected win rate were used.",
+      "trend": [
+        [
+          "Hits",
+          "7/10",
+          "8/10"
+        ],
+        [
+          "5v5 minutes/game",
+          "16.13",
+          "16.48"
+        ],
+        [
+          "5v5 shots/game",
+          "2.10",
+          "2.10"
+        ],
+        [
+          "5v5 individual xG/game",
+          "0.26",
+          "0.29"
+        ],
+        [
+          "5v5 on-ice xGF/game",
+          "0.75",
+          "0.95"
+        ],
+        [
+          "5v4 minutes/game",
+          "3.93",
+          "2.42"
+        ],
+        [
+          "5v4 on-ice xGF/game",
+          "0.38",
+          "0.29"
+        ],
+        [
+          "All attempts/game",
+          "6.30",
+          "6.60"
+        ],
+        [
+          "All primary assists",
+          "4.00",
+          "8.00"
+        ]
+      ]
+    },
+    {
+      "book": "FanDuel",
+      "forms": [
+        [
+          "L5",
+          "4/5",
+          "80.0%",
+          "4.60"
+        ],
+        [
+          "L10",
+          "7/10",
+          "70.0%",
+          "4.20"
+        ],
+        [
+          "L20",
+          "10/20",
+          "50.0%",
+          "3.65"
+        ],
+        [
+          "Season",
+          "16/35",
+          "45.7%",
+          "3.49"
+        ]
+      ],
+      "game": "CGY@DAL",
+      "game_id": 2026020597,
+      "id": "2026-12-22-03",
+      "intro": "Jason Robertson put 42 shots on goal from 75 attempts in his last ten, up from 31 on 54. Most of the increase came at five-on-five. Calgary allowed 30.59 shots per 60 at that strength over the last ten.",
+      "line": 3.5,
+      "log": [
+        [
+          "2026-12-20",
+          "WPG",
+          6,
+          "18:45"
+        ],
+        [
+          "2026-12-19",
+          "WPG",
+          5,
+          "21:58"
+        ],
+        [
+          "2026-12-17",
+          "EDM",
+          3,
+          "18:26"
+        ],
+        [
+          "2026-12-15",
+          "WSH",
+          5,
+          "18:28"
+        ],
+        [
+          "2026-12-12",
+          "STL",
+          4,
+          "19:13"
+        ],
+        [
+          "2026-12-09",
+          "TOR",
+          2,
+          "17:46"
+        ],
+        [
+          "2026-12-05",
+          "VAN",
+          3,
+          "18:34"
+        ],
+        [
+          "2026-12-03",
+          "SEA",
+          5,
+          "20:23"
+        ],
+        [
+          "2026-12-01",
+          "SEA",
+          4,
+          "18:06"
+        ],
+        [
+          "2026-11-28",
+          "UTA",
+          5,
+          "19:31"
+        ],
+        [
+          "2026-11-27",
+          "STL",
+          6,
+          "21:39"
+        ],
+        [
+          "2026-11-25",
+          "NSH",
+          1,
+          "22:13"
+        ],
+        [
+          "2026-11-22",
+          "PIT",
+          1,
+          "21:32"
+        ],
+        [
+          "2026-11-19",
+          "VGK",
+          4,
+          "22:25"
+        ],
+        [
+          "2026-11-17",
+          "VGK",
+          3,
+          "23:43"
+        ],
+        [
+          "2026-11-15",
+          "FLA",
+          3,
+          "18:02"
+        ],
+        [
+          "2026-11-14",
+          "BUF",
+          5,
+          "18:37"
+        ],
+        [
+          "2026-11-12",
+          "WPG",
+          2,
+          "16:44"
+        ],
+        [
+          "2026-11-07",
+          "SJS",
+          3,
+          "17:40"
+        ],
+        [
+          "2026-11-05",
+          "CBJ",
+          3,
+          "20:30"
+        ]
+      ],
+      "market": "SOG",
+      "marketnote": "He cleared in 16 of 35 for the season. If attempts return to their previous level, the season record falls short of this price.",
+      "matchup": [
+        [
+          "DAL 5v5 xGF",
+          "2.37",
+          "2.46",
+          "2.25",
+          "2.66",
+          "2.66"
+        ],
+        [
+          "CGY 5v5 xGA",
+          "2.93",
+          "3.13",
+          "2.89",
+          "3.37",
+          "3.50"
+        ],
+        [
+          "DAL 5v5 shots for",
+          "24.45",
+          "25.76",
+          "23.91",
+          "27.59",
+          "28.12"
+        ],
+        [
+          "CGY 5v5 shots against",
+          "28.75",
+          "29.11",
+          "27.62",
+          "30.59",
+          "32.64"
+        ],
+        [
+          "DAL PP xGF",
+          "10.57",
+          "10.61",
+          "9.41",
+          "11.88",
+          "13.65"
+        ],
+        [
+          "CGY PK xGA",
+          "7.78",
+          "7.95",
+          "6.55",
+          "9.40",
+          "9.73"
+        ]
+      ],
+      "origin": "Single",
+      "player": "Jason Robertson",
+      "player_id": 8480027,
+      "price": 102,
+      "price_text": "FanDuel +102 requires 49.5% to break even. The same four shots paid less at BetMGM at the morning check. Robertson cleared in seven of ten but only three of the previous ten. This is the most dependent of the singles on the recent change in volume.",
+      "sections": [
+        [
+          "The case for four shots",
+          "Robertson’s five-on-five attempts rose from 34 to 51 and his shots on target went from 20 to 30. He did that in about a minute less at five-on-five per game. He projects alongside Roope Hintz and Arttu Hyry and on Dallas’s first power play."
+        ],
+        [
+          "Why Calgary matters",
+          "The Flames’ five-on-five expected goals allowed rose from 2.89 to 3.37 per 60 across consecutive ten-game windows. Dallas generated 68.17 shots per 60 while up a skater in the latest ten. That rate depends on drawing penalties. Dustin Wolf was unconfirmed, and the shot line can clear even if the goalie stops all four."
+        ],
+        [
+          "Power plays and penalty kills",
+          "DAL scored on 9 of 28 power plays in its last 10 games. CGY conceded 4 goals in 28 chances, a 85.7% kill. It gave up at least one in 3 of those 10 games."
+        ]
+      ],
+      "sources": [
+        [
+          "NHL log",
+          "https://api-web.nhle.com/v1/player/8480027/game-log/20262027/2"
+        ],
+        [
+          "MoneyPuck",
+          "https://moneypuck.com/data.htm"
+        ],
+        [
+          "Price",
+          "https://betsharp.com/nhl/player/jason-robertson"
+        ],
+        [
+          "Lines",
+          "https://www.dailyfaceoff.com/teams/dallas-stars/line-combinations"
+        ],
+        [
+          "Goalies",
+          "https://www.dailyfaceoff.com/starting-goalies/2026-12-22"
+        ],
+        [
+          "NHL schedule",
+          "https://api-web.nhle.com/v1/schedule/2026-12-22"
+        ]
+      ],
+      "tag": "More attempts against a defense giving up more shots",
+      "test": "The season check uses all 35 appearances through 2026-12-20 against the same line. The last 10 and the prior 10 are disjoint. These rates describe past games. No historical odds or projected win rate were used.",
+      "trend": [
+        [
+          "Hits",
+          "3/10",
+          "7/10"
+        ],
+        [
+          "5v5 minutes/game",
+          "15.43",
+          "14.51"
+        ],
+        [
+          "5v5 shots/game",
+          "2.00",
+          "3.00"
+        ],
+        [
+          "5v5 individual xG/game",
+          "0.17",
+          "0.36"
+        ],
+        [
+          "5v5 on-ice xGF/game",
+          "0.64",
+          "0.80"
+        ],
+        [
+          "5v4 minutes/game",
+          "3.47",
+          "3.36"
+        ],
+        [
+          "5v4 on-ice xGF/game",
+          "0.53",
+          "0.76"
+        ],
+        [
+          "All attempts/game",
+          "5.40",
+          "7.50"
+        ],
+        [
+          "All primary assists",
+          "4.00",
+          "5.00"
+        ]
+      ]
+    },
+    {
+      "book": "BetMGM",
+      "forms": [
+        [
+          "L5",
+          "4/5",
+          "80.0%",
+          "0.80"
+        ],
+        [
+          "L10",
+          "6/10",
+          "60.0%",
+          "0.60"
+        ],
+        [
+          "L20",
+          "10/20",
+          "50.0%",
+          "0.50"
+        ],
+        [
+          "Season",
+          "15/39",
+          "38.5%",
+          "0.38"
+        ]
+      ],
+      "game": "SJS@SEA",
+      "game_id": 2026020599,
+      "id": "2026-12-22-04",
+      "intro": "Ivar Stenberg scored in six of ten. His projected line with Celebrini and Smith also shares the first power play. The scoring chances support a longshot, but his 30% shooting over the last ten makes the streak hard to sustain.",
+      "line": 0.5,
+      "log": [
+        [
+          "2026-12-19",
+          "VAN",
+          1,
+          "17:44"
+        ],
+        [
+          "2026-12-16",
+          "VGK",
+          0,
+          "20:08"
+        ],
+        [
+          "2026-12-14",
+          "VAN",
+          1,
+          "17:06"
+        ],
+        [
+          "2026-12-11",
+          "LAK",
+          1,
+          "18:07"
+        ],
+        [
+          "2026-12-09",
+          "LAK",
+          1,
+          "17:49"
+        ],
+        [
+          "2026-12-08",
+          "SEA",
+          1,
+          "17:04"
+        ],
+        [
+          "2026-12-06",
+          "PIT",
+          1,
+          "18:43"
+        ],
+        [
+          "2026-12-04",
+          "NYI",
+          0,
+          "15:26"
+        ],
+        [
+          "2026-12-03",
+          "NYR",
+          0,
+          "16:41"
+        ],
+        [
+          "2026-12-01",
+          "NJD",
+          0,
+          "19:44"
+        ],
+        [
+          "2026-11-28",
+          "COL",
+          1,
+          "17:37"
+        ],
+        [
+          "2026-11-27",
+          "VGK",
+          0,
+          "18:51"
+        ],
+        [
+          "2026-11-25",
+          "ANA",
+          0,
+          "15:38"
+        ],
+        [
+          "2026-11-23",
+          "MIN",
+          0,
+          "16:49"
+        ],
+        [
+          "2026-11-21",
+          "SEA",
+          1,
+          "16:36"
+        ],
+        [
+          "2026-11-17",
+          "CGY",
+          0,
+          "19:47"
+        ],
+        [
+          "2026-11-15",
+          "NSH",
+          1,
+          "19:22"
+        ],
+        [
+          "2026-11-14",
+          "UTA",
+          0,
+          "21:56"
+        ],
+        [
+          "2026-11-11",
+          "PIT",
+          0,
+          "22:43"
+        ],
+        [
+          "2026-11-09",
+          "NYI",
+          1,
+          "15:54"
+        ]
+      ],
+      "market": "Goal",
+      "marketnote": "Stenberg took only 20 shots in ten games. His attempts dropped from 38 to 28, and Grubauer was unconfirmed. A cold night for this line can cost multiple tickets.",
+      "matchup": [
+        [
+          "SJS 5v5 xGF",
+          "2.33",
+          "2.41",
+          "2.39",
+          "2.42",
+          "2.13"
+        ],
+        [
+          "SEA 5v5 xGA",
+          "2.82",
+          "2.87",
+          "2.77",
+          "2.96",
+          "2.78"
+        ],
+        [
+          "SJS 5v5 shots for",
+          "25.78",
+          "26.69",
+          "26.33",
+          "27.03",
+          "25.00"
+        ],
+        [
+          "SEA 5v5 shots against",
+          "29.26",
+          "29.66",
+          "26.32",
+          "32.66",
+          "31.83"
+        ],
+        [
+          "SJS PP xGF",
+          "6.30",
+          "6.69",
+          "6.36",
+          "7.24",
+          "8.37"
+        ],
+        [
+          "SEA PK xGA",
+          "8.43",
+          "8.24",
+          "9.23",
+          "7.12",
+          "8.85"
+        ]
+      ],
+      "origin": "Longshot",
+      "player": "Ivar Stenberg",
+      "player_id": 8486103,
+      "price": 200,
+      "price_text": "BetMGM +200 requires 33.3% to break even. Stenberg scored in 15 of 39 this season. He scored six goals on 3.47 individual expected goals in his latest ten. His role earns the longshot spot, with less confidence than the assist.",
+      "sections": [
+        [
+          "Where the chances come from",
+          "Stenberg averaged 14.89 minutes at five-on-five, up from 13.50. His on-ice expected goals per game at that strength rose from 0.61 to 0.80. He scored in four of five but had only one shot in the most recent game and none the game before."
+        ],
+        [
+          "What has to go right",
+          "Seattle allowed 2.96 expected goals per 60 at five-on-five over ten. San Jose created 2.42. A Celebrini pass to Stenberg can cover both of their tickets on the same play. In their last 20 shared games a Celebrini assist and a Stenberg goal both happened nine times, including six of the last ten. Those counts include separate scoring plays."
+        ],
+        [
+          "Power plays and penalty kills",
+          "SJS scored on 9 of 27 power plays in its last 10 games. SEA conceded 5 goals in 26 chances, a 80.8% kill. It gave up at least one in 4 of those 10 games."
+        ]
+      ],
+      "sources": [
+        [
+          "NHL log",
+          "https://api-web.nhle.com/v1/player/8486103/game-log/20262027/2"
+        ],
+        [
+          "MoneyPuck",
+          "https://moneypuck.com/data.htm"
+        ],
+        [
+          "Price",
+          "https://betsharp.com/nhl/player/ivar-stenberg"
+        ],
+        [
+          "Lines",
+          "https://www.dailyfaceoff.com/teams/san-jose-sharks/line-combinations"
+        ],
+        [
+          "Goalies",
+          "https://www.dailyfaceoff.com/starting-goalies/2026-12-22"
+        ],
+        [
+          "NHL schedule",
+          "https://api-web.nhle.com/v1/schedule/2026-12-22"
+        ]
+      ],
+      "tag": "A finishing bet with a thin shot floor",
+      "test": "The season check uses all 39 appearances through 2026-12-19 against the same line. The last 10 and the prior 10 are disjoint. These rates describe past games. No historical odds or projected win rate were used.",
+      "trend": [
+        [
+          "Hits",
+          "4/10",
+          "6/10"
+        ],
+        [
+          "5v5 minutes/game",
+          "13.50",
+          "14.89"
+        ],
+        [
+          "5v5 shots/game",
+          "1.20",
+          "1.50"
+        ],
+        [
+          "5v5 individual xG/game",
+          "0.18",
+          "0.18"
+        ],
+        [
+          "5v5 on-ice xGF/game",
+          "0.61",
+          "0.80"
+        ],
+        [
+          "5v4 minutes/game",
+          "3.73",
+          "1.95"
+        ],
+        [
+          "5v4 on-ice xGF/game",
+          "0.33",
+          "0.25"
+        ],
+        [
+          "All attempts/game",
+          "3.80",
+          "2.80"
+        ],
+        [
+          "All primary assists",
+          "3.00",
+          "6.00"
+        ]
+      ]
+    }
+  ],
+  "written_utc": "2026-12-22T14:32:05Z"
+}
