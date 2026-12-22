@@ -919,6 +919,495 @@
         "roboShots": "WIN"
       },
       "published_utc": "2026-12-20T12:10:31-06:00"
+    },
+    "2026-12-21": {
+      "games": {
+        "2026020585": [
+          {
+            "Actual_Assists": 0,
+            "Actual_Goal": 0,
+            "Actual_PPP": 0,
+            "Actual_Points": 0,
+            "Actual_SOG": 5,
+            "Date": "2026-12-21",
+            "Game_ID": 2026020585,
+            "Grade_Status": "FINAL",
+            "Player_ID": 8484873,
+            "Resolved_Game_ID": 2026020585,
+            "Resolved_Player_ID": 8484873,
+            "StartTimeUTC": "2026-12-21T19:00:00+00:00"
+          }
+        ],
+        "2026020586": [
+          {
+            "Actual_Assists": 1,
+            "Actual_Goal": 1,
+            "Actual_PPP": 2,
+            "Actual_Points": 2,
+            "Actual_SOG": 2,
+            "Date": "2026-12-21",
+            "Game_ID": 2026020586,
+            "Grade_Status": "FINAL",
+            "Player_ID": 8480023,
+            "Resolved_Game_ID": 2026020586,
+            "Resolved_Player_ID": 8480023,
+            "StartTimeUTC": "2026-12-22T00:00:00+00:00"
+          },
+          {
+            "Actual_Assists": 2,
+            "Actual_Goal": 1,
+            "Actual_PPP": 3,
+            "Actual_Points": 3,
+            "Actual_SOG": 7,
+            "Date": "2026-12-21",
+            "Game_ID": 2026020586,
+            "Grade_Status": "FINAL",
+            "Player_ID": 8483516,
+            "Resolved_Game_ID": 2026020586,
+            "Resolved_Player_ID": 8483516,
+            "StartTimeUTC": "2026-12-22T00:00:00+00:00"
+          },
+          {
+            "Actual_Assists": 1,
+            "Actual_Goal": 0,
+            "Actual_PPP": 1,
+            "Actual_Points": 1,
+            "Actual_SOG": 3,
+            "Date": "2026-12-21",
+            "Game_ID": 2026020586,
+            "Grade_Status": "FINAL",
+            "Player_ID": 8477495,
+            "Resolved_Game_ID": 2026020586,
+            "Resolved_Player_ID": 8477495,
+            "StartTimeUTC": "2026-12-22T00:00:00+00:00"
+          }
+        ],
+        "2026020588": [
+          {
+            "Actual_Assists": 0,
+            "Actual_Goal": 0,
+            "Actual_PPP": 0,
+            "Actual_Points": 0,
+            "Actual_SOG": 1,
+            "Date": "2026-12-21",
+            "Game_ID": 2026020588,
+            "Grade_Status": "FINAL",
+            "Player_ID": 8477951,
+            "Resolved_Game_ID": 2026020588,
+            "Resolved_Player_ID": 8477951,
+            "StartTimeUTC": "2026-12-22T02:00:00+00:00"
+          },
+          {
+            "Actual_Assists": 0,
+            "Actual_Goal": 0,
+            "Actual_PPP": 0,
+            "Actual_Points": 0,
+            "Actual_SOG": 2,
+            "Date": "2026-12-21",
+            "Game_ID": 2026020588,
+            "Grade_Status": "FINAL",
+            "Player_ID": 8479410,
+            "Resolved_Game_ID": 2026020588,
+            "Resolved_Player_ID": 8479410,
+            "StartTimeUTC": "2026-12-22T02:00:00+00:00"
+          }
+        ],
+        "2026020589": [
+          {
+            "Actual_Assists": 1,
+            "Actual_Goal": 0,
+            "Actual_PPP": 1,
+            "Actual_Points": 1,
+            "Actual_SOG": 6,
+            "Date": "2026-12-21",
+            "Game_ID": 2026020589,
+            "Grade_Status": "FINAL",
+            "Player_ID": 8478427,
+            "Resolved_Game_ID": 2026020589,
+            "Resolved_Player_ID": 8478427,
+            "StartTimeUTC": "2026-12-22T03:00:00+00:00"
+          },
+          {
+            "Actual_Assists": 1,
+            "Actual_Goal": 0,
+            "Actual_PPP": 0,
+            "Actual_Points": 1,
+            "Actual_SOG": 2,
+            "Date": "2026-12-21",
+            "Game_ID": 2026020589,
+            "Grade_Status": "FINAL",
+            "Player_ID": 8478403,
+            "Resolved_Game_ID": 2026020589,
+            "Resolved_Player_ID": 8478403,
+            "StartTimeUTC": "2026-12-22T03:00:00+00:00"
+          },
+          {
+            "Actual_Assists": 1,
+            "Actual_Goal": 0,
+            "Actual_PPP": 1,
+            "Actual_Points": 1,
+            "Actual_SOG": 0,
+            "Date": "2026-12-21",
+            "Game_ID": 2026020589,
+            "Grade_Status": "FINAL",
+            "Player_ID": 8482809,
+            "Resolved_Game_ID": 2026020589,
+            "Resolved_Player_ID": 8482809,
+            "StartTimeUTC": "2026-12-22T03:00:00+00:00"
+          }
+        ]
+      },
+      "lock": {
+        "combos": [
+          {
+            "kind": "Parlay",
+            "note": "Hutson and Blake can score or assist. Thomas needs a teammate to finish his pass. All three have cleared their lines in at least 14 of 20 appearances. Hutson plays first at 1 PM Central. This ticket shares Thomas with the SGP and Blake with the SGP+.",
+            "refs": [
+              "cole",
+              "thomas",
+              "blake"
+            ],
+            "title": "Three games, three playmakers"
+          },
+          {
+            "kind": "SGP",
+            "note": "Thomas assisted and Snuggerud scored in the same game in 2 of 5, 5 of 10 and 10 of 20 games they both played. Their shared games differ from their individual logs. One goal could cover both legs, though those counts include separate scoring plays too. Jones needs a Florida goal he helps produce. The counts cover only the Blues pair.",
+            "refs": [
+              "thomas",
+              "snug",
+              "jones"
+            ],
+            "title": "Thomas to Snuggerud and a Florida response"
+          },
+          {
+            "kind": "SGP+",
+            "note": "Aho and Blake both posted a point in 3 of 5, 7 of 10 and 15 of 20 shared games. One power-play goal could cover both. Aho only needs a point on this ticket. Sergachev adds two shots in a separate game. These counts cover only the Carolina pair. No combined price or boost was verified.",
+            "refs": [
+              "ahoPt",
+              "blake",
+              "serg"
+            ],
+            "title": "Carolina’s first unit and two Utah shots"
+          }
+        ],
+        "date": "2026-12-21",
+        "extra": [
+          "blake",
+          "snug",
+          "jones",
+          "ahoPt",
+          "serg"
+        ],
+        "locked_utc": "2026-12-21T14:21:53Z",
+        "schema": 1,
+        "tickets": [
+          {
+            "book": "BetMGM",
+            "category": "Single",
+            "date": "2026-12-21",
+            "hits": [
+              4,
+              9,
+              15
+            ],
+            "id": "cole",
+            "legs": [
+              {
+                "game": "WSH@TOR",
+                "game_id": 2026020585,
+                "line": 0.5,
+                "market": "Points",
+                "odds_utc": "2026-12-21T14:20:58Z",
+                "player": "Cole Hutson",
+                "player_id": 8484873,
+                "start_utc": "2026-12-21T19:00:00Z",
+                "team": "WSH"
+              }
+            ],
+            "locked_utc": "2026-12-21T14:21:53Z",
+            "odds": -150,
+            "rationale": "Hutson put up 15 points in 10 games. Seven of his nine assists were primary, including five at 5v4. A single point covers both his passing role on the first power play and his own shots at even strength.",
+            "source": "https://betsharp.com/nhl/player/cole-hutson"
+          },
+          {
+            "book": "BetMGM",
+            "category": "Single",
+            "date": "2026-12-21",
+            "hits": [
+              4,
+              7,
+              14
+            ],
+            "id": "thomas",
+            "legs": [
+              {
+                "game": "STL@FLA",
+                "game_id": 2026020586,
+                "line": 0.5,
+                "market": "Assists",
+                "odds_utc": "2026-12-21T14:20:58Z",
+                "player": "Robert Thomas",
+                "player_id": 8480023,
+                "start_utc": "2026-12-22T00:00:00Z",
+                "team": "STL"
+              }
+            ],
+            "locked_utc": "2026-12-21T14:21:53Z",
+            "odds": 105,
+            "rationale": "Thomas had an assist in seven of each of his last two 10-game stretches. He made the primary pass on eight goals in the most recent 10. His line can get there even if St. Louis draws few penalties.",
+            "source": "https://betsharp.com/nhl/player/robert-thomas"
+          },
+          {
+            "book": "BetMGM",
+            "category": "Single",
+            "date": "2026-12-21",
+            "hits": [
+              3,
+              6,
+              10
+            ],
+            "id": "aho",
+            "legs": [
+              {
+                "game": "CAR@VGK",
+                "game_id": 2026020589,
+                "line": 0.5,
+                "market": "Goal",
+                "odds_utc": "2026-12-21T14:20:58Z",
+                "player": "Sebastian Aho",
+                "player_id": 8478427,
+                "start_utc": "2026-12-22T03:00:00Z",
+                "team": "CAR"
+              }
+            ],
+            "locked_utc": "2026-12-21T14:21:53Z",
+            "odds": 230,
+            "rationale": "Aho scored in six of 10 games on 28 official shots, with 5.21 individual expected goals across all situations. Carolina’s best opening is the first power play against a Vegas penalty kill that has allowed a lot of shots.",
+            "source": "https://betsharp.com/nhl/player/sebastian-aho"
+          },
+          {
+            "book": "BetRivers",
+            "category": "Single",
+            "date": "2026-12-21",
+            "hits": [
+              1,
+              4,
+              8
+            ],
+            "id": "nick",
+            "legs": [
+              {
+                "game": "UTA@VAN",
+                "game_id": 2026020588,
+                "line": 0.5,
+                "market": "PPP",
+                "odds_utc": "2026-12-21T14:20:58Z",
+                "player": "Nick Schmaltz",
+                "player_id": 8477951,
+                "start_utc": "2026-12-22T02:00:00Z",
+                "team": "UTA"
+              }
+            ],
+            "locked_utc": "2026-12-21T14:21:53Z",
+            "odds": 240,
+            "rationale": "Vancouver conceded a power-play goal in eight of 10. At +240, I prefer Schmaltz for his direct involvement on Utah’s first unit. He had three goals and three primary assists at 5v4 in his last 10 appearances.",
+            "source": "https://betsharp.com/nhl/player/nick-schmaltz"
+          },
+          {
+            "book": "FanDuel",
+            "category": "Single",
+            "date": "2026-12-21",
+            "hits": [
+              4,
+              8,
+              14
+            ],
+            "id": "eichel",
+            "legs": [
+              {
+                "game": "CAR@VGK",
+                "game_id": 2026020589,
+                "line": 2.5,
+                "market": "SOG",
+                "odds_utc": "2026-12-21T14:20:59Z",
+                "player": "Jack Eichel",
+                "player_id": 8478403,
+                "start_utc": "2026-12-22T03:00:00Z",
+                "team": "VGK"
+              }
+            ],
+            "locked_utc": "2026-12-21T14:21:53Z",
+            "odds": -130,
+            "rationale": "Eichel put 34 shots on net in 10 games. He averaged 1.7 at 5v5 and 1.4 at 5v4 with over five minutes a game on that unit. Carolina allows just 23.1 shots per 60 at 5v5. His 9 of 19 at home is below the 56.5% price threshold, so I’m keeping him in the prop report.",
+            "source": "https://betsharp.com/nhl/player/jack-eichel"
+          },
+          {
+            "book": "BetMGM",
+            "category": "Single",
+            "date": "2026-12-21",
+            "hits": [
+              3,
+              8,
+              17
+            ],
+            "id": "blake",
+            "legs": [
+              {
+                "game": "CAR@VGK",
+                "game_id": 2026020589,
+                "line": 0.5,
+                "market": "Points",
+                "odds_utc": "2026-12-21T14:20:59Z",
+                "player": "Jackson Blake",
+                "player_id": 8482809,
+                "start_utc": "2026-12-22T03:00:00Z",
+                "team": "CAR"
+              }
+            ],
+            "locked_utc": "2026-12-21T14:21:53Z",
+            "odds": -150,
+            "rationale": "Blake recorded points in 17 of 20 and 13 of 18 on the road. In his last 10, Carolina created 1.03 expected goals per game with him on at 5v5 and 0.70 at 5v4. The first unit also gives him time with Aho against a Vegas kill conceding 10.05 xG per 60.",
+            "source": "https://betsharp.com/nhl/player/jackson-blake"
+          },
+          {
+            "book": "BetMGM",
+            "category": "Single",
+            "date": "2026-12-21",
+            "hits": [
+              2,
+              4,
+              9
+            ],
+            "id": "snug",
+            "legs": [
+              {
+                "game": "STL@FLA",
+                "game_id": 2026020586,
+                "line": 0.5,
+                "market": "Goal",
+                "odds_utc": "2026-12-21T14:20:59Z",
+                "player": "Jimmy Snuggerud",
+                "player_id": 8483516,
+                "start_utc": "2026-12-22T00:00:00Z",
+                "team": "STL"
+              }
+            ],
+            "locked_utc": "2026-12-21T14:21:53Z",
+            "odds": 195,
+            "rationale": "Snuggerud averaged 5.6 attempts a game over 10 and shares the projected first line and power play with Thomas. Five goals at 5v5 on 2.41 xG make his finishing the biggest uncertainty in the St. Louis pairing.",
+            "source": "https://betsharp.com/nhl/player/jimmy-snuggerud"
+          },
+          {
+            "book": "BetMGM",
+            "category": "Single",
+            "date": "2026-12-21",
+            "hits": [
+              4,
+              8,
+              14
+            ],
+            "id": "jones",
+            "legs": [
+              {
+                "game": "STL@FLA",
+                "game_id": 2026020586,
+                "line": 0.5,
+                "market": "Points",
+                "odds_utc": "2026-12-21T14:20:59Z",
+                "player": "Seth Jones",
+                "player_id": 8477495,
+                "start_utc": "2026-12-22T00:00:00Z",
+                "team": "FLA"
+              }
+            ],
+            "locked_utc": "2026-12-21T14:21:53Z",
+            "odds": -120,
+            "rationale": "Jones recorded a point in 10 of 14 at home. He averaged 24.5 minutes and 3.02 at 5v4 over 10 games and projects on Florida’s first unit. St. Louis conceded nine power-play goals in 26 opportunities over 10 games. Florida converted only four of 25.",
+            "source": "https://betsharp.com/nhl/player/seth-jones"
+          },
+          {
+            "book": "BetMGM",
+            "category": "Single",
+            "date": "2026-12-21",
+            "hits": [
+              4,
+              8,
+              16
+            ],
+            "id": "ahoPt",
+            "legs": [
+              {
+                "game": "CAR@VGK",
+                "game_id": 2026020589,
+                "line": 0.5,
+                "market": "Points",
+                "odds_utc": "2026-12-21T14:20:58Z",
+                "player": "Sebastian Aho",
+                "player_id": 8478427,
+                "start_utc": "2026-12-22T03:00:00Z",
+                "team": "CAR"
+              }
+            ],
+            "locked_utc": "2026-12-21T14:21:53Z",
+            "odds": -160,
+            "rationale": "Aho recorded a point in 16 of 20, with six primary assists in his last 10. Using the point here also covers an Aho pass to Blake on their shared first power play. The two project on separate lines at even strength.",
+            "source": "https://betsharp.com/nhl/player/sebastian-aho"
+          },
+          {
+            "book": "BetMGM",
+            "category": "Single",
+            "date": "2026-12-21",
+            "hits": [
+              4,
+              8,
+              14
+            ],
+            "id": "serg",
+            "legs": [
+              {
+                "game": "UTA@VAN",
+                "game_id": 2026020588,
+                "line": 1.5,
+                "market": "SOG",
+                "odds_utc": "2026-12-21T14:21:00Z",
+                "player": "Mikhail Sergachev",
+                "player_id": 8479410,
+                "start_utc": "2026-12-22T02:00:00Z",
+                "team": "UTA"
+              }
+            ],
+            "locked_utc": "2026-12-21T14:21:53Z",
+            "odds": -185,
+            "rationale": "Sergachev had two or more shots in 23 of 30 games. He averaged 2.4 shots over 10, including 1.4 per game at 5v5. The projected first unit faces a Vancouver kill allowing 60.7 shots per 60 at 4v5. The line needs two on target even if Utah never converts.",
+            "source": "https://betsharp.com/nhl/player/mikhail-sergachev"
+          }
+        ],
+        "top": [
+          "cole",
+          "thomas",
+          "aho",
+          "nick",
+          "eichel"
+        ]
+      },
+      "outcomes": {
+        "Parlay": "Miss",
+        "SGP": "Hit",
+        "SGP+": "Hit"
+      },
+      "props": {
+        "aho": "LOSS",
+        "ahoPt": "WIN",
+        "blake": "WIN",
+        "cole": "LOSS",
+        "eichel": "LOSS",
+        "jones": "WIN",
+        "nick": "LOSS",
+        "serg": "WIN",
+        "snug": "WIN",
+        "thomas": "WIN"
+      },
+      "published_utc": "2026-12-21T08:22:40-06:00"
     }
   },
   "schema": 1,
@@ -1256,32 +1745,200 @@
         ]
       },
       "published_utc": "2026-12-20T12:10:31-06:00"
+    },
+    "2026-12-21": {
+      "games": {
+        "2026020585": [
+          {
+            "Actual_Assists": 0,
+            "Actual_Goal": 0,
+            "Actual_PPP": 0,
+            "Actual_Points": 0,
+            "Actual_SOG": 5,
+            "Date": "2026-12-21",
+            "Game_ID": 2026020585,
+            "Grade_Status": "FINAL",
+            "Player_ID": 8484873,
+            "Resolved_Game_ID": 2026020585,
+            "Resolved_Player_ID": 8484873,
+            "StartTimeUTC": "2026-12-21T19:00:00+00:00"
+          }
+        ],
+        "2026020586": [
+          {
+            "Actual_Assists": 1,
+            "Actual_Goal": 1,
+            "Actual_PPP": 2,
+            "Actual_Points": 2,
+            "Actual_SOG": 2,
+            "Date": "2026-12-21",
+            "Game_ID": 2026020586,
+            "Grade_Status": "FINAL",
+            "Player_ID": 8480023,
+            "Resolved_Game_ID": 2026020586,
+            "Resolved_Player_ID": 8480023,
+            "StartTimeUTC": "2026-12-22T00:00:00+00:00"
+          }
+        ],
+        "2026020588": [
+          {
+            "Actual_Assists": 0,
+            "Actual_Goal": 0,
+            "Actual_PPP": 0,
+            "Actual_Points": 0,
+            "Actual_SOG": 1,
+            "Date": "2026-12-21",
+            "Game_ID": 2026020588,
+            "Grade_Status": "FINAL",
+            "Player_ID": 8477951,
+            "Resolved_Game_ID": 2026020588,
+            "Resolved_Player_ID": 8477951,
+            "StartTimeUTC": "2026-12-22T02:00:00+00:00"
+          }
+        ],
+        "2026020589": [
+          {
+            "Actual_Assists": 1,
+            "Actual_Goal": 0,
+            "Actual_PPP": 1,
+            "Actual_Points": 1,
+            "Actual_SOG": 6,
+            "Date": "2026-12-21",
+            "Game_ID": 2026020589,
+            "Grade_Status": "FINAL",
+            "Player_ID": 8478427,
+            "Resolved_Game_ID": 2026020589,
+            "Resolved_Player_ID": 8478427,
+            "StartTimeUTC": "2026-12-22T03:00:00+00:00"
+          }
+        ]
+      },
+      "lock": {
+        "date": "2026-12-21",
+        "locked_utc": "2026-12-21T14:21:53Z",
+        "schema": 1,
+        "tickets": [
+          {
+            "book": "BetMGM",
+            "category": "Single",
+            "date": "2026-12-21",
+            "id": "2026-12-21-01",
+            "legs": [
+              {
+                "game": "WSH@TOR",
+                "game_id": 2026020585,
+                "line": 0.5,
+                "market": "Points",
+                "odds_utc": "2026-12-21T14:20:58Z",
+                "player": "Cole Hutson",
+                "player_id": 8484873,
+                "start_utc": "2026-12-21T19:00:00Z",
+                "team": "WSH"
+              }
+            ],
+            "locked_utc": "2026-12-21T14:21:53Z",
+            "odds": -150,
+            "rationale": "Hutson put up 15 points in 10 games. Seven of his nine assists were primary, including five at 5v4. A single point covers both his passing role on the first power play and his own shots at even strength.",
+            "source": "https://betsharp.com/nhl/player/cole-hutson"
+          },
+          {
+            "book": "BetMGM",
+            "category": "Single",
+            "date": "2026-12-21",
+            "id": "2026-12-21-02",
+            "legs": [
+              {
+                "game": "STL@FLA",
+                "game_id": 2026020586,
+                "line": 0.5,
+                "market": "Assists",
+                "odds_utc": "2026-12-21T14:20:58Z",
+                "player": "Robert Thomas",
+                "player_id": 8480023,
+                "start_utc": "2026-12-22T00:00:00Z",
+                "team": "STL"
+              }
+            ],
+            "locked_utc": "2026-12-21T14:21:53Z",
+            "odds": 105,
+            "rationale": "Thomas had an assist in seven of each of his last two 10-game stretches. He made the primary pass on eight goals in the most recent 10. His line can get there even if St. Louis draws few penalties.",
+            "source": "https://betsharp.com/nhl/player/robert-thomas"
+          },
+          {
+            "book": "BetMGM",
+            "category": "Longshot",
+            "date": "2026-12-21",
+            "id": "2026-12-21-03",
+            "legs": [
+              {
+                "game": "CAR@VGK",
+                "game_id": 2026020589,
+                "line": 0.5,
+                "market": "Goal",
+                "odds_utc": "2026-12-21T14:20:58Z",
+                "player": "Sebastian Aho",
+                "player_id": 8478427,
+                "start_utc": "2026-12-22T03:00:00Z",
+                "team": "CAR"
+              }
+            ],
+            "locked_utc": "2026-12-21T14:21:53Z",
+            "odds": 230,
+            "rationale": "Aho scored in six of 10 games on 28 official shots, with 5.21 individual expected goals across all situations. Carolina’s best opening is the first power play against a Vegas penalty kill that has allowed a lot of shots.",
+            "source": "https://betsharp.com/nhl/player/sebastian-aho"
+          },
+          {
+            "book": "BetRivers",
+            "category": "Longshot",
+            "date": "2026-12-21",
+            "id": "2026-12-21-04",
+            "legs": [
+              {
+                "game": "UTA@VAN",
+                "game_id": 2026020588,
+                "line": 0.5,
+                "market": "PPP",
+                "odds_utc": "2026-12-21T14:20:58Z",
+                "player": "Nick Schmaltz",
+                "player_id": 8477951,
+                "start_utc": "2026-12-22T02:00:00Z",
+                "team": "UTA"
+              }
+            ],
+            "locked_utc": "2026-12-21T14:21:53Z",
+            "odds": 240,
+            "rationale": "Vancouver conceded a power-play goal in eight of 10. At +240, I prefer Schmaltz for his direct involvement on Utah’s first unit. He had three goals and three primary assists at 5v4 in his last 10 appearances.",
+            "source": "https://betsharp.com/nhl/player/nick-schmaltz"
+          }
+        ]
+      },
+      "published_utc": "2026-12-21T08:22:40-06:00"
     }
   },
   "totals": [
     {
-      "be_pct": 50.52896059568644,
-      "bets": 6,
+      "be_pct": 51.49428142237459,
+      "bets": 8,
       "category": "Single",
-      "hit_pct": 66.66666666666667,
+      "hit_pct": 62.5,
       "invalid": 0,
-      "losses": 2,
+      "losses": 3,
       "pending": 0,
-      "roi_pct": 31.265033851055353,
-      "units": 1.8759020310633212,
+      "roi_pct": 24.07377538829152,
+      "units": 1.9259020310633215,
       "void": 0,
-      "wins": 4
+      "wins": 5
     },
     {
-      "be_pct": 27.346637102734665,
-      "bets": 2,
+      "be_pct": 28.602017303595495,
+      "bets": 4,
       "category": "Longshot",
       "hit_pct": 0.0,
       "invalid": 0,
-      "losses": 2,
+      "losses": 4,
       "pending": 0,
       "roi_pct": -100.0,
-      "units": -2.0,
+      "units": -4.0,
       "void": 0,
       "wins": 0
     },
@@ -1299,17 +1956,17 @@
       "wins": 0
     },
     {
-      "be_pct": 44.733379722448504,
-      "bets": 8,
+      "be_pct": 43.8635267161149,
+      "bets": 12,
       "category": "Overall",
-      "hit_pct": 50.0,
+      "hit_pct": 41.666666666666664,
       "invalid": 0,
-      "losses": 4,
+      "losses": 7,
       "pending": 0,
-      "roi_pct": -1.5512246117084836,
-      "units": -0.12409796893667868,
+      "roi_pct": -17.284149741138986,
+      "units": -2.0740979689366785,
       "void": 0,
-      "wins": 4
+      "wins": 5
     }
   ]
 }
