@@ -13,9 +13,9 @@
       "W": 64
     },
     "Assists": {
-      "L": 177,
+      "L": 176,
       "UNSET": 180,
-      "W": 81
+      "W": 82
     },
     "Goal": {
       "L": 324,
@@ -28,9 +28,9 @@
       "W": 27
     },
     "Points": {
-      "L": 168,
+      "L": 167,
       "UNSET": 159,
-      "W": 111
+      "W": 112
     },
     "SOG": {
       "L": 144,
@@ -41,10 +41,10 @@
   "moves": [
     {
       "Games": 10,
-      "Hit_Pct": 56.2,
+      "Hit_Pct": 59.4,
       "Kind": "BASE",
       "Kit_Version": "points-2026-27-current-2026-11-05-v1",
-      "Losses": 14,
+      "Losses": 13,
       "Market": "Points",
       "Move": "Hammer Fists \u00b7 Current Profile",
       "Picks": 32,
@@ -54,14 +54,14 @@
       "Rule": "Points0.5+Matrix_PointsGreen+Conf_Points>=77",
       "Tracking_Mode": "PREGAME_CAPTURED",
       "Unresolved": 0,
-      "Wins": 18
+      "Wins": 19
     },
     {
       "Games": 11,
-      "Hit_Pct": 41.9,
+      "Hit_Pct": 45.2,
       "Kind": "STANCE",
       "Kit_Version": "assist-2026-27-additive-2026-11-03-v1",
-      "Losses": 18,
+      "Losses": 17,
       "Market": "Assists",
       "Move": "Staff of Insight",
       "Picks": 31,
@@ -71,14 +71,14 @@
       "Rule": "Assist 0.5 + Matrix_Assists Green + Conf_Assists >=80 + iXA% >=94",
       "Tracking_Mode": "PREGAME_CAPTURED",
       "Unresolved": 0,
-      "Wins": 13
+      "Wins": 14
     },
     {
       "Games": 9,
-      "Hit_Pct": 58.1,
+      "Hit_Pct": 61.3,
       "Kind": "ATTACK",
       "Kit_Version": "points-2026-27-current-2026-11-05-v1",
-      "Losses": 13,
+      "Losses": 12,
       "Market": "Points",
       "Move": "Hammer Fists \u00b7 PP Role",
       "Picks": 31,
@@ -88,14 +88,14 @@
       "Rule": "Points0.5+Matrix_PointsGreen+Conf_Points>=77 + PP_TOI_per_game >= 2.4",
       "Tracking_Mode": "PREGAME_CAPTURED",
       "Unresolved": 0,
-      "Wins": 18
+      "Wins": 19
     },
     {
       "Games": 9,
-      "Hit_Pct": 55.6,
+      "Hit_Pct": 59.3,
       "Kind": "CONTEXT",
       "Kit_Version": "points05-v6-2026-11-18",
-      "Losses": 12,
+      "Losses": 11,
       "Market": "Points",
       "Move": "Shattered Aegis \u00b7 Hammer Fists \u00b7 Current Profile \u00b7 comparable parent",
       "Picks": 27,
@@ -105,7 +105,7 @@
       "Rule": "Points0.5+Matrix_PointsGreen+Conf_Points>=77 + matched_confirmed_current_season_goalie",
       "Tracking_Mode": "PREGAME_CAPTURED",
       "Unresolved": 0,
-      "Wins": 15
+      "Wins": 16
     },
     {
       "Games": 11,
@@ -143,10 +143,10 @@
     },
     {
       "Games": 7,
-      "Hit_Pct": 56.5,
+      "Hit_Pct": 60.9,
       "Kind": "ATTACK",
       "Kit_Version": "points-2026-27-current-2026-11-05-v1",
-      "Losses": 10,
+      "Losses": 9,
       "Market": "Points",
       "Move": "Echo Stomp \u00b7 Rebound",
       "Picks": 23,
@@ -156,7 +156,7 @@
       "Rule": "Points0.5+Matrix_PointsGreen+Conf_Points>=77 + Drought_G >= 1",
       "Tracking_Mode": "PREGAME_CAPTURED",
       "Unresolved": 0,
-      "Wins": 13
+      "Wins": 14
     },
     {
       "Games": 9,
@@ -194,10 +194,10 @@
     },
     {
       "Games": 8,
-      "Hit_Pct": 52.4,
+      "Hit_Pct": 57.1,
       "Kind": "ATTACK",
       "Kit_Version": "points05-v6-2026-11-18",
-      "Losses": 10,
+      "Losses": 9,
       "Market": "Points",
       "Move": "Iron Vanguard I",
       "Picks": 21,
@@ -207,7 +207,7 @@
       "Rule": "Points0.5+Matrix_PointsGreen+Conf_Points>=77 + PP_TOI_per_game >= 3.05",
       "Tracking_Mode": "PREGAME_CAPTURED",
       "Unresolved": 0,
-      "Wins": 11
+      "Wins": 12
     },
     {
       "Games": 10,
@@ -313,10 +313,10 @@
     },
     {
       "Games": 7,
-      "Hit_Pct": 50.0,
+      "Hit_Pct": 55.6,
       "Kind": "CONTEXT",
       "Kit_Version": "points05-v6-2026-11-18",
-      "Losses": 9,
+      "Losses": 8,
       "Market": "Points",
       "Move": "Shattered Aegis \u00b7 Iron Vanguard I \u00b7 comparable parent",
       "Picks": 18,
@@ -326,14 +326,14 @@
       "Rule": "Points0.5+Matrix_PointsGreen+Conf_Points>=77 + PP_TOI_per_game >= 3.05 + matched_confirmed_current_season_goalie",
       "Tracking_Mode": "PREGAME_CAPTURED",
       "Unresolved": 0,
-      "Wins": 9
+      "Wins": 10
     },
     {
       "Games": 7,
-      "Hit_Pct": 52.9,
+      "Hit_Pct": 58.8,
       "Kind": "ATTACK",
       "Kit_Version": "points-2026-27-current-2026-11-05-v1",
-      "Losses": 8,
+      "Losses": 7,
       "Market": "Points",
       "Move": "Echo Stomp \u00b7 Deep Rebound",
       "Picks": 17,
@@ -343,7 +343,7 @@
       "Rule": "Points0.5+Matrix_PointsGreen+Conf_Points>=77 + Drought_G >= 2",
       "Tracking_Mode": "PREGAME_CAPTURED",
       "Unresolved": 0,
-      "Wins": 9
+      "Wins": 10
     },
     {
       "Games": 7,
@@ -653,10 +653,10 @@
     },
     {
       "Games": 7,
-      "Hit_Pct": 36.4,
+      "Hit_Pct": 45.5,
       "Kind": "ATTACK",
       "Kit_Version": "points-2026-27-current-2026-11-05-v1",
-      "Losses": 7,
+      "Losses": 6,
       "Market": "Points",
       "Move": "Gaia\u2019s Blessing \u00b7 Playmaker",
       "Picks": 11,
@@ -666,7 +666,7 @@
       "Rule": "Points0.5+Matrix_PointsGreen+Conf_Points>=77 + Assists_mu >= 1.1",
       "Tracking_Mode": "PREGAME_CAPTURED",
       "Unresolved": 0,
-      "Wins": 4
+      "Wins": 5
     },
     {
       "Games": 5,
@@ -687,10 +687,10 @@
     },
     {
       "Games": 8,
-      "Hit_Pct": 20.0,
+      "Hit_Pct": 30.0,
       "Kind": "SPECIAL",
       "Kit_Version": "assist-2026-27-additive-2026-11-03-v1",
-      "Losses": 8,
+      "Losses": 7,
       "Market": "Assists",
       "Move": "Oracle\u2019s Channel",
       "Picks": 10,
@@ -700,7 +700,7 @@
       "Rule": "Assist 0.5 + Matrix_Assists Green + Conf_Assists >=80 + iXA% >=94 + Goal_mu <= 0.33",
       "Tracking_Mode": "PREGAME_CAPTURED",
       "Unresolved": 0,
-      "Wins": 2
+      "Wins": 3
     },
     {
       "Games": 6,
@@ -976,10 +976,10 @@
     },
     {
       "Games": 6,
-      "Hit_Pct": 44.4,
+      "Hit_Pct": 55.6,
       "Kind": "ATTACK",
       "Kit_Version": "points05-v6-2026-11-18",
-      "Losses": 5,
+      "Losses": 4,
       "Market": "Points",
       "Move": "Siegebreaker\u2019s Focus I",
       "Picks": 9,
@@ -989,7 +989,7 @@
       "Rule": "Points0.5+Matrix_PointsGreen+Conf_Points>=77 + Current_SOG_Profile >= 78",
       "Tracking_Mode": "PREGAME_CAPTURED",
       "Unresolved": 0,
-      "Wins": 4
+      "Wins": 5
     },
     {
       "Games": 5,
@@ -1027,10 +1027,10 @@
     },
     {
       "Games": 7,
-      "Hit_Pct": 25.0,
+      "Hit_Pct": 37.5,
       "Kind": "SPECIAL",
       "Kit_Version": "assist-2026-27-additive-2026-11-03-v1",
-      "Losses": 6,
+      "Losses": 5,
       "Market": "Assists",
       "Move": "Oracle\u2019s Guidance",
       "Picks": 8,
@@ -1040,7 +1040,7 @@
       "Rule": "Assist 0.5 + Matrix_Assists Green + Conf_Assists >=80 + iXA% >=94 + Goal_mu <= 0.33 + i5v5_primaryAssists60 <= 1.05",
       "Tracking_Mode": "PREGAME_CAPTURED",
       "Unresolved": 0,
-      "Wins": 2
+      "Wins": 3
     },
     {
       "Games": 6,
@@ -1061,10 +1061,10 @@
     },
     {
       "Games": 5,
-      "Hit_Pct": 37.5,
+      "Hit_Pct": 50.0,
       "Kind": "ATTACK",
       "Kit_Version": "points-2026-27-current-2026-11-05-v1",
-      "Losses": 5,
+      "Losses": 4,
       "Market": "Points",
       "Move": "Echo Stomp \u00b7 Measured Battle",
       "Picks": 8,
@@ -1074,7 +1074,7 @@
       "Rule": "Points0.5+Matrix_PointsGreen+Conf_Points>=77 + Drought_G >= 2 + Opp_5v5_xGA_relative_league <= 0.98",
       "Tracking_Mode": "PREGAME_CAPTURED",
       "Unresolved": 0,
-      "Wins": 3
+      "Wins": 4
     },
     {
       "Games": 3,
@@ -1129,10 +1129,10 @@
     },
     {
       "Games": 5,
-      "Hit_Pct": 50.0,
+      "Hit_Pct": 62.5,
       "Kind": "SPECIAL",
       "Kit_Version": "points05-v6-2026-11-18",
-      "Losses": 4,
+      "Losses": 3,
       "Market": "Points",
       "Move": "Siegebreaker\u2019s Focus \u00b7 Steel Volley",
       "Picks": 8,
@@ -1142,7 +1142,7 @@
       "Rule": "Points0.5+Matrix_PointsGreen+Conf_Points>=77 + Current_SOG_Profile >= 78 + L10_S >= 15",
       "Tracking_Mode": "PREGAME_CAPTURED",
       "Unresolved": 0,
-      "Wins": 4
+      "Wins": 5
     },
     {
       "Games": 6,
@@ -1452,10 +1452,10 @@
     },
     {
       "Games": 5,
-      "Hit_Pct": 28.6,
+      "Hit_Pct": 42.9,
       "Kind": "CONTEXT",
       "Kit_Version": "points05-v6-2026-11-18",
-      "Losses": 5,
+      "Losses": 4,
       "Market": "Points",
       "Move": "Shattered Aegis \u00b7 Siegebreaker\u2019s Focus I \u00b7 comparable parent",
       "Picks": 7,
@@ -1465,7 +1465,7 @@
       "Rule": "Points0.5+Matrix_PointsGreen+Conf_Points>=77 + Current_SOG_Profile >= 78 + matched_confirmed_current_season_goalie",
       "Tracking_Mode": "PREGAME_CAPTURED",
       "Unresolved": 0,
-      "Wins": 2
+      "Wins": 3
     },
     {
       "Games": 3,
@@ -1809,10 +1809,10 @@
     },
     {
       "Games": 5,
-      "Hit_Pct": 20.0,
+      "Hit_Pct": 40.0,
       "Kind": "SPECIAL",
       "Kit_Version": "assist-2026-27-additive-2026-11-03-v1",
-      "Losses": 4,
+      "Losses": 3,
       "Market": "Assists",
       "Move": "Storm Conduit I",
       "Picks": 5,
@@ -1822,7 +1822,7 @@
       "Rule": "Assist 0.5 + Matrix_Assists Green + Conf_Assists >=80 + iXA% >=94 + Goal_mu <= 0.33 + Player_SOG_Share_Proxy >= 11",
       "Tracking_Mode": "PREGAME_CAPTURED",
       "Unresolved": 0,
-      "Wins": 1
+      "Wins": 2
     },
     {
       "Games": 4,
@@ -2693,10 +2693,10 @@
     },
     {
       "Games": 3,
-      "Hit_Pct": 0.0,
+      "Hit_Pct": 33.3,
       "Kind": "SPECIAL",
       "Kit_Version": "assist-2026-27-additive-2026-11-03-v1",
-      "Losses": 3,
+      "Losses": 2,
       "Market": "Assists",
       "Move": "Storm Conduit II",
       "Picks": 3,
@@ -2706,7 +2706,7 @@
       "Rule": "Assist 0.5 + Matrix_Assists Green + Conf_Assists >=80 + iXA% >=94 + Goal_mu <= 0.33 + Player_SOG_Share_Proxy >= 11 + Player_5v5_SOG_Share >= 8",
       "Tracking_Mode": "PREGAME_CAPTURED",
       "Unresolved": 0,
-      "Wins": 0
+      "Wins": 1
     },
     {
       "Games": 3,

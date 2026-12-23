@@ -42,7 +42,7 @@
     "2026-12-19": "e7f7192fcdb9c9b3976881b7f787594cee454bcccaa3ba50ee44aedf3b246f14",
     "2026-12-20": "522f4ea11e18f9e6565924d2a0af8aa2974a5c4336f3de9a88fde959a0c35c06",
     "2026-12-21": "8fe1a24f703feddd6fd29404afe0a7238654a1ad2f3e0905b979e19e71082e2a",
-    "2026-12-22": "0ecb07cceab3e06fb96d207197aacde1a9673356ca4e02c60c7d87da7f2741e4"
+    "2026-12-22": "61840f28ae58977644d37e86c801c77b45b8f689b2f2e2222b69c9ed1f1d5151"
   },
   "counts": {
     "seed_outcomes_checked": 591,
@@ -54,6 +54,6 @@
   "memberships": 81384,
   "V1_fixed": true,
   "rules_unchanged": true,
-  "generation": "36ec3345728ed7098a3ff9a4b086044fbefeb3f4e946b868600bf9494c7ab376",
-  "generated_utc": "2026-12-23T13:32:19.227208+00:00"
+  "generation": "ee8d74b29890c7b781c31d37dd7fd0e73d9160a685a53fb778e585876c1ed0b7",
+  "generated_utc": "2026-12-23T20:55:37.040412+00:00"
 }
