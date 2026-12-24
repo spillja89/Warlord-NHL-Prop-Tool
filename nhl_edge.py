@@ -2395,7 +2395,7 @@ def resolve_goalie_for_team(
                 "GAA": None, "SOG_Against": None, "GA": None, "xGA": None,
                 "Source": "dailyfaceoff_name_only"}
 
-    from goalie_identity import goalie_name_key, VERIFIED_NAME_IDS
+    from goalie_identity import goalie_name_key, VERIFIED_NAME_IDS, canonical_stats_name
     names = VERIFIED_NAME_IDS if goalie_id_by_name is None else goalie_id_by_name
     wanted_id = starter_id if starter_id is not None else names.get(goalie_name_key(starter_name))
     match_method = "exact_name"
@@ -2421,7 +2421,8 @@ def resolve_goalie_for_team(
         "Goalie": starter_name,
         "Goalie_ID": safe_float(hit_row.get("playerId")),
         "Match_Method": match_method,
-        "Stats_Name": str(hit_row.get("Goalie", "")),
+        "Stats_Name": canonical_stats_name(starter_name, str(hit_row.get("Goalie", "")),
+                                           wanted_id, hit_row.get("playerId"), match_method),
         "GP": safe_float(hit_row.get("GP")),
         "SV": safe_float(hit_row.get("SV")),
         "GAA": safe_float(hit_row.get("GAA")),
@@ -4062,6 +4063,11 @@ def build_tracker(today_local: date, debug: bool = False, api_key: str | None = 
 
     # 5v5 teams
     team_stats_year = None
+    official_reports = official_codes = official_games = None
+    official_source = "NHL Stats"
+    if date(2026, 12, 17) <= today_local < date(2027, 7, 1):
+        from official_tracker_history import load_reports
+        official_reports, official_codes, official_games, official_source = load_reports(sess, today_local)
     try:
         teams_raw = load_moneypuck_best_effort(sess, "teams", teams_playing, today_local)
         team_stats_year = teams_raw.attrs.get("moneypuck_start_year")
@@ -4112,8 +4118,12 @@ def build_tracker(today_local: date, debug: bool = False, api_key: str | None = 
         # this research view descriptive until team-game outcomes validate it.
         opportunity_cols = ["Team_PPO_PG", "Team_PP_Time_PG", "Team_PPO_GP",
                             "Opp_PKO_PG", "Opp_PK_Time_PG", "Opp_PK_GA_PG", "Opp_PKO_GP"]
-        team_opportunities = fetch_team_pp_opportunities(
-            sess, _season_id_from_date(today_local), debug=debug, before_day=today_local)
+        if official_reports is not None:
+            from official_tracker_history import opportunities
+            team_opportunities = opportunities(official_reports, official_codes, today_local)
+        else:
+            team_opportunities = fetch_team_pp_opportunities(
+                sess, _season_id_from_date(today_local), debug=debug, before_day=today_local)
         if not team_opportunities.empty:
             sk = sk.merge(team_opportunities[["Team", "Team_PPO_PG",
                                               "Team_PP_Time_PG", "Team_PPO_GP"]],
@@ -4135,6 +4145,8 @@ def build_tracker(today_local: date, debug: bool = False, api_key: str | None = 
         sk["PP_Time_Blend_PG"] = (
             pd.to_numeric(sk["Team_PP_Time_PG"], errors="coerce")
             + pd.to_numeric(sk["Opp_PK_Time_PG"], errors="coerce")) / 2.0
+        # Preserve the NHL-statistics category used by the Points and SOG rules.
+        # The specific report provider is recorded separately on the tracker.
         sk["PPO_Source"] = np.where(sk["PP_PPO_Blend_PG"].notna(),
                                     "NHL Stats · current season", "unavailable")
 
@@ -5991,7 +6003,12 @@ def build_tracker(today_local: date, debug: bool = False, api_key: str | None = 
 
     # Fetch strictly prior official team history for Points before finalization.
     from points_context import attach_points_context
-    tracker = attach_points_context(tracker, sess, today_local)
+    tracker = attach_points_context(tracker, sess, today_local, reports=official_reports, codes=official_codes)
+    if official_reports is not None:
+        tracker["Official_Report_Source"] = official_source
+        tracker["Official_Report_Games"] = official_reports["summary"].loc[
+            official_reports["summary"].gameDate.astype(str).str[:10].lt(today_local.isoformat()),
+            "gameId"].nunique()
     sess.mark('complete official team and PP history')
 
     # Publish source provenance before evaluating or freezing any current kit.
@@ -6051,9 +6068,22 @@ def build_tracker(today_local: date, debug: bool = False, api_key: str | None = 
     tracker = attach_capture(tracker, recent_goal_form, today_local.isoformat(), season_start)
     try:
         from forge_live import capture as capture_forge_profiles
-        tracker = capture_forge_profiles(tracker, today_local.isoformat())
+        tracker = capture_forge_profiles(tracker, today_local.isoformat(), official=official_games)
     except Exception as exc:
         print(f"[Forge] Capture unavailable ({type(exc).__name__})")
+
+    # Display supplements never participate in eligibility, tags or ranking.
+    try:
+        from hot_players import attach_display_history
+        history = (official_reports.get("skater_powerplay")
+                   if official_games is not None and official_reports is not None else None)
+        tracker = attach_display_history(tracker, sess, today_local.isoformat(), skater_report=history)
+    except Exception as exc:
+        print(f"[Integrity] Supplemental player history unavailable ({type(exc).__name__})")
+
+    if official_reports is not None:
+        from tracker_integrity import validate_capture
+        validate_capture(tracker)
 
     out_path = os.path.join(OUTPUT_DIR, f"tracker_{today_local.isoformat()}_{stamp}.csv")
     from slate_snapshot_store import atomic_tracker_csv

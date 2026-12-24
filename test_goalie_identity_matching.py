@@ -3,7 +3,7 @@ from unittest.mock import Mock
 
 import pandas as pd
 
-from goalie_identity import fetch_goalie_name_ids, goalie_ids_from_rows
+from goalie_identity import canonical_stats_name, fetch_goalie_name_ids, goalie_ids_from_rows
 from nhl_edge import normalize_goalies, resolve_goalie_for_team
 
 
@@ -23,6 +23,16 @@ class GoalieIdentityTests(unittest.TestCase):
         self.assertAlmostEqual(row["GAA"], 43 * 3600 / 45444)
         self.assertEqual(row["xGA"], 40.71)
         self.assertEqual(row["Match_Method"], "nhl_player_id")
+        self.assertEqual(row["Stats_Name"], "Leevi Merilainen")
+
+    def test_only_the_known_alias_with_both_verified_ids_is_repaired(self):
+        args = ["Leevi Meriläinen", "Leevi Merilinen", "8482447", 8482447.0, "nhl_player_id"]
+        self.assertEqual(canonical_stats_name(*args), args[0])
+        for index, value in [(0, "Other Goalie"), (1, "Leevi Merln"), (2, None),
+                             (2, 8482447.5), (3, 8482448), (4, "exact_name")]:
+            bad = args.copy()
+            bad[index] = value
+            self.assertEqual(canonical_stats_name(*bad), bad[1])
 
     def test_wrong_team_or_explicit_id_cannot_borrow_stats(self):
         self.assertIsNone(resolve_goalie_for_team(

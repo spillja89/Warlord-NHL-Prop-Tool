@@ -17,6 +17,21 @@ def goalie_name_key(name):
 VERIFIED_NAME_IDS = {goalie_name_key("Leevi Merilainen"): 8482447}
 
 
+def canonical_stats_name(starter_name, stats_name, requested_id, actual_id, match_method):
+    """Resolve one known MoneyPuck alias only after a team and NHL ID match."""
+    if match_method != "nhl_player_id":
+        return stats_name
+    try:
+        if float(requested_id) != 8482447 or float(actual_id) != 8482447:
+            return stats_name
+    except (ValueError, TypeError, OverflowError):
+        return stats_name
+    if (goalie_name_key(starter_name) == "leevimerilainen"
+            and goalie_name_key(stats_name) == "leevimerilinen"):
+        return starter_name
+    return stats_name
+
+
 def goalie_ids_from_rows(rows):
     names = {}
     for row in rows:

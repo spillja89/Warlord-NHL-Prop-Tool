@@ -14,6 +14,7 @@ from card_record_versions import record_version
 from goal_return_monitor import RETURN_CSS
 from move_return_grades import pp_move_rank, move_grade, grade_badges, GRADE_CSS
 from player_recent_form import form_summary_html, CSS as PLAYER_FORM_CSS
+from hot_players import display_form_log
 from pp_card_form import ppp_l10_chart, ppp_l10_label, FORM_CSS
 from card_return_store import record_snapshot
 
@@ -299,7 +300,7 @@ def render_pp_cards(cards, portrait_uri='', form_renderer=None, row_controls=Non
             f'{pp_return_panel(move)}</div>' 
             f'<div class="pp-w-record"><strong>{record["rate"]:.1f}%</strong>'
             f'<b>{record["hits"]}/{record["plays"]}</b><small>{_h(record_label)}</small></div>{image}</div>'
-            f'{form_summary_html(row.get("Form_Log"), "PPP", 0.5, row.get("Date"))}'
+            f'{form_summary_html(display_form_log(row), "PPP", 0.5, row.get("Date"))}'
             f'<details class="pp-w-inspect"><summary>Inspect · PPP L10, {len(families)} distinct {"route" if len(families) == 1 else "routes"} &amp; matchup</summary>{form}'
             f'<div class="pp-w-info">Move sample book BE <b>{record["BE"]:.1f}%</b> · '
             f'<b>{record["gap"]:+.1f} points</b> historical gap<br>'

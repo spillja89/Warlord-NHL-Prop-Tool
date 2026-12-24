@@ -1,5 +1,5 @@
 """Forge profiles frozen December 19. No retroactive re-evaluation of saved moves."""
-import io,json,math,time,threading
+import io,json,logging,math,time,threading
 from datetime import date,datetime,timezone
 from concurrent.futures import ThreadPoolExecutor,wait
 from functools import lru_cache
@@ -17,6 +17,7 @@ _COLS={
 _pool=ThreadPoolExecutor(max_workers=4)
 _lock=threading.Lock()
 _pending={}
+_log=logging.getLogger(__name__)
 
 @lru_cache(maxsize=8)
 def _source(kind,day,hour):
@@ -37,18 +38,31 @@ def _source(kind,day,hour):
         df=pd.read_csv(source,usecols=_COLS[kind].split(),compression=None if team else 'zip')
     return df[df.gameId.between(2026020001,2026029999)&(df.gameDate<int(day.replace('-','')))].sort_values('gameDate')
 
-def sources(day):
+def sources(day,official=None):
+    """Reuse this run's verified Gamecenter history without caching it for other slates."""
+    supplied={'official':official} if official else {}
+    kinds=[*_COLS] if supplied else [*_COLS,'official']
     key=(day,int(time.time()/3600))
     with _lock:
         for old in list(_pending):
             if old!=key and all(f.done() for f in _pending[old].values()):del _pending[old]
         jobs=_pending.setdefault(key,{})
-        for kind in [*_COLS,'official']:
-            if kind not in jobs or (jobs[kind].done() and jobs[kind].exception()):
+        for kind in kinds:
+            if kind not in jobs or jobs[kind].cancelled() or (jobs[kind].done() and jobs[kind].exception()):
                 jobs[kind]=_pool.submit(_source,kind,*key)
-        jobs=jobs.copy()
+        # A concurrent display lookup can already be fetching all 32 teams.
+        # Don't wait for it or overwrite this run's verified history.
+        jobs={kind:jobs[kind] for kind in kinds}
     done,_=wait(jobs.values(),timeout=35)
-    return {k:f.result() for k,f in jobs.items() if f in done and not f.exception()}
+    for kind,job in jobs.items():
+        if job not in done:
+            _log.warning("Forge %s source timed out after 35s for %s",kind,day)
+            continue
+        try:
+            supplied[kind]=job.result()
+        except Exception as error:
+            _log.warning("Forge %s source failed for %s (%s): %s",kind,day,type(error).__name__,error)
+    return supplied
 
 def features(src,day):
     out={};valid={}
@@ -133,11 +147,11 @@ def matches(r,feat,day):
         found.append([name,m,line,q['odds'],q['book']])
     return found
 
-def capture(frame,day):
+def capture(frame,day,official=None):
     now=datetime.now(timezone.utc)
     from zoneinfo import ZoneInfo
     if day!=now.astimezone(ZoneInfo('America/Chicago')).date().isoformat() or not '2026-12-19'<=day<'2027-05-01' or frame.empty:return frame
-    src=sources(day);feat=features(src,day)
+    src=sources(day,official=official);feat=features(src,day)
     stamp=pd.Timestamp.now(tz='UTC')
     vals=[]
     for r in frame.to_dict('records'):

@@ -94,6 +94,98 @@ def matchup(row):
     local=text(row.get('StartTimeLocal')) or text(row.get('Time'))
     return game+' · '+(local+('' if 'CT' in local else ' CT') if local else 'Start time unavailable')
 
+def display_form_log(row):
+    """Use the original log first. Never assign a display supplement to Form_Log."""
+    raw = row.get("Form_Log")
+    cached = row.get("Display_Form_Log")
+    if text(raw) and games(raw, text(row.get("Date"))[:10]):
+        return raw
+    if not isinstance(cached, str) or not cached:
+        return None
+    try:
+        log = json.loads(cached)
+        day = text(row.get("Date"))[:10]
+        pid = player_id(row.get("Player_ID"))
+        if (pid and log.get("player_id") == pid and log.get("as_of") == day
+                and log.get("season") == season_for(day) and log.get("games")
+                and all(g["d"] < day for g in log["games"])
+                and games(cached, day)):
+            return cached
+    except (ValueError, TypeError, AttributeError, KeyError):
+        pass
+    return None
+
+
+def attach_display_history(tracker, session, before_date, *, skater_report=None,
+                           max_workers=3, seconds=15):
+    """Capture official prior games for priced players after all move tags are frozen."""
+    from concurrent.futures import ThreadPoolExecutor
+    from threading import Event
+    from time import monotonic
+    from requests import RequestException
+    day = date.fromisoformat(str(before_date)[:10]).isoformat()
+    year = int(season_for(day)[:4])
+    season = f"{year}{year+1}"
+    records = tracker.to_dict("records")
+    needed = {q["Player_ID"] for q in quotes(records)
+              if q["Date"] == day and len(q["Player_ID"]) in (7, 8)
+              and not text(display_form_log(q["row"]))}
+    if not needed:
+        return tracker
+    limited = Event()
+    deadline = monotonic() + seconds
+
+    def fetch(pid):
+        remaining = deadline - monotonic()
+        if limited.is_set() or remaining < 0.1:
+            return None
+        try:
+            response = session.get(
+                f"https://api-web.nhle.com/v1/player/{pid}/game-log/{season}/2",
+                timeout=min(5, remaining))
+            if response.status_code == 429:
+                limited.set()
+                return None
+            response.raise_for_status()
+            payload = response.json()
+            if "playerId" in payload and player_id(payload["playerId"]) != pid:
+                return None
+            log = official_form(payload, season, day)
+            if not log["games"]:
+                return None
+            # Validate the season and preserve venue for the card's home/away split.
+            venue = {g["gameDate"]: g.get("homeRoadFlag") for g in payload["gameLog"]
+                     if str(g.get("gameId", "")).startswith(season[:4] + "02")}
+            for g in log["games"]:
+                g["h"] = venue[g["d"]]
+            return json.dumps(dict(log, player_id=pid, as_of=day),
+                              separators=(",", ":"), allow_nan=False)
+        except (RequestException, ValueError, TypeError, KeyError, AttributeError):
+            # Malformed or failed responses remain eligible for the page's live retry.
+            return None
+
+    try:
+        from official_display_history import saved_logs
+        found = saved_logs(needed, day, skater_report)
+    except (OSError, ValueError, KeyError, TypeError, AttributeError) as exc:
+        print(f"[Display history] Archive unavailable ({type(exc).__name__})")
+        found = {}
+    ids = sorted(needed - found.keys())
+    if ids:
+        with ThreadPoolExecutor(max_workers=min(3, max_workers)) as pool:
+            found.update((pid, raw) for pid, raw in zip(ids, pool.map(fetch, ids)) if raw)
+    out = tracker.copy()
+    out["Display_Form_Log"] = [
+        found.get(player_id(r.get("Player_ID")), "")
+        if text(r.get("Date"))[:10] == day and not text(display_form_log(r))
+        else r.get("Display_Form_Log", "")
+        for r in records
+    ]
+    reason = " (NHL rate limit)" if limited.is_set() else ""
+    print(f"[Display history] {len(found)}/{len(needed)} priced skater logs saved{reason}")
+    return out
+
+
 def scan(records,minimum=70,overrides=None,shot_lines=(2.5,3.5)):
     threshold=Fraction(str(minimum));assert 0<=threshold<=100
     # Filter exact shot lines before history qualification, counts and Inspect.
@@ -102,14 +194,16 @@ def scan(records,minimum=70,overrides=None,shot_lines=(2.5,3.5)):
     hot=[];pending=[];covered=0;players=set();checked_players=set();overrides=overrides or {}
     for q in entries:
         row=q['row'];key=(q['Date'],q['Player_ID'] or q['Team']+'|'+q['Player']);players.add(key)
-        raw=overrides.get(key,row.get('Form_Log'));form=windows(raw,q['market'],q['line'],q['Date'])
+        raw=overrides.get(key,display_form_log(row));form=windows(raw,q['market'],q['line'],q['Date'])
         if not form or not form['L10']['complete']:
             reason='No usable game log' if not form else 'Fewer than10 played games' if form['L10']['games']<10 else 'Missing stat inside L10'
             pending.append({**q,'reason':reason,'form':form});continue
         covered+=1;checked_players.add(key);s=form['L10']
         if Fraction(100*s['hits'],10)<threshold:continue
         odds=q['odds'];be=10000/(100+odds) if odds>0 else -100*odds/(100-odds)
-        hot.append({**q,'form':form,'matchup':matchup(row),'BE':be,'L10_minus_BE':s['rate']-be,'history_source':'Official NHL supplement' if key in overrides else 'Saved pregame log'})
+        source = ('Official NHL supplement' if key in overrides else
+                  'Saved pregame log' if games(row.get('Form_Log'), q['Date']) else 'Saved NHL display history')
+        hot.append({**q,'form':form,'matchup':matchup(row),'BE':be,'L10_minus_BE':s['rate']-be,'history_source':source})
     hot.sort(key=lambda q:(MARKETS.index(q['market']),-q['form']['L10']['hits'],-(q['form']['L5']['rate'] or 0),-q['L10_minus_BE'],q['Player'],q['line']))
     return {'hot':hot,'pending':pending,'coverage':{'priced_props':len(entries),'complete_L10_props':covered,'unresolved_props':len(pending),'priced_players':len(players),'players_with_some_complete_L10':len(checked_players),'minimum':float(threshold)},'version':VERSION}
 
@@ -118,7 +212,7 @@ def supplement_candidates(records):
     result={}
     for q in quotes(records):
         if not q['Player_ID']:continue
-        gs=games(q['row'].get('Form_Log'),q['Date'])
+        gs=games(display_form_log(q['row']),q['Date'])
         if not gs or len(gs)<20 or any(g[f] is None for g in gs[:20] for f in ('g','a','s','pp')):
             result[q['Date'],q['Player_ID']]=(q['Player_ID'],q['Date'])
     return list(result.values())

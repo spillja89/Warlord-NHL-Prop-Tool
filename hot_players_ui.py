@@ -6,7 +6,7 @@ import json,threading
 import pandas as pd
 import requests
 import streamlit as st
-from hot_players import MARKETS,scan,quotes,windows,number,text,supplement_candidates,official_form
+from hot_players import MARKETS,scan,quotes,windows,number,text,supplement_candidates,official_form,display_form_log
 
 _thread=threading.local()
 LABELS={'Points':'Points','Assists':'Assists','PPP':'Power-play points','Goal':'Goals','SOG':'Shots'}
@@ -164,7 +164,7 @@ def render(frame,allow_official=False):
     if result['hot']:
         options=list(range(len(result['hot'])))
         index=st.selectbox('Inspect hot player / prop',options,format_func=lambda i:f"{result['hot'][i]['Player']} · Over {result['hot'][i]['line']:g} {LABELS[result['hot'][i]['market']]}",key='hot_inspect')
-        q=result['hot'][index];r=q['row'];gs=overrides.get((q['Date'],q['Player_ID']),r.get('Form_Log'))
+        q=result['hot'][index];r=q['row'];gs=overrides.get((q['Date'],q['Player_ID']),display_form_log(r))
         from hot_players import games
         source=games(gs,q['Date']) or []
         st.write('**'+q['Player']+'** · '+q['matchup'])

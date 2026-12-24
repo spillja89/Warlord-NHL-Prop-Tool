@@ -25,6 +25,7 @@ from sog_profiles_2026 import profile_values as sog_profile_values, display_move
 from sog_profiles_2026 import inspect_moves as sog_profile_inspect
 from player_availability import is_unavailable
 from player_form import summarize_form
+from hot_players import display_form_log
 from player_recent_form import form_summary_html, CSS as PLAYER_FORM_CSS
 from goal_routes_v4 import profile_values as goal_v2_values, LABELS as GOAL_V3_LABELS
 from points05_v6 import goalie_context as points05_goalie_context, goalie_badge as points05_goalie_badge, goalie_inspect as points05_goalie_details, CSS as POINTS05_GOALIE_CSS, LABELS as POINTS05_LABELS
@@ -646,7 +647,7 @@ def rank_warlords(frame: pd.DataFrame) -> dict[str, list[dict]]:
                 "game": str(_value(row, "Game") or "").strip(),
                 "time": str(_value(row, "Time") or _value(row, "StartTimeLocal") or "").strip(),
                 "market": market, "line": line, "odds": odds, "book": book,
-                "form_log": _value(row, "Form_Log"),
+                "form_log": display_form_log(row),
                 "form_date": str(_value(row, "Date") or "")[:10],
                 "form_season": _value(row, "Form_Season"),
                 "model_prob": model_prob, "book_prob": book_prob, "price_gap": price_gap,
@@ -757,7 +758,7 @@ def rank_priced_slate(frame: pd.DataFrame) -> dict[str, list[dict]]:
                 "game": str(_value(row, "Game") or "").strip(),
                 "time": str(_value(row, "Time") or _value(row, "StartTimeLocal") or "").strip(),
                 "market": market, "line": line, "odds": odds, "book": book,
-                "form_log": _value(row, "Form_Log"),
+                "form_log": display_form_log(row),
                 "form_date": str(_value(row, "Date") or "")[:10],
                 "form_season": _value(row, "Form_Season"),
                 "model_prob": model_prob, "book_prob": book_prob, "price_gap": price_gap,

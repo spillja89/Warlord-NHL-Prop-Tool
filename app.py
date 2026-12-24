@@ -4428,6 +4428,11 @@ if df.columns.duplicated().any():
     st.warning(f"Duplicate columns detected and removed: {dupes}")
     df = df.loc[:, ~df.columns.duplicated()].copy()
 
+_saved_integrity = None
+if source == "latest" and "2026-12-17" <= str(df.iloc[0].get("Date"))[:10] < "2027-07-01":
+    from tracker_integrity import render as render_tracker_integrity
+    _saved_integrity = render_tracker_integrity(st, df)
+
 # Goalie confirmations can arrive after the saved model run. Refresh the
 # displayed status independently, but only for the same named goalie; a
 # changed starter requires a new model run for the matchup inputs.
@@ -5123,7 +5128,11 @@ if owner_access:
             "Read-only checks of the saved tracker and, when available, the previous same-day run. "
             "Flags ask for a closer look; they are not predicted hit rates or automatic changes to cards."
         )
-        findings = audit["findings"]
+        findings = [
+            {"Level": "Action", "Scope": "Slate", "Market": "", "Player": "", "Team": "",
+             "Check": "Saved tracker coverage", "Evidence": message}
+            for message in (_saved_integrity or {}).get("warnings", [])
+        ] + audit["findings"]
         if findings:
             action_count = sum(item["Level"] == "Action" for item in findings)
             st.write(f"**{action_count} action flags · {len(findings) - action_count} watch flags**")
