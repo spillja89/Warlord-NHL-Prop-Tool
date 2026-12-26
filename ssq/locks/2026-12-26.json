@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-26",
+  "locked_utc": "2026-12-26T20:26:49Z",
+  "schema": 1,
+  "tickets": [
+    {
+      "book": "BetMGM",
+      "category": "Single",
+      "date": "2026-12-26",
+      "id": "2026-12-26-01",
+      "legs": [
+        {
+          "game": "VGK@SJS",
+          "game_id": 2026020611,
+          "line": 0.5,
+          "market": "Assists",
+          "odds_utc": "2026-12-26T20:26:47Z",
+          "player": "Macklin Celebrini",
+          "player_id": 8484801,
+          "start_utc": "2026-12-27T03:00:00Z",
+          "team": "SJS"
+        }
+      ],
+      "locked_utc": "2026-12-26T20:26:49Z",
+      "odds": -125,
+      "rationale": "Celebrini has an assist in eight straight games. What makes the price interesting is how often he can get there without a penalty. He recorded a non-power-play assist in seven of his last ten games.",
+      "source": "https://betsharp.com/nhl/player/macklin-celebrini"
+    },
+    {
+      "book": "BetMGM",
+      "category": "Single",
+      "date": "2026-12-26",
+      "id": "2026-12-26-02",
+      "legs": [
+        {
+          "game": "WPG@MIN",
+          "game_id": 2026020608,
+          "line": 0.5,
+          "market": "Assists",
+          "odds_utc": "2026-12-26T20:26:47Z",
+          "player": "Quinn Hughes",
+          "player_id": 8480800,
+          "start_utc": "2026-12-27T00:00:00Z",
+          "team": "MIN"
+        }
+      ],
+      "locked_utc": "2026-12-26T20:26:49Z",
+      "odds": -190,
+      "rationale": "Hughes has assisted in 27 of 33 appearances. Winnipeg’s recent decline at five-on-five gives him a way to extend that production on ordinary shifts.",
+      "source": "https://betsharp.com/nhl/player/quinn-hughes"
+    },
+    {
+      "book": "BetMGM",
+      "category": "Single",
+      "date": "2026-12-26",
+      "id": "2026-12-26-03",
+      "legs": [
+        {
+          "game": "PIT@CAR",
+          "game_id": 2026020606,
+          "line": 0.5,
+          "market": "Goal",
+          "odds_utc": "2026-12-26T20:26:47Z",
+          "player": "Sebastian Aho",
+          "player_id": 8478427,
+          "start_utc": "2026-12-27T00:00:00Z",
+          "team": "CAR"
+        }
+      ],
+      "locked_utc": "2026-12-26T20:26:49Z",
+      "odds": 150,
+      "rationale": "Aho scored in five of his last ten games. Three goals came at five-on-five, where Carolina has generated 34.33 shots and 3.45 expected goals per 60 over its last ten.",
+      "source": "https://betsharp.com/nhl/player/sebastian-aho"
+    },
+    {
+      "book": "FanDuel",
+      "category": "Longshot",
+      "date": "2026-12-26",
+      "id": "2026-12-26-04",
+      "legs": [
+        {
+          "game": "TOR@MTL",
+          "game_id": 2026020604,
+          "line": 1.5,
+          "market": "Points",
+          "odds_utc": "2026-12-26T20:26:47Z",
+          "player": "Nick Suzuki",
+          "player_id": 8480018,
+          "start_utc": "2026-12-27T00:00:00Z",
+          "team": "MTL"
+        }
+      ],
+      "locked_utc": "2026-12-26T20:26:49Z",
+      "odds": 215,
+      "rationale": "Suzuki recorded two points in six of his last ten games after just one such game in the previous ten. Four of the six recent hits included at least one power-play point.",
+      "source": "https://www.optimal-bet.com/nhl/players/4210e706-2fba-46f7-b341-f83faac8f3aa/nick-suzuki/points"
+    }
+  ]
+}

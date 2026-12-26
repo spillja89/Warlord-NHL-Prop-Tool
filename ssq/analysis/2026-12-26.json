@@ -1,0 +1,1243 @@
+{
+  "date": "2026-12-26",
+  "locked_utc": "2026-12-26T20:26:49Z",
+  "stories": [
+    {
+      "book": "BetMGM",
+      "forms": [
+        [
+          "L5",
+          "5/5",
+          "100.0%",
+          "1.60"
+        ],
+        [
+          "L10",
+          "9/10",
+          "90.0%",
+          "1.50"
+        ],
+        [
+          "L20",
+          "16/20",
+          "80.0%",
+          "1.20"
+        ],
+        [
+          "Season",
+          "24/38",
+          "63.2%",
+          "1.00"
+        ]
+      ],
+      "game": "VGK@SJS",
+      "game_id": 2026020611,
+      "id": "2026-12-26-01",
+      "intro": "Celebrini has an assist in eight straight games. What makes the price interesting is how often he can get there without a penalty. He recorded a non-power-play assist in seven of his last ten games.",
+      "line": 0.5,
+      "log": [
+        [
+          "2026-12-22",
+          "SEA",
+          1,
+          "22:40"
+        ],
+        [
+          "2026-12-19",
+          "VAN",
+          1,
+          "21:33"
+        ],
+        [
+          "2026-12-16",
+          "VGK",
+          1,
+          "22:13"
+        ],
+        [
+          "2026-12-14",
+          "VAN",
+          2,
+          "18:06"
+        ],
+        [
+          "2026-12-11",
+          "LAK",
+          3,
+          "20:37"
+        ],
+        [
+          "2026-12-09",
+          "LAK",
+          1,
+          "17:25"
+        ],
+        [
+          "2026-12-08",
+          "SEA",
+          3,
+          "22:09"
+        ],
+        [
+          "2026-12-06",
+          "PIT",
+          2,
+          "20:16"
+        ],
+        [
+          "2026-12-04",
+          "NYI",
+          0,
+          "23:12"
+        ],
+        [
+          "2026-12-03",
+          "NYR",
+          1,
+          "20:07"
+        ],
+        [
+          "2026-12-01",
+          "NJD",
+          0,
+          "23:52"
+        ],
+        [
+          "2026-11-28",
+          "COL",
+          1,
+          "20:30"
+        ],
+        [
+          "2026-11-27",
+          "VGK",
+          1,
+          "20:21"
+        ],
+        [
+          "2026-11-25",
+          "ANA",
+          0,
+          "19:08"
+        ],
+        [
+          "2026-11-23",
+          "MIN",
+          2,
+          "22:28"
+        ],
+        [
+          "2026-11-21",
+          "SEA",
+          1,
+          "19:29"
+        ],
+        [
+          "2026-11-17",
+          "CGY",
+          0,
+          "23:10"
+        ],
+        [
+          "2026-11-15",
+          "NSH",
+          2,
+          "19:28"
+        ],
+        [
+          "2026-11-14",
+          "UTA",
+          1,
+          "21:57"
+        ],
+        [
+          "2026-11-11",
+          "PIT",
+          1,
+          "25:14"
+        ]
+      ],
+      "market": "Assists",
+      "marketnote": "San Jose scored on 10 of its last 27 power plays. If that pace slows and Vegas limits rush chances, Smith and the other finishers may have very little to work with.",
+      "matchup": [
+        [
+          "SJS 5v5 xGF",
+          "2.30",
+          "2.34",
+          "2.39",
+          "2.30",
+          "2.10"
+        ],
+        [
+          "VGK 5v5 xGA",
+          "2.27",
+          "2.29",
+          "2.43",
+          "2.16",
+          "2.11"
+        ],
+        [
+          "SJS 5v5 shots for",
+          "25.67",
+          "26.14",
+          "25.34",
+          "26.89",
+          "24.12"
+        ],
+        [
+          "VGK 5v5 shots against",
+          "23.17",
+          "22.79",
+          "23.06",
+          "22.52",
+          "24.22"
+        ],
+        [
+          "SJS PP xGF",
+          "6.26",
+          "6.66",
+          "6.29",
+          "7.23",
+          "5.30"
+        ],
+        [
+          "VGK PK xGA",
+          "7.77",
+          "8.90",
+          "8.49",
+          "9.30",
+          "6.93"
+        ]
+      ],
+      "origin": "Single",
+      "player": "Macklin Celebrini",
+      "player_id": 8484801,
+      "price": -125,
+      "price_text": "BetMGM -125 requires 55.6% to break even. He cleared the line in 24 of 38 appearances this season and 16 of the last 20. I put more weight on the season number than on an eight-game streak.",
+      "sections": [
+        [
+          "Who is creating the goal?",
+          "Celebrini had nine primary assists in his last ten games, up from four in the previous ten. Six of those nine came at five-on-five. San Jose generated 0.88 expected goals per game with him on the ice at that strength, up from 0.77. He projects between Ivar Stenberg and Will Smith. Smith’s individual five-on-five xG rose from 0.11 to 0.26 per game across those same ten-game windows."
+        ],
+        [
+          "Why I prefer the assist to a power-play point",
+          "Vegas allowed just 22.52 shots and 2.16 expected goals per 60 at five-on-five in its last ten. Adin Hill was the projected starter at .904. The opening is on the kill, where Vegas gave up 9.30 xG per 60. Celebrini and Smith share PP1, but Celebrini’s own five-on-four minutes fell from 3.90 to 2.51 per game. The assist can survive a night with few calls."
+        ],
+        [
+          "Power plays and penalty kills",
+          "SJS scored on 10 of 27 power plays in its last 10 games. VGK conceded 7 goals in 28 chances, a 75.0% kill. It gave up at least one in 5 of those 10 games."
+        ]
+      ],
+      "sources": [
+        [
+          "NHL log",
+          "https://api-web.nhle.com/v1/player/8484801/game-log/20262027/2"
+        ],
+        [
+          "MoneyPuck",
+          "https://moneypuck.com/data.htm"
+        ],
+        [
+          "Price",
+          "https://betsharp.com/nhl/player/macklin-celebrini"
+        ],
+        [
+          "Lines",
+          "https://www.dailyfaceoff.com/teams/san-jose-sharks/line-combinations"
+        ],
+        [
+          "Goalies",
+          "https://www.dailyfaceoff.com/starting-goalies/2026-12-26"
+        ],
+        [
+          "NHL schedule",
+          "https://api-web.nhle.com/v1/schedule/2026-12-26"
+        ],
+        [
+          "NHL projected lineups",
+          "https://www.nhl.com/news/nhl-lineup-projections-2026-27-season"
+        ],
+        [
+          "San Jose lineup update",
+          "https://www.rotowire.com/betting/nhl/game/sharks-vs-golden-knights-odds-2026-12-26-2999425"
+        ]
+      ],
+      "tag": "Top single",
+      "test": "The season check uses all 38 appearances through 2026-12-22 against the same line. The last 10 and the prior 10 are disjoint. These rates describe past games. No historical odds or projected win rate were used. The official special-teams totals use the morning NHL records, verified against the afternoon game list after the repeat request was rate-limited. Lines and goalies reflect pregame reports.",
+      "trend": [
+        [
+          "Hits",
+          "7/10",
+          "9/10"
+        ],
+        [
+          "5v5 minutes/game",
+          "15.88",
+          "16.42"
+        ],
+        [
+          "5v5 shots/game",
+          "2.30",
+          "1.80"
+        ],
+        [
+          "5v5 individual xG/game",
+          "0.30",
+          "0.23"
+        ],
+        [
+          "5v5 on-ice xGF/game",
+          "0.77",
+          "0.88"
+        ],
+        [
+          "5v4 minutes/game",
+          "3.90",
+          "2.51"
+        ],
+        [
+          "5v4 on-ice xGF/game",
+          "0.37",
+          "0.30"
+        ],
+        [
+          "All attempts/game",
+          "6.30",
+          "6.00"
+        ],
+        [
+          "All primary assists",
+          "4.00",
+          "9.00"
+        ]
+      ]
+    },
+    {
+      "book": "BetMGM",
+      "forms": [
+        [
+          "L5",
+          "4/5",
+          "80.0%",
+          "1.00"
+        ],
+        [
+          "L10",
+          "7/10",
+          "70.0%",
+          "0.80"
+        ],
+        [
+          "L20",
+          "16/20",
+          "80.0%",
+          "1.00"
+        ],
+        [
+          "Season",
+          "27/33",
+          "81.8%",
+          "1.00"
+        ]
+      ],
+      "game": "WPG@MIN",
+      "game_id": 2026020608,
+      "id": "2026-12-26-02",
+      "intro": "Hughes has assisted in 27 of 33 appearances. Winnipeg’s recent decline at five-on-five gives him a way to extend that production on ordinary shifts.",
+      "line": 0.5,
+      "log": [
+        [
+          "2026-12-22",
+          "LAK",
+          0,
+          "25:45"
+        ],
+        [
+          "2026-12-19",
+          "MTL",
+          2,
+          "30:20"
+        ],
+        [
+          "2026-12-18",
+          "ANA",
+          1,
+          "29:04"
+        ],
+        [
+          "2026-12-15",
+          "TOR",
+          1,
+          "31:51"
+        ],
+        [
+          "2026-12-12",
+          "WPG",
+          1,
+          "27:44"
+        ],
+        [
+          "2026-12-10",
+          "CBJ",
+          0,
+          "30:54"
+        ],
+        [
+          "2026-12-08",
+          "EDM",
+          0,
+          "27:50"
+        ],
+        [
+          "2026-12-05",
+          "PHI",
+          1,
+          "26:54"
+        ],
+        [
+          "2026-12-03",
+          "LAK",
+          1,
+          "28:35"
+        ],
+        [
+          "2026-11-19",
+          "CGY",
+          1,
+          "23:42"
+        ],
+        [
+          "2026-11-17",
+          "NSH",
+          2,
+          "26:30"
+        ],
+        [
+          "2026-11-14",
+          "BOS",
+          1,
+          "25:12"
+        ],
+        [
+          "2026-11-12",
+          "TOR",
+          1,
+          "28:29"
+        ],
+        [
+          "2026-11-10",
+          "MTL",
+          1,
+          "29:28"
+        ],
+        [
+          "2026-11-07",
+          "TBL",
+          1,
+          "29:29"
+        ],
+        [
+          "2026-11-06",
+          "SJS",
+          2,
+          "31:00"
+        ],
+        [
+          "2026-11-03",
+          "PHI",
+          1,
+          "29:47"
+        ],
+        [
+          "2026-11-01",
+          "WSH",
+          0,
+          "29:41"
+        ],
+        [
+          "2026-10-29",
+          "NYI",
+          1,
+          "33:41"
+        ],
+        [
+          "2026-10-27",
+          "UTA",
+          2,
+          "29:54"
+        ]
+      ],
+      "market": "Assists",
+      "marketnote": "Winnipeg improved to 2.66 xGA per 60 over the last five. Hughes lost 1.76 minutes of five-on-four time per game versus the previous ten. At this price, even a modest dip in assists matters.",
+      "matchup": [
+        [
+          "MIN 5v5 xGF",
+          "2.60",
+          "2.56",
+          "2.22",
+          "2.88",
+          "3.00"
+        ],
+        [
+          "WPG 5v5 xGA",
+          "2.69",
+          "2.83",
+          "2.39",
+          "3.28",
+          "2.66"
+        ],
+        [
+          "MIN 5v5 shots for",
+          "27.44",
+          "27.65",
+          "24.98",
+          "30.13",
+          "34.02"
+        ],
+        [
+          "WPG 5v5 shots against",
+          "27.51",
+          "28.46",
+          "25.52",
+          "31.50",
+          "30.35"
+        ],
+        [
+          "MIN PP xGF",
+          "8.13",
+          "7.10",
+          "5.95",
+          "8.67",
+          "8.17"
+        ],
+        [
+          "WPG PK xGA",
+          "9.72",
+          "9.50",
+          "9.43",
+          "9.56",
+          "12.81"
+        ]
+      ],
+      "origin": "Single",
+      "player": "Quinn Hughes",
+      "player_id": 8480800,
+      "price": -190,
+      "price_text": "BetMGM -190 requires 65.5% to break even. The last ten went 7 for 10, only a few percentage points above the price. The stronger case is the 16 for 20 record backed by sustained minutes.",
+      "sections": [
+        [
+          "Why the minutes matter",
+          "Hughes projects alongside Jared Spurgeon and runs Minnesota’s first power play. He averaged 24.09 minutes at five-on-five alone in the last ten games, up from 23.18. He had five primary assists in each stretch even as his secondary assists fell from seven to three. His five-on-five on-ice expected goals stayed above one per game in both windows."
+        ],
+        [
+          "Winnipeg is giving up more than extra shots",
+          "The Jets went from 25.52 to 31.50 shots allowed per 60 at five-on-five across the two ten-game windows. Their expected goals against also rose from 2.39 to 3.28. Minnesota generated 2.88 xG per 60 in the newer window. Confirmed starter Stuart Skinner brings a .895 save percentage. On special teams, Winnipeg allowed 9.56 xG per 60 at four-on-five."
+        ],
+        [
+          "Power plays and penalty kills",
+          "MIN scored on 6 of 24 power plays in its last 10 games. WPG conceded 5 goals in 28 chances, a 82.1% kill. It gave up at least one in 4 of those 10 games."
+        ]
+      ],
+      "sources": [
+        [
+          "NHL log",
+          "https://api-web.nhle.com/v1/player/8480800/game-log/20262027/2"
+        ],
+        [
+          "MoneyPuck",
+          "https://moneypuck.com/data.htm"
+        ],
+        [
+          "Price",
+          "https://betsharp.com/nhl/player/quinn-hughes"
+        ],
+        [
+          "Lines",
+          "https://www.dailyfaceoff.com/teams/minnesota-wild/line-combinations"
+        ],
+        [
+          "Goalies",
+          "https://www.dailyfaceoff.com/starting-goalies/2026-12-26"
+        ],
+        [
+          "NHL schedule",
+          "https://api-web.nhle.com/v1/schedule/2026-12-26"
+        ],
+        [
+          "NHL projected lineups",
+          "https://www.nhl.com/news/nhl-lineup-projections-2026-27-season"
+        ]
+      ],
+      "tag": "Highest season hit rate on the card",
+      "test": "The season check uses all 33 appearances through 2026-12-22 against the same line. The last 10 and the prior 10 are disjoint. These rates describe past games. No historical odds or projected win rate were used. The official special-teams totals use the morning NHL records, verified against the afternoon game list after the repeat request was rate-limited. Lines and goalies reflect pregame reports.",
+      "trend": [
+        [
+          "Hits",
+          "9/10",
+          "7/10"
+        ],
+        [
+          "5v5 minutes/game",
+          "23.18",
+          "24.09"
+        ],
+        [
+          "5v5 shots/game",
+          "1.90",
+          "2.00"
+        ],
+        [
+          "5v5 individual xG/game",
+          "0.11",
+          "0.12"
+        ],
+        [
+          "5v5 on-ice xGF/game",
+          "1.05",
+          "1.02"
+        ],
+        [
+          "5v4 minutes/game",
+          "4.96",
+          "3.20"
+        ],
+        [
+          "5v4 on-ice xGF/game",
+          "0.63",
+          "0.42"
+        ],
+        [
+          "All attempts/game",
+          "5.30",
+          "7.10"
+        ],
+        [
+          "All primary assists",
+          "5.00",
+          "5.00"
+        ]
+      ]
+    },
+    {
+      "book": "BetMGM",
+      "forms": [
+        [
+          "L5",
+          "2/5",
+          "40.0%",
+          "0.40"
+        ],
+        [
+          "L10",
+          "5/10",
+          "50.0%",
+          "0.50"
+        ],
+        [
+          "L20",
+          "9/20",
+          "45.0%",
+          "0.50"
+        ],
+        [
+          "Season",
+          "17/36",
+          "47.2%",
+          "0.53"
+        ]
+      ],
+      "game": "PIT@CAR",
+      "game_id": 2026020606,
+      "id": "2026-12-26-03",
+      "intro": "Aho scored in five of his last ten games. Three goals came at five-on-five, where Carolina has generated 34.33 shots and 3.45 expected goals per 60 over its last ten.",
+      "line": 0.5,
+      "log": [
+        [
+          "2026-12-21",
+          "VGK",
+          0,
+          "19:51"
+        ],
+        [
+          "2026-12-18",
+          "COL",
+          1,
+          "22:57"
+        ],
+        [
+          "2026-12-17",
+          "UTA",
+          0,
+          "16:51"
+        ],
+        [
+          "2026-12-15",
+          "CBJ",
+          1,
+          "17:41"
+        ],
+        [
+          "2026-12-13",
+          "BOS",
+          0,
+          "17:04"
+        ],
+        [
+          "2026-12-11",
+          "NYI",
+          1,
+          "20:21"
+        ],
+        [
+          "2026-12-08",
+          "NYR",
+          1,
+          "16:24"
+        ],
+        [
+          "2026-12-05",
+          "TOR",
+          0,
+          "20:43"
+        ],
+        [
+          "2026-12-03",
+          "CBJ",
+          0,
+          "24:24"
+        ],
+        [
+          "2026-11-30",
+          "NYR",
+          1,
+          "19:27"
+        ],
+        [
+          "2026-11-28",
+          "OTT",
+          1,
+          "20:22"
+        ],
+        [
+          "2026-11-25",
+          "TBL",
+          0,
+          "19:21"
+        ],
+        [
+          "2026-11-22",
+          "NYR",
+          0,
+          "17:05"
+        ],
+        [
+          "2026-11-21",
+          "EDM",
+          1,
+          "20:40"
+        ],
+        [
+          "2026-11-19",
+          "MTL",
+          0,
+          "21:08"
+        ],
+        [
+          "2026-11-14",
+          "SEA",
+          0,
+          "18:50"
+        ],
+        [
+          "2026-11-12",
+          "SEA",
+          2,
+          "17:53"
+        ],
+        [
+          "2026-11-07",
+          "CHI",
+          1,
+          "14:54"
+        ],
+        [
+          "2026-11-05",
+          "NYI",
+          0,
+          "22:09"
+        ],
+        [
+          "2026-11-03",
+          "NSH",
+          0,
+          "20:51"
+        ]
+      ],
+      "market": "Goal",
+      "marketnote": "Aho averaged just 0.11 individual xG per game at five-on-four in the last ten. The NHL credits three shots on Dec 8 and MoneyPuck four. Both credit one goal. Official NHL logs determine every hit.",
+      "matchup": [
+        [
+          "CAR 5v5 xGF",
+          "3.30",
+          "3.38",
+          "3.31",
+          "3.45",
+          "3.03"
+        ],
+        [
+          "PIT 5v5 xGA",
+          "2.53",
+          "2.42",
+          "2.34",
+          "2.48",
+          "2.70"
+        ],
+        [
+          "CAR 5v5 shots for",
+          "32.84",
+          "33.78",
+          "33.25",
+          "34.33",
+          "35.00"
+        ],
+        [
+          "PIT 5v5 shots against",
+          "25.99",
+          "26.24",
+          "25.94",
+          "26.53",
+          "27.74"
+        ],
+        [
+          "CAR PP xGF",
+          "9.40",
+          "9.85",
+          "9.27",
+          "10.38",
+          "6.96"
+        ],
+        [
+          "PIT PK xGA",
+          "8.01",
+          "7.66",
+          "7.63",
+          "7.70",
+          "7.99"
+        ]
+      ],
+      "origin": "Single",
+      "player": "Sebastian Aho",
+      "player_id": 8478427,
+      "price": 150,
+      "price_text": "BetMGM +150 requires 40.0% to break even. He scored in 17 of 36 games this season and 9 of 20 recently. The comparison with the price is promising, though the margin is small over 20 games.",
+      "sections": [
+        [
+          "More shots on target",
+          "MoneyPuck has Aho at 2.0 five-on-five shots per game, up from 1.2 in the previous ten, with 5.9 attempts per game at all strengths in both periods. His five-on-five individual xG actually slipped from 0.20 to 0.17 per game. The case rests on getting more pucks through to Arturs Silovs, confirmed with a .880 save percentage."
+        ],
+        [
+          "Which chances matter",
+          "Aho centers William Carrier and Andrei Svechnikov in Carolina’s projection and stays on PP1. Pittsburgh allowed 2.48 xG per 60 at five-on-five and 7.70 on the kill in its last ten. Carolina generated 10.38 on the power play, but Pittsburgh faced just 23 opportunities. Aho’s all-strength xG of 0.46 per game includes situations outside five-on-five and five-on-four. Those two alone account for 0.28."
+        ],
+        [
+          "Power plays and penalty kills",
+          "CAR scored on 9 of 33 power plays in its last 10 games. PIT conceded 4 goals in 23 chances, a 82.6% kill. It gave up at least one in 4 of those 10 games."
+        ]
+      ],
+      "sources": [
+        [
+          "NHL log",
+          "https://api-web.nhle.com/v1/player/8478427/game-log/20262027/2"
+        ],
+        [
+          "MoneyPuck",
+          "https://moneypuck.com/data.htm"
+        ],
+        [
+          "Price",
+          "https://betsharp.com/nhl/player/sebastian-aho"
+        ],
+        [
+          "Lines",
+          "https://www.nhl.com/hurricanes/news/projected-lineup-december-26-vs-pittsburgh"
+        ],
+        [
+          "Goalies",
+          "https://www.dailyfaceoff.com/starting-goalies/2026-12-26"
+        ],
+        [
+          "NHL schedule",
+          "https://api-web.nhle.com/v1/schedule/2026-12-26"
+        ],
+        [
+          "NHL projected lineups",
+          "https://www.nhl.com/news/nhl-lineup-projections-2026-27-season"
+        ]
+      ],
+      "tag": "Goal scorer",
+      "test": "The season check uses all 36 appearances through 2026-12-21 against the same line. The last 10 and the prior 10 are disjoint. These rates describe past games. No historical odds or projected win rate were used. The official special-teams totals use the morning NHL records, verified against the afternoon game list after the repeat request was rate-limited. Lines and goalies reflect pregame reports.",
+      "trend": [
+        [
+          "Hits",
+          "4/10",
+          "5/10"
+        ],
+        [
+          "5v5 minutes/game",
+          "13.39",
+          "12.90"
+        ],
+        [
+          "5v5 shots/game",
+          "1.20",
+          "2.00"
+        ],
+        [
+          "5v5 individual xG/game",
+          "0.20",
+          "0.17"
+        ],
+        [
+          "5v5 on-ice xGF/game",
+          "0.82",
+          "0.71"
+        ],
+        [
+          "5v4 minutes/game",
+          "3.13",
+          "3.38"
+        ],
+        [
+          "5v4 on-ice xGF/game",
+          "0.49",
+          "0.61"
+        ],
+        [
+          "All attempts/game",
+          "5.90",
+          "5.90"
+        ],
+        [
+          "All primary assists",
+          "5.00",
+          "6.00"
+        ]
+      ]
+    },
+    {
+      "book": "FanDuel",
+      "forms": [
+        [
+          "L5",
+          "3/5",
+          "60.0%",
+          "1.40"
+        ],
+        [
+          "L10",
+          "6/10",
+          "60.0%",
+          "1.40"
+        ],
+        [
+          "L20",
+          "7/20",
+          "35.0%",
+          "0.95"
+        ],
+        [
+          "Season",
+          "11/32",
+          "34.4%",
+          "1.09"
+        ]
+      ],
+      "game": "TOR@MTL",
+      "game_id": 2026020604,
+      "id": "2026-12-26-04",
+      "intro": "Suzuki recorded two points in six of his last ten games after just one such game in the previous ten. Four of the six recent hits included at least one power-play point.",
+      "line": 1.5,
+      "log": [
+        [
+          "2026-12-22",
+          "CBJ",
+          0,
+          "20:45"
+        ],
+        [
+          "2026-12-19",
+          "MIN",
+          2,
+          "17:31"
+        ],
+        [
+          "2026-12-18",
+          "BUF",
+          2,
+          "20:23"
+        ],
+        [
+          "2026-12-14",
+          "EDM",
+          1,
+          "19:43"
+        ],
+        [
+          "2026-12-12",
+          "CBJ",
+          2,
+          "17:28"
+        ],
+        [
+          "2026-12-10",
+          "ANA",
+          2,
+          "19:12"
+        ],
+        [
+          "2026-12-08",
+          "VGK",
+          2,
+          "20:31"
+        ],
+        [
+          "2026-12-06",
+          "OTT",
+          1,
+          "21:04"
+        ],
+        [
+          "2026-12-05",
+          "FLA",
+          2,
+          "20:01"
+        ],
+        [
+          "2026-12-02",
+          "TBL",
+          0,
+          "22:40"
+        ],
+        [
+          "2026-11-30",
+          "UTA",
+          0,
+          "20:39"
+        ],
+        [
+          "2026-11-28",
+          "VGK",
+          1,
+          "17:43"
+        ],
+        [
+          "2026-11-25",
+          "COL",
+          0,
+          "17:27"
+        ],
+        [
+          "2026-11-23",
+          "LAK",
+          0,
+          "21:16"
+        ],
+        [
+          "2026-11-21",
+          "PHI",
+          0,
+          "19:56"
+        ],
+        [
+          "2026-11-19",
+          "CAR",
+          2,
+          "20:38"
+        ],
+        [
+          "2026-11-18",
+          "NJD",
+          1,
+          "19:37"
+        ],
+        [
+          "2026-11-16",
+          "NYR",
+          0,
+          "21:25"
+        ],
+        [
+          "2026-11-14",
+          "COL",
+          1,
+          "19:57"
+        ],
+        [
+          "2026-11-12",
+          "BOS",
+          0,
+          "19:55"
+        ]
+      ],
+      "market": "Points",
+      "marketnote": "His last five games produced just five shots on goal. The 6-for-10 run can cool quickly if the first unit gets only one or two chances. His season rate is the closest of the four picks to its break-even price.",
+      "matchup": [
+        [
+          "MTL 5v5 xGF",
+          "2.61",
+          "2.51",
+          "2.40",
+          "2.62",
+          "2.26"
+        ],
+        [
+          "TOR 5v5 xGA",
+          "2.49",
+          "2.40",
+          "2.31",
+          "2.49",
+          "2.97"
+        ],
+        [
+          "MTL 5v5 shots for",
+          "25.73",
+          "25.14",
+          "26.60",
+          "23.65",
+          "20.20"
+        ],
+        [
+          "TOR 5v5 shots against",
+          "27.29",
+          "26.59",
+          "25.29",
+          "27.88",
+          "29.68"
+        ],
+        [
+          "MTL PP xGF",
+          "7.39",
+          "7.67",
+          "6.68",
+          "8.57",
+          "6.07"
+        ],
+        [
+          "TOR PK xGA",
+          "8.29",
+          "8.12",
+          "7.44",
+          "8.66",
+          "9.91"
+        ]
+      ],
+      "origin": "Longshot",
+      "player": "Nick Suzuki",
+      "player_id": 8480018,
+      "price": 215,
+      "price_text": "FanDuel +215 requires 31.7% to break even. Seven of 20 and 11 of 32 are close to break-even here. The case for taking the longer price depends on Montreal retaining that first-unit workload.",
+      "sections": [
+        [
+          "What changed in Montreal",
+          "Five-on-five creation barely moved, from 0.72 to 0.74 on-ice xG per game. On the power play, Suzuki’s five-on-four minutes rose from 2.68 to 3.56 per game and on-ice xG climbed from 0.30 to 0.54. He projects with Cole Caufield and Juraj Slafkovsky at even strength and on PP1. A pass to either winger can supply the first point."
+        ],
+        [
+          "Where the second point could come from",
+          "Toronto conceded nine goals on 29 penalty kills over its last ten. Its four-on-five xGA per 60 reached 9.91 in the last five. Montreal generated 8.57 on the power play in its last ten, but only 6.07 over five games. Toronto also allowed 2.97 xG per 60 at five-on-five in its last five. Anthony Stolarz, reported to start at .907, makes the second point a tougher ask."
+        ],
+        [
+          "Power plays and penalty kills",
+          "MTL scored on 8 of 30 power plays in its last 10 games. TOR conceded 9 goals in 29 chances, a 69.0% kill. It gave up at least one in 6 of those 10 games."
+        ]
+      ],
+      "sources": [
+        [
+          "NHL log",
+          "https://api-web.nhle.com/v1/player/8480018/game-log/20262027/2"
+        ],
+        [
+          "MoneyPuck",
+          "https://moneypuck.com/data.htm"
+        ],
+        [
+          "Price",
+          "https://www.optimal-bet.com/nhl/players/4210e706-2fba-46f7-b341-f83faac8f3aa/nick-suzuki/points"
+        ],
+        [
+          "Lines",
+          "https://www.dailyfaceoff.com/teams/montreal-canadiens/line-combinations"
+        ],
+        [
+          "Goalies",
+          "https://www.dailyfaceoff.com/starting-goalies/2026-12-26"
+        ],
+        [
+          "NHL schedule",
+          "https://api-web.nhle.com/v1/schedule/2026-12-26"
+        ],
+        [
+          "NHL projected lineups",
+          "https://www.nhl.com/news/nhl-lineup-projections-2026-27-season"
+        ],
+        [
+          "Stolarz starter report",
+          "https://www.rotowire.com/hockey/headlines/anthony-stolarz-news-starting-in-montreal-604813"
+        ],
+        [
+          "Montreal preview",
+          "https://www.nhl.com/news/toronto-maple-leafs-montreal-canadiens-game-preview-december-26-2026"
+        ]
+      ],
+      "tag": "Longshot · two points",
+      "test": "The season check uses all 32 appearances through 2026-12-22 against the same line. The last 10 and the prior 10 are disjoint. These rates describe past games. No historical odds or projected win rate were used. The official special-teams totals use the morning NHL records, verified against the afternoon game list after the repeat request was rate-limited. Lines and goalies reflect pregame reports.",
+      "trend": [
+        [
+          "Hits",
+          "1/10",
+          "6/10"
+        ],
+        [
+          "5v5 minutes/game",
+          "15.68",
+          "14.94"
+        ],
+        [
+          "5v5 shots/game",
+          "1.50",
+          "1.10"
+        ],
+        [
+          "5v5 individual xG/game",
+          "0.20",
+          "0.13"
+        ],
+        [
+          "5v5 on-ice xGF/game",
+          "0.72",
+          "0.74"
+        ],
+        [
+          "5v4 minutes/game",
+          "2.68",
+          "3.56"
+        ],
+        [
+          "5v4 on-ice xGF/game",
+          "0.30",
+          "0.54"
+        ],
+        [
+          "All attempts/game",
+          "5.10",
+          "4.00"
+        ],
+        [
+          "All primary assists",
+          "2.00",
+          "5.00"
+        ]
+      ]
+    }
+  ],
+  "written_utc": "2026-12-26T20:26:49Z"
+}

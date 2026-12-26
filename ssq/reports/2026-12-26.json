@@ -1,0 +1,362 @@
+{
+  "combos": [
+    {
+      "kind": "Parlay",
+      "note": "Three games. Aho can score or assist, while Hughes and Celebrini each need an assist. All three play on their first power play. The main risk is paying for a high hit rate on the Carolina leg.",
+      "refs": [
+        "mack",
+        "hughes",
+        "ahoP"
+      ],
+      "title": "Two assists and a Carolina point"
+    },
+    {
+      "kind": "SGP",
+      "note": "Celebrini assisted and Smith scored a point in 5 of 5, 8 of 10 and 12 of 20 shared games. A Smith goal from Celebrini covers both. Eichel needs a separate power-play point against a Sharks kill that conceded in eight of ten. The shared counts cover the Sharks pair only.",
+      "refs": [
+        "mack",
+        "smith",
+        "eichel"
+      ],
+      "title": "San Jose’s first line and the Vegas power play"
+    },
+    {
+      "kind": "SGP+",
+      "note": "The Minnesota pair hit together in 3 of 5, 6 of 10 and 13 of 20 shared games. A Boldy goal from Hughes would do it, but they can also score on separate plays. Aho has to finish in Carolina. These legs overlap the singles.",
+      "refs": [
+        "hughes",
+        "boldy",
+        "aho"
+      ],
+      "title": "Hughes to Boldy, plus an Aho goal"
+    }
+  ],
+  "date": "2026-12-26",
+  "extra": [
+    "hughes",
+    "ahoP",
+    "smith",
+    "eichel",
+    "boldy"
+  ],
+  "locked_utc": "2026-12-26T20:26:49Z",
+  "schema": 1,
+  "tickets": [
+    {
+      "book": "BetMGM",
+      "category": "Single",
+      "date": "2026-12-26",
+      "hits": [
+        5,
+        9,
+        16
+      ],
+      "id": "mack",
+      "legs": [
+        {
+          "game": "VGK@SJS",
+          "game_id": 2026020611,
+          "line": 0.5,
+          "market": "Assists",
+          "odds_utc": "2026-12-26T20:26:47Z",
+          "player": "Macklin Celebrini",
+          "player_id": 8484801,
+          "start_utc": "2026-12-27T03:00:00Z",
+          "team": "SJS"
+        }
+      ],
+      "locked_utc": "2026-12-26T20:26:49Z",
+      "odds": -125,
+      "rationale": "Celebrini has an assist in eight straight games. What makes the price interesting is how often he can get there without a penalty. He recorded a non-power-play assist in seven of his last ten games.",
+      "source": "https://betsharp.com/nhl/player/macklin-celebrini"
+    },
+    {
+      "book": "BetMGM",
+      "category": "Single",
+      "date": "2026-12-26",
+      "hits": [
+        4,
+        7,
+        16
+      ],
+      "id": "hughes",
+      "legs": [
+        {
+          "game": "WPG@MIN",
+          "game_id": 2026020608,
+          "line": 0.5,
+          "market": "Assists",
+          "odds_utc": "2026-12-26T20:26:47Z",
+          "player": "Quinn Hughes",
+          "player_id": 8480800,
+          "start_utc": "2026-12-27T00:00:00Z",
+          "team": "MIN"
+        }
+      ],
+      "locked_utc": "2026-12-26T20:26:49Z",
+      "odds": -190,
+      "rationale": "Hughes has assisted in 27 of 33 appearances. Winnipeg’s recent decline at five-on-five gives him a way to extend that production on ordinary shifts.",
+      "source": "https://betsharp.com/nhl/player/quinn-hughes"
+    },
+    {
+      "book": "BetMGM",
+      "category": "Single",
+      "date": "2026-12-26",
+      "hits": [
+        2,
+        5,
+        9
+      ],
+      "id": "aho",
+      "legs": [
+        {
+          "game": "PIT@CAR",
+          "game_id": 2026020606,
+          "line": 0.5,
+          "market": "Goal",
+          "odds_utc": "2026-12-26T20:26:47Z",
+          "player": "Sebastian Aho",
+          "player_id": 8478427,
+          "start_utc": "2026-12-27T00:00:00Z",
+          "team": "CAR"
+        }
+      ],
+      "locked_utc": "2026-12-26T20:26:49Z",
+      "odds": 150,
+      "rationale": "Aho scored in five of his last ten games. Three goals came at five-on-five, where Carolina has generated 34.33 shots and 3.45 expected goals per 60 over its last ten.",
+      "source": "https://betsharp.com/nhl/player/sebastian-aho"
+    },
+    {
+      "book": "FanDuel",
+      "category": "Single",
+      "date": "2026-12-26",
+      "hits": [
+        3,
+        6,
+        7
+      ],
+      "id": "suzuki",
+      "legs": [
+        {
+          "game": "TOR@MTL",
+          "game_id": 2026020604,
+          "line": 1.5,
+          "market": "Points",
+          "odds_utc": "2026-12-26T20:26:47Z",
+          "player": "Nick Suzuki",
+          "player_id": 8480018,
+          "start_utc": "2026-12-27T00:00:00Z",
+          "team": "MTL"
+        }
+      ],
+      "locked_utc": "2026-12-26T20:26:49Z",
+      "odds": 215,
+      "rationale": "Suzuki recorded two points in six of his last ten games after just one such game in the previous ten. Four of the six recent hits included at least one power-play point.",
+      "source": "https://www.optimal-bet.com/nhl/players/4210e706-2fba-46f7-b341-f83faac8f3aa/nick-suzuki/points"
+    },
+    {
+      "book": "BetMGM",
+      "category": "Single",
+      "date": "2026-12-26",
+      "hits": [
+        5,
+        8,
+        18
+      ],
+      "id": "quinnP",
+      "legs": [
+        {
+          "game": "WPG@MIN",
+          "game_id": 2026020608,
+          "line": 0.5,
+          "market": "Points",
+          "odds_utc": "2026-12-26T20:26:47Z",
+          "player": "Quinn Hughes",
+          "player_id": 8480800,
+          "start_utc": "2026-12-27T00:00:00Z",
+          "team": "MIN"
+        }
+      ],
+      "locked_utc": "2026-12-26T20:26:49Z",
+      "odds": -235,
+      "rationale": "A goal also counts here. Hughes had a point in 18 of 20 and Winnipeg conceded 3.28 five-on-five xG per 60 over ten.",
+      "source": "https://betsharp.com/nhl/player/quinn-hughes"
+    },
+    {
+      "book": "BetRivers",
+      "category": "Single",
+      "date": "2026-12-26",
+      "hits": [
+        4,
+        7,
+        14
+      ],
+      "id": "kuch",
+      "legs": [
+        {
+          "game": "TBL@FLA",
+          "game_id": 2026020601,
+          "line": 2.5,
+          "market": "SOG",
+          "odds_utc": "2026-12-26T20:26:47Z",
+          "player": "Nikita Kucherov",
+          "player_id": 8476453,
+          "start_utc": "2026-12-26T23:00:00Z",
+          "team": "TBL"
+        }
+      ],
+      "locked_utc": "2026-12-26T20:26:49Z",
+      "odds": -155,
+      "rationale": "Kucherov put three shots on goal in 14 of 20 games, seven in each ten-game block. He averaged 6.6 attempts in his last ten. Florida allowed 26.67 shots per 60 at five-on-five. The season hit rate of 17 in 30 trails this price.",
+      "source": "https://betsharp.com/nhl/player/nikita-kucherov"
+    },
+    {
+      "book": "BetMGM",
+      "category": "Single",
+      "date": "2026-12-26",
+      "hits": [
+        2,
+        7,
+        9
+      ],
+      "id": "mackPP",
+      "legs": [
+        {
+          "game": "VGK@SJS",
+          "game_id": 2026020611,
+          "line": 0.5,
+          "market": "PPP",
+          "odds_utc": "2026-12-26T20:26:47Z",
+          "player": "Macklin Celebrini",
+          "player_id": 8484801,
+          "start_utc": "2026-12-27T03:00:00Z",
+          "team": "SJS"
+        }
+      ],
+      "locked_utc": "2026-12-26T20:26:49Z",
+      "odds": 180,
+      "rationale": "Celebrini has seven power-play hits in ten games but only two in his prior ten. Vegas conceded 9.30 four-on-five xG per 60 over ten. His reduced minutes make this a secondary option.",
+      "source": "https://betsharp.com/nhl/player/macklin-celebrini"
+    },
+    {
+      "book": "BetMGM",
+      "category": "Single",
+      "date": "2026-12-26",
+      "hits": [
+        4,
+        8,
+        16
+      ],
+      "id": "ahoP",
+      "legs": [
+        {
+          "game": "PIT@CAR",
+          "game_id": 2026020606,
+          "line": 0.5,
+          "market": "Points",
+          "odds_utc": "2026-12-26T20:26:47Z",
+          "player": "Sebastian Aho",
+          "player_id": 8478427,
+          "start_utc": "2026-12-27T00:00:00Z",
+          "team": "CAR"
+        }
+      ],
+      "locked_utc": "2026-12-26T20:26:49Z",
+      "odds": -275,
+      "rationale": "Aho had a point in eight games in each of his last two ten-game stretches. Either a goal or an assist counts, at a high cost.",
+      "source": "https://betsharp.com/nhl/player/sebastian-aho"
+    },
+    {
+      "book": "BetMGM",
+      "category": "Single",
+      "date": "2026-12-26",
+      "hits": [
+        5,
+        8,
+        14
+      ],
+      "id": "smith",
+      "legs": [
+        {
+          "game": "VGK@SJS",
+          "game_id": 2026020611,
+          "line": 0.5,
+          "market": "Points",
+          "odds_utc": "2026-12-26T20:26:48Z",
+          "player": "Will Smith",
+          "player_id": 8484227,
+          "start_utc": "2026-12-27T03:00:00Z",
+          "team": "SJS"
+        }
+      ],
+      "locked_utc": "2026-12-26T20:26:49Z",
+      "odds": -155,
+      "rationale": "Smith has a point in eight straight games and shares the top line and first unit with Celebrini. His five-on-five individual xG more than doubled over the last ten versus the previous ten.",
+      "source": "https://betsharp.com/nhl/player/will-smith"
+    },
+    {
+      "book": "BetMGM",
+      "category": "Single",
+      "date": "2026-12-26",
+      "hits": [
+        2,
+        4,
+        11
+      ],
+      "id": "eichel",
+      "legs": [
+        {
+          "game": "VGK@SJS",
+          "game_id": 2026020611,
+          "line": 0.5,
+          "market": "PPP",
+          "odds_utc": "2026-12-26T20:26:48Z",
+          "player": "Jack Eichel",
+          "player_id": 8478403,
+          "start_utc": "2026-12-27T03:00:00Z",
+          "team": "VGK"
+        }
+      ],
+      "locked_utc": "2026-12-26T20:26:49Z",
+      "odds": 115,
+      "rationale": "Eichel averaged 4.64 minutes at five-on-four and Vegas scored on 10 of 36 chances in its last ten. San Jose allowed 12 on 28. He had only four power-play hits in ten, so the matchup carries this leg.",
+      "source": "https://betsharp.com/nhl/player/jack-eichel"
+    },
+    {
+      "book": "BetMGM",
+      "category": "Single",
+      "date": "2026-12-26",
+      "hits": [
+        3,
+        7,
+        14
+      ],
+      "id": "boldy",
+      "legs": [
+        {
+          "game": "WPG@MIN",
+          "game_id": 2026020608,
+          "line": 0.5,
+          "market": "Points",
+          "odds_utc": "2026-12-26T20:26:48Z",
+          "player": "Matt Boldy",
+          "player_id": 8481557,
+          "start_utc": "2026-12-27T00:00:00Z",
+          "team": "MIN"
+        }
+      ],
+      "locked_utc": "2026-12-26T20:26:49Z",
+      "odds": -250,
+      "rationale": "Boldy projects with Kaprizov and Eriksson Ek. His five-on-five on-ice xG climbed from 0.58 to 0.76 per game. He scored a point in seven of ten, close to the price.",
+      "source": "https://betsharp.com/nhl/player/matt-boldy"
+    }
+  ],
+  "top": [
+    "mack",
+    "quinnP",
+    "aho",
+    "suzuki",
+    "kuch",
+    "mackPP"
+  ]
+}
