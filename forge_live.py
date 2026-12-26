@@ -35,7 +35,12 @@ def _source(kind,day,hour):
                 if not i or b",2026," in line[:14]:source.write(line+b"\n")
             source.seek(0)
         else:source=io.BytesIO(response.content)
-        df=pd.read_csv(source,usecols=_COLS[kind].split(),compression=None if team else 'zip')
+    # Extra trial columns are optional. A feed without them must still support
+    # the eight original profiles and the power-play display.
+    required=set(_COLS[kind].split())
+    columns=required | ({"I_F_shotAttempts", "OnIce_F_shotAttempts"} if kind=="skaters" else set())
+    df=pd.read_csv(source,usecols=columns.__contains__,compression=None if team else 'zip')
+    if not required.issubset(df):raise ValueError("Incomplete Forge "+kind+" columns")
     return df[df.gameId.between(2026020001,2026029999)&(df.gameDate<int(day.replace('-','')))].sort_values('gameDate')
 
 def sources(day,official=None):
@@ -147,7 +152,7 @@ def matches(r,feat,day):
         found.append([name,m,line,q['odds'],q['book']])
     return found
 
-def capture(frame,day,official=None):
+def capture(frame,day,official=None,skater_report=None):
     now=datetime.now(timezone.utc)
     from zoneinfo import ZoneInfo
     if day!=now.astimezone(ZoneInfo('America/Chicago')).date().isoformat() or not '2026-12-19'<=day<'2027-05-01' or frame.empty:return frame
@@ -161,8 +166,14 @@ def capture(frame,day,official=None):
             if str(r.get('Date'))[:10]!=day or not checked<=stamp<start:vals.append('');continue
             vals.append(json.dumps(matches(r,feat,day),separators=(',',':')))
         except (TypeError,ValueError,KeyError):vals.append('')
-    return frame.assign(Forge_Version=VERSION,Forge_UTC=stamp.isoformat(),Forge_Matches=vals,
-                        Forge_Sources=','.join(sorted(src)))
+    original=frame.assign(Forge_Version=VERSION,Forge_UTC=stamp.isoformat(),Forge_Matches=vals,
+                          Forge_Sources=','.join(sorted(src)))
+    try:
+        from forge_trials import capture as capture_trials
+        return capture_trials(original,day,src,skater_report=skater_report)
+    except Exception:
+        _log.exception("Forge trial capture unavailable. Original profiles retained.")
+        return original
 
 def saved(r):
     if r.get('Forge_Version')!=VERSION:return []
@@ -199,49 +210,10 @@ def returns(frame):
                     'Units':round(units,2),'ROI':f'{units/n:+.1%}'})
     return out
 
-def render(st,frame):
-    now=pd.Timestamp.now(tz='UTC')
-    day=now.tz_convert('America/Chicago').date().isoformat()
-    if not '2026-12-19'<=day<'2027-05-01':return
-    groups={}
-    records={r[0]:r for r in RULES}
-    info={(h[0],h[1]):h[2:] for h in HISTORY}
-    gaps=set()
-    for r in frame.to_dict('records'):
-        if str(r.get('Date'))[:10]!=day:continue
-        if not now<pd.to_datetime(r.get('StartTimeUTC'),utc=True,errors='coerce'):continue
-        gaps.update({'skaters','teams','goalies','official'}-set(str(r.get('Forge_Sources')).split(',')))
-        for name,m,line,price,book in saved(r):
-            k=(r.get('Game_ID'),r.get('Player_ID'),m,line)
-            groups.setdefault(k,[]).append((name,price,book,r))
-    st.subheader(f'⚒ Forge · {len(groups)} pregame matches')
-    st.caption('Eight moves · saved prices · historical results through Dec 18, 2026. Multiple moves on one prop count as one card. Historical rates are not player probabilities.')
-    if gaps:st.warning('Incomplete Forge sources · '+', '.join(sorted(gaps))+'. Some matches may be unavailable.')
-    if not groups:st.caption('No qualifying pregame matches in this snapshot.')
-    def priority(x):
-        h,n,*_=info[records[x[0]][4],'Full']
-        return h/n,n
-    for group in sorted(groups.values(),key=lambda a:max(map(priority,a)),reverse=True):
-        name,price,book,r=max(group,key=priority)
-        _,m,line,floor,key,why=records[name]
-        h,n,games,units,roi,be,players=info[key,'Full']
-        with st.container(border=True):
-            st.write(f"**{r.get('Player')} · Over {line} {m} · {price:+.0f}** · {book}")
-            st.caption(str(r.get('Game',''))+' · Book break-even '+format(1/(1+(price/100 if price>0 else -100/price)),'.1%'))
-            st.write(f'**{name}** · {h:.0f}/{n:.0f} · {h/n:.1%} · {units:+.2f}u · {roi:+.1f}% ROI')
-            st.caption(why)
-            if m=="PPP":st.markdown(pp_panel(r),unsafe_allow_html=True)
-            with st.expander('Inspect · conditions, recent results and other matches'):
-                for move,*_ in sorted(group,key=priority,reverse=True):
-                    _,market,_,floor,key,why=records[move]
-                    gate='' if market=='PPP' else ('Green · '+(f'confidence ≥{floor} · ' if floor else ''))
-                    st.write('**'+move+'** · '+gate+why)
-                    if move=='Siege Chorus':
-                        st.caption('4v5 shots allowed/60 ≥52.8 season or ≥53.3 L10 or L10 xGA/60 ≥7.82. L10 PK minutes/game ≥3.7 or times shorthanded/game ≥3.1.')
-                    for sec,title in [('Full','Full'),('Current','Nov 27–Dec 18')]:
-                        h,n,games,units,roi,be,players=info[key,sec]
-                        st.caption(f'{title} · {h:.0f}/{n:.0f} · {h/n:.1%} · BE {be:.1f}% · {players:.0f} players · {games:.0f} games · {units:+.2f}u · {roi:+.1f}% ROI')
-    st.caption('Source · MoneyPuck.com and NHL game reports. Changes compare the last five appearances with the previous five. Missing inputs skip the affected move.')
+def render(st, frame, **options):
+    from forge_board import render as render_board
+    render_board(st, frame, **options)
+
 
 # Display only. These summaries are never passed to matches, capture or ranking.
 def _pp_windows(src,day):

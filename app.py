@@ -3553,7 +3553,7 @@ def filter_common(df: pd.DataFrame) -> pd.DataFrame:
 
     st.sidebar.subheader("Filters")
 
-    if page in {"⚔️ Warlords of the Night", "Scout Board", "🔥 Hot Players", "Points", "Assists", "SOG", "GOALS (0.5)", "Power Play"}:
+    if page in {"⚔️ Warlords of the Night", "⚒ Forge", "Scout Board", "🔥 Hot Players", "Points", "Assists", "SOG", "GOALS (0.5)", "Power Play"}:
         slots = frame_slots(out)
         labels = slot_options(slots)
         selected = st.sidebar.multiselect(
@@ -3610,7 +3610,7 @@ def filter_common(df: pd.DataFrame) -> pd.DataFrame:
             if sel_games:
                 out = out[out["Game"].astype(str).isin(sel_games)]
     # Only flagged plays
-    only_fire = st.sidebar.checkbox("Only 🔥 plays", value=False) if page != "🔥 Hot Players" else False
+    only_fire = st.sidebar.checkbox("Only 🔥 plays", value=False) if page not in {"🔥 Hot Players", "⚒ Forge"} else False
     if only_fire and "🔥" in out.columns:
         out = out[out["🔥"] == "🔥"]
 
@@ -4160,7 +4160,7 @@ def show_table(df: pd.DataFrame, cols: list[str], title: str):
 # Navigation
 page = st.sidebar.radio(
     "Page",
-    ["⚔️ Warlords of the Night", "SSQ 2.0 Picks", "Scout Board", "🔥 Hot Players", "Points", "Assists", "SOG", "GOALS (0.5)", "Power Play", "✓ My Played picks", "📣 Tail list", "📊 Results", "🧪 Dagger Lab", "🪜 Ladder Alerts", "Guide", "Ledger", "Raw CSV", "📟 Calculator", "🧾 Log Bet"],
+    ["⚔️ Warlords of the Night", "⚒ Forge", "SSQ 2.0 Picks", "Scout Board", "🔥 Hot Players", "Points", "Assists", "SOG", "GOALS (0.5)", "Power Play", "✓ My Played picks", "📣 Tail list", "📊 Results", "🧪 Dagger Lab", "🪜 Ladder Alerts", "Guide", "Ledger", "Raw CSV", "📟 Calculator", "🧾 Log Bet"],
     index=0,
     format_func=lambda x: {
         "Points": "Points (🛡️ Tank)",
@@ -4176,7 +4176,10 @@ if page == "SSQ 2.0 Picks":
     st.stop()
 
 inject_vengeance_css()
-render_vengeance_banner()
+if page == "⚒ Forge":
+    _forge_slot = st.container()
+else:
+    render_vengeance_banner()
 from prop_update_notes import render as render_prop_update_notes
 
 # -------------------------
@@ -4218,7 +4221,8 @@ def _refresh_card_returns():
 
 
 _card_return_status = _refresh_card_returns()
-render_prop_update_notes(st)
+if page != "⚒ Forge":
+    render_prop_update_notes(st)
 
 
 @st.cache_data(ttl=300, show_spinner=False)
@@ -4497,6 +4501,20 @@ elif source == "latest" and not has_availability:
     st.warning("This saved tracker has no injury status fields. Refresh the slate before using its boards.")
 if df.empty:
     st.warning("No available players remain in this tracker after the injury check.")
+    st.stop()
+
+if page == "⚒ Forge":
+    with _forge_slot:
+        if source != "latest":
+            st.info("Forge uses the latest saved pregame tracker. Clear the upload to return to it.")
+        else:
+            from forge_live import render as render_forge_moves
+            from forge_board import MARKETS
+            _forge_frame = filter_common(df)
+            _forge_market = st.sidebar.selectbox("Forge market", ["All props", *MARKETS])
+            _forge_view = st.sidebar.selectbox("Forge view", ["All matches", "Core only", "Forward tests only"])
+            render_forge_moves(st, _forge_frame, market=MARKETS.get(_forge_market), standalone=True,
+                               view=_forge_view, through=_card_return_status.get("through"))
     st.stop()
 
 # Resolve stale mainline selections before attaching line-specific rules/tables.
@@ -5407,6 +5425,15 @@ slate_start_by_game = _slate_start_times(df_f)
 if page != "⚔️ Warlords of the Night":
     show_games_times(df_f)
 
+_forge_props = {"Points": "Points", "Assists": "Assists", "GOALS (0.5)": "Goal",
+                "SOG": "SOG", "Power Play": "PPP"}
+if source == "latest" and ("Forge_Version" in df_f or "Forge_Trial_Version" in df_f):
+    if page in _forge_props or page in {"Scout Board", "🔥 Hot Players"}:
+        from forge_live import render as render_forge_moves
+        render_forge_moves(st, df_f, market=_forge_props.get(page), compact=True,
+                           folded=page in {"Scout Board", "🔥 Hot Players"},
+                           through=_card_return_status.get("through"))
+
 
 # =========================
 # BOARD
@@ -5428,9 +5455,9 @@ if page == "⚔️ Warlords of the Night":
     if source == "latest" and "StartTimeUTC" in _hot_frame:
         _hot_starts = pd.to_datetime(_hot_frame["StartTimeUTC"], utc=True, errors="coerce")
         _hot_frame = _hot_frame.loc[~(_hot_starts.notna() & _hot_starts.add(pd.Timedelta(minutes=10)).le(pd.Timestamp.now(tz="UTC")))].copy()
-    if source == 'latest' and 'Forge_Version' in night_df.columns:
+    if source == 'latest' and ('Forge_Version' in night_df or 'Forge_Trial_Version' in night_df):
         from forge_live import render as render_forge_moves
-        render_forge_moves(st, night_df)
+        render_forge_moves(st, night_df, through=_card_return_status.get("through"))
         from hot_players import scan as scan_hot
         st.info(f"🔥 Hot Players · {len(scan_hot(_hot_frame.to_dict('records'))['hot'])} priced props hit at least 7/10. Open Hot Players in the sidebar.")
     else:
@@ -7914,6 +7941,10 @@ elif page == "📊 Results":
                     st.dataframe(pd.DataFrame(_forge_results), hide_index=True, width="stretch")
                 else:
                     st.caption("Waiting for settled Forge matches.")
+            from forge_board import trial_results
+            st.subheader("⚒ Forge · new profiles")
+            st.caption("Since Dec 26, 2026 · frozen pregame prices · final grades only. Watch and parked profiles are tracked separately. Overlapping records cannot be added.")
+            st.dataframe(pd.DataFrame(trial_results(research_grades)), hide_index=True, width="stretch")
             from pp_tracking import tracking_summary as _pp_tracking_summary
             from grade_daily_tracker import move_results as _frozen_move_results
             pp_tracking = _pp_tracking_summary(research_grades, _frozen_move_results(research_grades))

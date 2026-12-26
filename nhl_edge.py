@@ -6068,7 +6068,10 @@ def build_tracker(today_local: date, debug: bool = False, api_key: str | None = 
     tracker = attach_capture(tracker, recent_goal_form, today_local.isoformat(), season_start)
     try:
         from forge_live import capture as capture_forge_profiles
-        tracker = capture_forge_profiles(tracker, today_local.isoformat(), official=official_games)
+        tracker = capture_forge_profiles(
+            tracker, today_local.isoformat(), official=official_games,
+            skater_report=official_reports.get("skater_powerplay") if official_reports is not None else None,
+        )
     except Exception as exc:
         print(f"[Forge] Capture unavailable ({type(exc).__name__})")
 
