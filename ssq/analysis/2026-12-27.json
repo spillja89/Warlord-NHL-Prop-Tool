@@ -1,0 +1,1215 @@
+{
+  "date": "2026-12-27",
+  "locked_utc": "2026-12-27T14:22:12Z",
+  "stories": [
+    {
+      "book": "BetMGM",
+      "forms": [
+        [
+          "L5",
+          "4/5",
+          "80.0%",
+          "1.00"
+        ],
+        [
+          "L10",
+          "8/10",
+          "80.0%",
+          "1.00"
+        ],
+        [
+          "L20",
+          "16/20",
+          "80.0%",
+          "1.05"
+        ],
+        [
+          "Season",
+          "32/39",
+          "82.1%",
+          "1.08"
+        ]
+      ],
+      "game": "EDM@CBJ",
+      "game_id": 2026020613,
+      "id": "2026-12-27-01",
+      "intro": "Bouchard has an assist in 4 of 5, 8 of 10 and 16 of 20. He recorded an assist outside the power play in six of the last ten. That matters against a Columbus team that went shorthanded only 18 times in ten games.",
+      "line": 0.5,
+      "log": [
+        [
+          "2026-12-20",
+          "ANA",
+          1,
+          "22:12"
+        ],
+        [
+          "2026-12-19",
+          "UTA",
+          0,
+          "27:15"
+        ],
+        [
+          "2026-12-17",
+          "DAL",
+          2,
+          "27:19"
+        ],
+        [
+          "2026-12-14",
+          "MTL",
+          1,
+          "25:19"
+        ],
+        [
+          "2026-12-12",
+          "OTT",
+          1,
+          "25:45"
+        ],
+        [
+          "2026-12-10",
+          "BUF",
+          1,
+          "24:10"
+        ],
+        [
+          "2026-12-08",
+          "MIN",
+          0,
+          "21:47"
+        ],
+        [
+          "2026-12-06",
+          "CHI",
+          1,
+          "25:43"
+        ],
+        [
+          "2026-12-03",
+          "WSH",
+          2,
+          "22:24"
+        ],
+        [
+          "2026-12-01",
+          "BUF",
+          1,
+          "26:04"
+        ],
+        [
+          "2026-11-28",
+          "SEA",
+          2,
+          "26:36"
+        ],
+        [
+          "2026-11-27",
+          "SEA",
+          1,
+          "25:55"
+        ],
+        [
+          "2026-11-24",
+          "VGK",
+          2,
+          "28:45"
+        ],
+        [
+          "2026-11-22",
+          "STL",
+          1,
+          "32:25"
+        ],
+        [
+          "2026-11-21",
+          "CAR",
+          1,
+          "25:40"
+        ],
+        [
+          "2026-11-19",
+          "TBL",
+          0,
+          "25:32"
+        ],
+        [
+          "2026-11-17",
+          "FLA",
+          1,
+          "24:36"
+        ],
+        [
+          "2026-11-15",
+          "PHI",
+          2,
+          "20:24"
+        ],
+        [
+          "2026-11-14",
+          "TOR",
+          0,
+          "23:58"
+        ],
+        [
+          "2026-11-11",
+          "PHI",
+          1,
+          "26:31"
+        ]
+      ],
+      "market": "Assists",
+      "marketnote": "Four of his seven five-on-five assists were secondary. Another pass can erase his credit. Cam Talbot was projected for Columbus at the morning check, with the start still open.",
+      "matchup": [
+        [
+          "EDM 5v5 xGF",
+          "2.07",
+          "2.05",
+          "1.86",
+          "2.22",
+          "2.29"
+        ],
+        [
+          "CBJ 5v5 xGA",
+          "2.71",
+          "2.74",
+          "2.81",
+          "2.68",
+          "2.56"
+        ],
+        [
+          "EDM 5v5 shots for",
+          "22.62",
+          "23.07",
+          "21.87",
+          "24.23",
+          "23.10"
+        ],
+        [
+          "CBJ 5v5 shots against",
+          "26.51",
+          "26.76",
+          "26.01",
+          "27.43",
+          "23.58"
+        ],
+        [
+          "EDM PP xGF",
+          "9.47",
+          "10.72",
+          "9.98",
+          "11.71",
+          "7.63"
+        ],
+        [
+          "CBJ PK xGA",
+          "6.89",
+          "6.07",
+          "6.98",
+          "4.57",
+          "6.98"
+        ]
+      ],
+      "origin": "Single",
+      "player": "Evan Bouchard",
+      "player_id": 8480803,
+      "price": -135,
+      "price_text": "BetMGM -135 requires 57.4% to break even. The prior ten and last ten both went 8/10. His season record of 32/39 gives the recent run some support.",
+      "sections": [
+        [
+          "Where the assists come from",
+          "At five-on-five, Bouchard played 20.8 minutes a night over his last ten, up from 19.2 in the previous ten. Edmonton created 9.78 expected goals and scored 10 with him on the ice in that stretch. He assisted on seven of those goals, three as the primary passer."
+        ],
+        [
+          "Why the matchup fits",
+          "Columbus allowed 3.62 goals per 60 at five-on-five against 2.68 expected over ten games. Edmonton generated only 2.22 as a team, so the case rests on Bouchard’s own minutes. He also runs the projected first power play with McDavid and Draisaitl. Edmonton created 11.71 xG per 60 at five-on-four, but Columbus allowed just 4.57 at four-on-five."
+        ],
+        [
+          "Power plays and penalty kills",
+          "EDM scored on 6 of 26 power plays in its last 10 games. CBJ conceded 4 goals in 18 chances, a 77.8% kill. It gave up at least one in 4 of those 10 games."
+        ]
+      ],
+      "sources": [
+        [
+          "NHL log",
+          "https://api-web.nhle.com/v1/player/8480803/game-log/20262027/2"
+        ],
+        [
+          "MoneyPuck",
+          "https://moneypuck.com/data.htm"
+        ],
+        [
+          "Price",
+          "https://www.optimal-bet.com/nhl/players/fd7a8741-d32c-4905-9256-31bf234e7876/evan-bouchard/assists"
+        ],
+        [
+          "Lines",
+          "https://www.dailyfaceoff.com/teams/edmonton-oilers/line-combinations"
+        ],
+        [
+          "Goalies",
+          "https://www.dailyfaceoff.com/starting-goalies/2026-12-27"
+        ],
+        [
+          "NHL schedule",
+          "https://api-web.nhle.com/v1/schedule/2026-12-27"
+        ]
+      ],
+      "tag": "First choice · assists",
+      "test": "The season check uses all 39 appearances through 2026-12-20 against the same line. The last 10 and the prior 10 are disjoint. These rates describe past games. No historical odds or projected win rate were used.",
+      "trend": [
+        [
+          "Hits",
+          "8/10",
+          "8/10"
+        ],
+        [
+          "5v5 minutes/game",
+          "19.23",
+          "20.77"
+        ],
+        [
+          "5v5 shots/game",
+          "1.40",
+          "1.90"
+        ],
+        [
+          "5v5 individual xG/game",
+          "0.04",
+          "0.08"
+        ],
+        [
+          "5v5 on-ice xGF/game",
+          "0.72",
+          "0.98"
+        ],
+        [
+          "5v4 minutes/game",
+          "4.18",
+          "3.01"
+        ],
+        [
+          "5v4 on-ice xGF/game",
+          "0.77",
+          "0.65"
+        ],
+        [
+          "All attempts/game",
+          "6.40",
+          "6.80"
+        ],
+        [
+          "All primary assists",
+          "4.00",
+          "4.00"
+        ]
+      ]
+    },
+    {
+      "book": "bet365",
+      "forms": [
+        [
+          "L5",
+          "4/5",
+          "80.0%",
+          "0.80"
+        ],
+        [
+          "L10",
+          "7/10",
+          "70.0%",
+          "1.10"
+        ],
+        [
+          "L20",
+          "14/20",
+          "70.0%",
+          "1.20"
+        ],
+        [
+          "Season",
+          "22/37",
+          "59.5%",
+          "0.89"
+        ]
+      ],
+      "game": "NYR@STL",
+      "game_id": 2026020614,
+      "id": "2026-12-27-02",
+      "intro": "Thomas had an assist in 4 of 5, 7 of 10 and 14 of 20. He collected eight assists at five-on-five in ten games, five of them primary, and projects between Jake Neighbours and Jimmy Snuggerud.",
+      "line": 0.5,
+      "log": [
+        [
+          "2026-12-22",
+          "TBL",
+          0,
+          "21:38"
+        ],
+        [
+          "2026-12-21",
+          "FLA",
+          1,
+          "18:46"
+        ],
+        [
+          "2026-12-19",
+          "WSH",
+          1,
+          "19:05"
+        ],
+        [
+          "2026-12-17",
+          "BOS",
+          1,
+          "18:11"
+        ],
+        [
+          "2026-12-13",
+          "TBL",
+          1,
+          "18:46"
+        ],
+        [
+          "2026-12-10",
+          "UTA",
+          0,
+          "4:35"
+        ],
+        [
+          "2026-12-08",
+          "COL",
+          3,
+          "17:18"
+        ],
+        [
+          "2026-12-06",
+          "NSH",
+          2,
+          "23:43"
+        ],
+        [
+          "2026-12-04",
+          "CHI",
+          2,
+          "20:26"
+        ],
+        [
+          "2026-12-02",
+          "PIT",
+          0,
+          "23:44"
+        ],
+        [
+          "2026-11-28",
+          "WSH",
+          0,
+          "19:27"
+        ],
+        [
+          "2026-11-27",
+          "DAL",
+          2,
+          "21:23"
+        ],
+        [
+          "2026-11-25",
+          "NYI",
+          1,
+          "22:52"
+        ],
+        [
+          "2026-11-22",
+          "EDM",
+          1,
+          "20:21"
+        ],
+        [
+          "2026-11-21",
+          "NJD",
+          2,
+          "16:48"
+        ],
+        [
+          "2026-11-19",
+          "PIT",
+          3,
+          "18:07"
+        ],
+        [
+          "2026-11-17",
+          "ANA",
+          2,
+          "16:55"
+        ],
+        [
+          "2026-11-14",
+          "FLA",
+          0,
+          "18:42"
+        ],
+        [
+          "2026-11-12",
+          "UTA",
+          0,
+          "22:01"
+        ],
+        [
+          "2026-11-10",
+          "DET",
+          2,
+          "19:23"
+        ]
+      ],
+      "market": "Assists",
+      "marketnote": "The Blues scored eight five-on-five goals on 5.20 expected with Thomas on the ice. He assisted on all eight, an unusually high share. New York’s starter was unsettled between Dylan Garand and Joonas Korpisalo. This pick shares a game with Zibanejad.",
+      "matchup": [
+        [
+          "STL 5v5 xGF",
+          "2.62",
+          "2.65",
+          "2.58",
+          "2.72",
+          "2.68"
+        ],
+        [
+          "NYR 5v5 xGA",
+          "2.47",
+          "2.47",
+          "2.24",
+          "2.70",
+          "2.41"
+        ],
+        [
+          "STL 5v5 shots for",
+          "25.26",
+          "24.43",
+          "24.18",
+          "24.70",
+          "25.77"
+        ],
+        [
+          "NYR 5v5 shots against",
+          "26.42",
+          "26.91",
+          "26.63",
+          "27.18",
+          "23.37"
+        ],
+        [
+          "STL PP xGF",
+          "6.76",
+          "7.04",
+          "8.04",
+          "6.24",
+          "7.72"
+        ],
+        [
+          "NYR PK xGA",
+          "7.67",
+          "8.62",
+          "7.04",
+          "10.07",
+          "6.75"
+        ]
+      ],
+      "origin": "Single",
+      "player": "Robert Thomas",
+      "player_id": 8480023,
+      "price": -110,
+      "price_text": "bet365 -110 requires 52.4% to break even. He has cleared the line in 22 of 37 appearances this season and seven in each of the last two ten-game blocks.",
+      "sections": [
+        [
+          "What the line creates",
+          "Across the last ten, Thomas averaged just 1.3 shots himself. Snuggerud averaged 2.7 and has moved up to 3.6 over his last five. Thomas can feed him at even strength and again on the first power play. In six of ten, Thomas had at least one assist outside the power play."
+        ],
+        [
+          "The Rangers at both strengths",
+          "St. Louis generated 2.72 expected goals per 60 at five-on-five over ten games, close to the Rangers’ 2.70 allowed. New York allowed 10.07 at four-on-five, but the Blues generated just 6.24 at five-on-four. The even-strength passing role carries more weight here."
+        ],
+        [
+          "Power plays and penalty kills",
+          "STL scored on 6 of 26 power plays in its last 10 games. NYR conceded 8 goals in 36 chances, a 77.8% kill. It gave up at least one in 7 of those 10 games."
+        ]
+      ],
+      "sources": [
+        [
+          "NHL log",
+          "https://api-web.nhle.com/v1/player/8480023/game-log/20262027/2"
+        ],
+        [
+          "MoneyPuck",
+          "https://moneypuck.com/data.htm"
+        ],
+        [
+          "Price",
+          "https://www.optimal-bet.com/nhl/players/21185650-4c00-469a-8486-47b9590eefb3/robert-thomas/assists"
+        ],
+        [
+          "Lines",
+          "https://www.dailyfaceoff.com/teams/st-louis-blues/line-combinations"
+        ],
+        [
+          "Goalies",
+          "https://www.dailyfaceoff.com/starting-goalies/2026-12-27"
+        ],
+        [
+          "NHL schedule",
+          "https://api-web.nhle.com/v1/schedule/2026-12-27"
+        ]
+      ],
+      "tag": "First-line playmaker",
+      "test": "The season check uses all 37 appearances through 2026-12-22 against the same line. The last 10 and the prior 10 are disjoint. These rates describe past games. No historical odds or projected win rate were used.",
+      "trend": [
+        [
+          "Hits",
+          "7/10",
+          "7/10"
+        ],
+        [
+          "5v5 minutes/game",
+          "15.06",
+          "13.63"
+        ],
+        [
+          "5v5 shots/game",
+          "1.20",
+          "0.90"
+        ],
+        [
+          "5v5 individual xG/game",
+          "0.19",
+          "0.09"
+        ],
+        [
+          "5v5 on-ice xGF/game",
+          "0.67",
+          "0.52"
+        ],
+        [
+          "5v4 minutes/game",
+          "2.38",
+          "2.58"
+        ],
+        [
+          "5v4 on-ice xGF/game",
+          "0.28",
+          "0.24"
+        ],
+        [
+          "All attempts/game",
+          "3.00",
+          "2.70"
+        ],
+        [
+          "All primary assists",
+          "8.00",
+          "7.00"
+        ]
+      ]
+    },
+    {
+      "book": "DraftKings",
+      "forms": [
+        [
+          "L5",
+          "4/5",
+          "80.0%",
+          "4.60"
+        ],
+        [
+          "L10",
+          "7/10",
+          "70.0%",
+          "4.50"
+        ],
+        [
+          "L20",
+          "10/20",
+          "50.0%",
+          "3.55"
+        ],
+        [
+          "Season",
+          "17/38",
+          "44.7%",
+          "3.58"
+        ]
+      ],
+      "game": "OTT@NYI",
+      "game_id": 2026020617,
+      "id": "2026-12-27-03",
+      "intro": "Schaefer has put four shots on net in 4 of 5, 7 of 10 and 10 of 20. The jump has a visible cause. His attempts rose from 6.9 to 10.5 per game between consecutive ten-game stretches.",
+      "line": 3.5,
+      "log": [
+        [
+          "2026-12-26",
+          "BOS",
+          3,
+          "24:06"
+        ],
+        [
+          "2026-12-22",
+          "BOS",
+          7,
+          "28:03"
+        ],
+        [
+          "2026-12-20",
+          "NYR",
+          4,
+          "33:38"
+        ],
+        [
+          "2026-12-18",
+          "VGK",
+          5,
+          "29:51"
+        ],
+        [
+          "2026-12-16",
+          "COL",
+          4,
+          "26:07"
+        ],
+        [
+          "2026-12-15",
+          "UTA",
+          3,
+          "27:09"
+        ],
+        [
+          "2026-12-11",
+          "CAR",
+          5,
+          "27:07"
+        ],
+        [
+          "2026-12-10",
+          "CGY",
+          3,
+          "31:48"
+        ],
+        [
+          "2026-12-07",
+          "COL",
+          5,
+          "28:03"
+        ],
+        [
+          "2026-12-04",
+          "SJS",
+          6,
+          "30:42"
+        ],
+        [
+          "2026-12-03",
+          "PHI",
+          0,
+          "24:45"
+        ],
+        [
+          "2026-12-01",
+          "FLA",
+          2,
+          "25:38"
+        ],
+        [
+          "2026-11-28",
+          "PHI",
+          2,
+          "23:58"
+        ],
+        [
+          "2026-11-27",
+          "WPG",
+          1,
+          "27:23"
+        ],
+        [
+          "2026-11-25",
+          "STL",
+          5,
+          "31:35"
+        ],
+        [
+          "2026-11-23",
+          "TOR",
+          1,
+          "25:13"
+        ],
+        [
+          "2026-11-21",
+          "DET",
+          2,
+          "25:46"
+        ],
+        [
+          "2026-11-19",
+          "WPG",
+          4,
+          "27:00"
+        ],
+        [
+          "2026-11-17",
+          "CBJ",
+          9,
+          "23:23"
+        ],
+        [
+          "2026-11-14",
+          "ANA",
+          0,
+          "25:47"
+        ]
+      ],
+      "market": "SOG",
+      "marketnote": "Ottawa conceded just one power-play goal in ten games. Blocked and missed attempts do not count. The Islanders played last night and a drop in his minutes would hurt this pick.",
+      "matchup": [
+        [
+          "NYI 5v5 xGF",
+          "2.51",
+          "2.46",
+          "2.61",
+          "2.30",
+          "2.14"
+        ],
+        [
+          "OTT 5v5 xGA",
+          "2.18",
+          "2.16",
+          "2.06",
+          "2.25",
+          "2.38"
+        ],
+        [
+          "NYI 5v5 shots for",
+          "25.68",
+          "26.20",
+          "26.29",
+          "26.10",
+          "24.43"
+        ],
+        [
+          "OTT 5v5 shots against",
+          "24.36",
+          "24.10",
+          "23.07",
+          "25.09",
+          "23.78"
+        ],
+        [
+          "NYI PP xGF",
+          "6.53",
+          "6.50",
+          "3.98",
+          "8.24",
+          "9.08"
+        ],
+        [
+          "OTT PK xGA",
+          "7.68",
+          "6.94",
+          "7.93",
+          "5.75",
+          "5.11"
+        ]
+      ],
+      "origin": "Single",
+      "player": "Matthew Schaefer",
+      "player_id": 8485366,
+      "price": 115,
+      "price_text": "DraftKings +115 requires 46.5% to break even. He hit in only 3 of the prior 10. The higher attempt rate is the reason to consider this price. His season mark of 17/38 is close to break-even.",
+      "sections": [
+        [
+          "How he gets to four",
+          "His last ten produced 45 shots, including 29 at five-on-five and 12 at five-on-four. His average five-on-four time climbed from 2.07 minutes to 3.71. He still projects on the top unit with Barzal, and his last five averaged 10.6 attempts."
+        ],
+        [
+          "Why shots against Ottawa",
+          "The Islanders generated 26.10 shots per 60 at five-on-five in their last ten. Ottawa allowed 25.09 and just 23.78 over its last five. New York created 8.24 expected goals per 60 at five-on-four against a penalty kill allowing 5.75. A shot saved by projected starter Linus Ullmark still counts."
+        ],
+        [
+          "Power plays and penalty kills",
+          "NYI scored on 6 of 27 power plays in its last 10 games. OTT conceded 1 goals in 27 chances, a 96.3% kill. It gave up at least one in 1 of those 10 games."
+        ]
+      ],
+      "sources": [
+        [
+          "NHL log",
+          "https://api-web.nhle.com/v1/player/8485366/game-log/20262027/2"
+        ],
+        [
+          "MoneyPuck",
+          "https://moneypuck.com/data.htm"
+        ],
+        [
+          "Price",
+          "https://www.optimal-bet.com/nhl/players/b7d7b701-3cde-467a-8fd0-9042b68e6ea8/matthew-schaefer/shotsTotal"
+        ],
+        [
+          "Lines",
+          "https://www.dailyfaceoff.com/teams/new-york-islanders/line-combinations"
+        ],
+        [
+          "Goalies",
+          "https://www.dailyfaceoff.com/starting-goalies/2026-12-27"
+        ],
+        [
+          "NHL schedule",
+          "https://api-web.nhle.com/v1/schedule/2026-12-27"
+        ]
+      ],
+      "tag": "Shot volume",
+      "test": "The season check uses all 38 appearances through 2026-12-26 against the same line. The last 10 and the prior 10 are disjoint. These rates describe past games. No historical odds or projected win rate were used.",
+      "trend": [
+        [
+          "Hits",
+          "3/10",
+          "7/10"
+        ],
+        [
+          "5v5 minutes/game",
+          "22.91",
+          "23.68"
+        ],
+        [
+          "5v5 shots/game",
+          "1.80",
+          "2.90"
+        ],
+        [
+          "5v5 individual xG/game",
+          "0.15",
+          "0.19"
+        ],
+        [
+          "5v5 on-ice xGF/game",
+          "1.12",
+          "0.97"
+        ],
+        [
+          "5v4 minutes/game",
+          "2.06",
+          "3.71"
+        ],
+        [
+          "5v4 on-ice xGF/game",
+          "0.13",
+          "0.55"
+        ],
+        [
+          "All attempts/game",
+          "6.90",
+          "10.50"
+        ],
+        [
+          "All primary assists",
+          "2.00",
+          "5.00"
+        ]
+      ]
+    },
+    {
+      "book": "Hard Rock Bet (IL,OH)",
+      "forms": [
+        [
+          "L5",
+          "1/5",
+          "20.0%",
+          "0.20"
+        ],
+        [
+          "L10",
+          "5/10",
+          "50.0%",
+          "0.60"
+        ],
+        [
+          "L20",
+          "8/20",
+          "40.0%",
+          "0.45"
+        ],
+        [
+          "Season",
+          "11/37",
+          "29.7%",
+          "0.32"
+        ]
+      ],
+      "game": "NYR@STL",
+      "game_id": 2026020614,
+      "id": "2026-12-27-04",
+      "intro": "Zibanejad recorded a power-play point in 1 of 5, 5 of 10 and 8 of 20. St. Louis allowed 12 power-play goals on 34 chances across ten games, including at least one in seven games.",
+      "line": 0.5,
+      "log": [
+        [
+          "2026-12-22",
+          "NJD",
+          0,
+          "20:11"
+        ],
+        [
+          "2026-12-20",
+          "NYI",
+          0,
+          "22:40"
+        ],
+        [
+          "2026-12-18",
+          "NSH",
+          0,
+          "21:59"
+        ],
+        [
+          "2026-12-16",
+          "PHI",
+          1,
+          "22:57"
+        ],
+        [
+          "2026-12-15",
+          "NJD",
+          0,
+          "20:13"
+        ],
+        [
+          "2026-12-13",
+          "CBJ",
+          0,
+          "19:56"
+        ],
+        [
+          "2026-12-11",
+          "DET",
+          1,
+          "19:36"
+        ],
+        [
+          "2026-12-07",
+          "NJD",
+          1,
+          "19:12"
+        ],
+        [
+          "2026-12-05",
+          "COL",
+          1,
+          "21:02"
+        ],
+        [
+          "2026-12-03",
+          "SJS",
+          2,
+          "19:19"
+        ],
+        [
+          "2026-11-30",
+          "CAR",
+          0,
+          "17:50"
+        ],
+        [
+          "2026-11-28",
+          "CGY",
+          0,
+          "23:49"
+        ],
+        [
+          "2026-11-27",
+          "CHI",
+          1,
+          "21:56"
+        ],
+        [
+          "2026-11-25",
+          "BUF",
+          0,
+          "19:49"
+        ],
+        [
+          "2026-11-22",
+          "CAR",
+          1,
+          "18:20"
+        ],
+        [
+          "2026-11-16",
+          "MTL",
+          0,
+          "20:40"
+        ],
+        [
+          "2026-11-13",
+          "VAN",
+          0,
+          "18:26"
+        ],
+        [
+          "2026-11-11",
+          "CGY",
+          1,
+          "17:59"
+        ],
+        [
+          "2026-11-09",
+          "EDM",
+          0,
+          "23:00"
+        ],
+        [
+          "2026-11-07",
+          "SEA",
+          0,
+          "19:23"
+        ]
+      ],
+      "market": "PPP",
+      "marketnote": "A team goal still needs his involvement. Four of his five recent hits came in games six through ten. Few penalties or a second-unit goal could leave him empty. Thomas is in this game too.",
+      "matchup": [
+        [
+          "NYR 5v5 xGF",
+          "2.49",
+          "2.33",
+          "2.71",
+          "1.95",
+          "1.93"
+        ],
+        [
+          "STL 5v5 xGA",
+          "2.68",
+          "2.78",
+          "2.77",
+          "2.80",
+          "2.60"
+        ],
+        [
+          "NYR 5v5 shots for",
+          "24.43",
+          "24.41",
+          "27.39",
+          "21.47",
+          "22.33"
+        ],
+        [
+          "STL 5v5 shots against",
+          "27.85",
+          "28.75",
+          "27.74",
+          "29.81",
+          "27.66"
+        ],
+        [
+          "NYR PP xGF",
+          "8.63",
+          "8.02",
+          "8.28",
+          "7.74",
+          "7.47"
+        ],
+        [
+          "STL PK xGA",
+          "8.50",
+          "9.49",
+          "8.97",
+          "9.93",
+          "12.03"
+        ]
+      ],
+      "origin": "Longshot",
+      "player": "Mika Zibanejad",
+      "player_id": 8476459,
+      "price": 240,
+      "price_text": "Hard Rock Bet (IL,OH) +240 requires 29.4% to break even. His 11 hits in 37 games this season are close to the required rate. The opponent and his recent power-play minutes make this the one longer price on the card.",
+      "sections": [
+        [
+          "Why the last five are worth a closer look",
+          "He averaged 4.28 minutes at five-on-four in his last five. Rangers on-ice power-play xG per game with Zibanejad rose from 0.43 across the season to 0.49 over ten and 0.62 over five. His six power-play points across ten split into two goals and four assists. He projects on the first unit with Fox, Lafrenière, Perreault and Miller."
+        ],
+        [
+          "Where St. Louis gives up chances",
+          "New York generated just 1.95 xG per 60 at five-on-five over ten games. The more appealing matchup is on the power play. The Rangers generated 7.74 at five-on-four, while the Blues allowed 9.93 at four-on-five over ten games and 12.03 over five. Joel Hofer was projected in goal for St. Louis."
+        ],
+        [
+          "Power plays and penalty kills",
+          "NYR scored on 8 of 30 power plays in its last 10 games. STL conceded 12 goals in 34 chances, a 64.7% kill. It gave up at least one in 7 of those 10 games."
+        ]
+      ],
+      "sources": [
+        [
+          "NHL log",
+          "https://api-web.nhle.com/v1/player/8476459/game-log/20262027/2"
+        ],
+        [
+          "MoneyPuck",
+          "https://moneypuck.com/data.htm"
+        ],
+        [
+          "Price",
+          "https://www.optimal-bet.com/nhl/players/1e164faa-1a80-45c6-9261-e766bb317699/mika-zibanejad/powerPlayPoints"
+        ],
+        [
+          "Lines",
+          "https://www.dailyfaceoff.com/teams/new-york-rangers/line-combinations"
+        ],
+        [
+          "Goalies",
+          "https://www.dailyfaceoff.com/starting-goalies/2026-12-27"
+        ],
+        [
+          "NHL schedule",
+          "https://api-web.nhle.com/v1/schedule/2026-12-27"
+        ]
+      ],
+      "tag": "Power-play matchup",
+      "test": "The season check uses all 37 appearances through 2026-12-22 against the same line. The last 10 and the prior 10 are disjoint. These rates describe past games. No historical odds or projected win rate were used.",
+      "trend": [
+        [
+          "Hits",
+          "3/10",
+          "5/10"
+        ],
+        [
+          "5v5 minutes/game",
+          "14.43",
+          "14.33"
+        ],
+        [
+          "5v5 shots/game",
+          "1.30",
+          "1.50"
+        ],
+        [
+          "5v5 individual xG/game",
+          "0.12",
+          "0.15"
+        ],
+        [
+          "5v5 on-ice xGF/game",
+          "0.52",
+          "0.45"
+        ],
+        [
+          "5v4 minutes/game",
+          "3.26",
+          "3.40"
+        ],
+        [
+          "5v4 on-ice xGF/game",
+          "0.37",
+          "0.49"
+        ],
+        [
+          "All attempts/game",
+          "4.40",
+          "4.80"
+        ],
+        [
+          "All primary assists",
+          "4.00",
+          "4.00"
+        ]
+      ]
+    }
+  ],
+  "written_utc": "2026-12-27T14:22:12Z"
+}

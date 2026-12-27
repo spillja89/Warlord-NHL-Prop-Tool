@@ -1,0 +1,333 @@
+{
+  "combos": [
+    {
+      "kind": "Parlay",
+      "note": "Bouchard needs an assist, Zibanejad can score or assist, and Makar needs three shots even if the goalie stops them all. A quiet Rangers power play is the clearest concern. The Bouchard leg repeats a single.",
+      "refs": [
+        "bouch",
+        "mikaP",
+        "makar"
+      ],
+      "title": "Three games, three different jobs"
+    },
+    {
+      "kind": "SGP",
+      "note": "A McDavid goal assisted by Draisaitl and Bouchard covers all three. They can also connect on separate goals. All three props hit in 3 of 5, 5 of 10 and 8 of 20 shared games. Those counts include separate scoring plays. A low-scoring night can sink all three.",
+      "refs": [
+        "connorG",
+        "drai",
+        "bouch"
+      ],
+      "title": "An Edmonton goal with two helpers"
+    },
+    {
+      "kind": "SGP+",
+      "note": "A Thomas assist on a Snuggerud goal covers the Blues pair. Both props hit in 2 of 5, 4 of 10 and 9 of 20 shared games, including separate scoring plays. Those counts cover the Blues pair only. McDavid still needs two points in Columbus.",
+      "refs": [
+        "thomas",
+        "snug",
+        "connor2"
+      ],
+      "title": "Thomas to Snuggerud, plus McDavid"
+    }
+  ],
+  "date": "2026-12-27",
+  "extra": [
+    "thomas",
+    "drai",
+    "makar",
+    "snug"
+  ],
+  "locked_utc": "2026-12-27T14:22:12Z",
+  "schema": 1,
+  "tickets": [
+    {
+      "book": "BetMGM",
+      "category": "Single",
+      "date": "2026-12-27",
+      "hits": [
+        4,
+        8,
+        16
+      ],
+      "id": "bouch",
+      "legs": [
+        {
+          "game": "EDM@CBJ",
+          "game_id": 2026020613,
+          "line": 0.5,
+          "market": "Assists",
+          "odds_utc": "2026-12-27T14:21:42Z",
+          "player": "Evan Bouchard",
+          "player_id": 8480803,
+          "start_utc": "2026-12-27T23:00:00Z",
+          "team": "EDM"
+        }
+      ],
+      "locked_utc": "2026-12-27T14:22:12Z",
+      "odds": -135,
+      "rationale": "Bouchard has an assist in 4 of 5, 8 of 10 and 16 of 20. He recorded an assist outside the power play in six of the last ten. That matters against a Columbus team that went shorthanded only 18 times in ten games.",
+      "source": "https://www.optimal-bet.com/nhl/players/fd7a8741-d32c-4905-9256-31bf234e7876/evan-bouchard/assists"
+    },
+    {
+      "book": "bet365",
+      "category": "Single",
+      "date": "2026-12-27",
+      "hits": [
+        4,
+        7,
+        14
+      ],
+      "id": "thomas",
+      "legs": [
+        {
+          "game": "NYR@STL",
+          "game_id": 2026020614,
+          "line": 0.5,
+          "market": "Assists",
+          "odds_utc": "2026-12-27T14:21:42Z",
+          "player": "Robert Thomas",
+          "player_id": 8480023,
+          "start_utc": "2026-12-27T22:00:00Z",
+          "team": "STL"
+        }
+      ],
+      "locked_utc": "2026-12-27T14:22:12Z",
+      "odds": -110,
+      "rationale": "Thomas had an assist in 4 of 5, 7 of 10 and 14 of 20. He collected eight assists at five-on-five in ten games, five of them primary, and projects between Jake Neighbours and Jimmy Snuggerud.",
+      "source": "https://www.optimal-bet.com/nhl/players/21185650-4c00-469a-8486-47b9590eefb3/robert-thomas/assists"
+    },
+    {
+      "book": "DraftKings",
+      "category": "Single",
+      "date": "2026-12-27",
+      "hits": [
+        4,
+        7,
+        10
+      ],
+      "id": "sch",
+      "legs": [
+        {
+          "game": "OTT@NYI",
+          "game_id": 2026020617,
+          "line": 3.5,
+          "market": "SOG",
+          "odds_utc": "2026-12-27T14:21:42Z",
+          "player": "Matthew Schaefer",
+          "player_id": 8485366,
+          "start_utc": "2026-12-28T00:00:00Z",
+          "team": "NYI"
+        }
+      ],
+      "locked_utc": "2026-12-27T14:22:12Z",
+      "odds": 115,
+      "rationale": "Schaefer has put four shots on net in 4 of 5, 7 of 10 and 10 of 20. The jump has a visible cause. His attempts rose from 6.9 to 10.5 per game between consecutive ten-game stretches.",
+      "source": "https://www.optimal-bet.com/nhl/players/b7d7b701-3cde-467a-8fd0-9042b68e6ea8/matthew-schaefer/shotsTotal"
+    },
+    {
+      "book": "Hard Rock Bet (IL,OH)",
+      "category": "Single",
+      "date": "2026-12-27",
+      "hits": [
+        1,
+        5,
+        8
+      ],
+      "id": "mikaPP",
+      "legs": [
+        {
+          "game": "NYR@STL",
+          "game_id": 2026020614,
+          "line": 0.5,
+          "market": "PPP",
+          "odds_utc": "2026-12-27T14:21:43Z",
+          "player": "Mika Zibanejad",
+          "player_id": 8476459,
+          "start_utc": "2026-12-27T22:00:00Z",
+          "team": "NYR"
+        }
+      ],
+      "locked_utc": "2026-12-27T14:22:12Z",
+      "odds": 240,
+      "rationale": "Zibanejad recorded a power-play point in 1 of 5, 5 of 10 and 8 of 20. St. Louis allowed 12 power-play goals on 34 chances across ten games, including at least one in seven games.",
+      "source": "https://www.optimal-bet.com/nhl/players/1e164faa-1a80-45c6-9261-e766bb317699/mika-zibanejad/powerPlayPoints"
+    },
+    {
+      "book": "BetMGM",
+      "category": "Single",
+      "date": "2026-12-27",
+      "hits": [
+        4,
+        9,
+        15
+      ],
+      "id": "mikaP",
+      "legs": [
+        {
+          "game": "NYR@STL",
+          "game_id": 2026020614,
+          "line": 0.5,
+          "market": "Points",
+          "odds_utc": "2026-12-27T14:21:43Z",
+          "player": "Mika Zibanejad",
+          "player_id": 8476459,
+          "start_utc": "2026-12-27T22:00:00Z",
+          "team": "NYR"
+        }
+      ],
+      "locked_utc": "2026-12-27T14:22:12Z",
+      "odds": -155,
+      "rationale": "He has a point in nine of ten and 15 of 20. The top line and first power play both give him opportunities. The Rangers’ low five-on-five chance rate is the concern.",
+      "source": "https://www.optimal-bet.com/nhl/players/1e164faa-1a80-45c6-9261-e766bb317699/mika-zibanejad/points"
+    },
+    {
+      "book": "bet365",
+      "category": "Single",
+      "date": "2026-12-27",
+      "hits": [
+        3,
+        7,
+        11
+      ],
+      "id": "connor2",
+      "legs": [
+        {
+          "game": "EDM@CBJ",
+          "game_id": 2026020613,
+          "line": 1.5,
+          "market": "Points",
+          "odds_utc": "2026-12-27T14:21:43Z",
+          "player": "Connor McDavid",
+          "player_id": 8478402,
+          "start_utc": "2026-12-27T23:00:00Z",
+          "team": "EDM"
+        }
+      ],
+      "locked_utc": "2026-12-27T14:22:12Z",
+      "odds": -110,
+      "rationale": "Seven multi-point games in ten, including four with at least two points outside the power play. Columbus has allowed 3.62 goals per 60 at five-on-five over ten. McDavid needs two credits, so a single goal is insufficient.",
+      "source": "https://www.optimal-bet.com/nhl/players/676aae69-7455-4cc5-98d5-5c9f8bd39b80/connor-mcdavid/points"
+    },
+    {
+      "book": "BetMGM",
+      "category": "Single",
+      "date": "2026-12-27",
+      "hits": [
+        4,
+        8,
+        13
+      ],
+      "id": "connorG",
+      "legs": [
+        {
+          "game": "EDM@CBJ",
+          "game_id": 2026020613,
+          "line": 0.5,
+          "market": "Goal",
+          "odds_utc": "2026-12-27T14:21:43Z",
+          "player": "Connor McDavid",
+          "player_id": 8478402,
+          "start_utc": "2026-12-27T23:00:00Z",
+          "team": "EDM"
+        }
+      ],
+      "locked_utc": "2026-12-27T14:22:12Z",
+      "odds": 110,
+      "rationale": "McDavid scored in 8 of 10 and 13 of 20. His individual xG per game rose from 0.39 to 0.64 across consecutive ten-game samples. He scored six times at five-on-five in the latest stretch.",
+      "source": "https://www.optimal-bet.com/nhl/players/676aae69-7455-4cc5-98d5-5c9f8bd39b80/connor-mcdavid/goals"
+    },
+    {
+      "book": "BetMGM",
+      "category": "Single",
+      "date": "2026-12-27",
+      "hits": [
+        4,
+        8,
+        14
+      ],
+      "id": "drai",
+      "legs": [
+        {
+          "game": "EDM@CBJ",
+          "game_id": 2026020613,
+          "line": 0.5,
+          "market": "Assists",
+          "odds_utc": "2026-12-27T14:21:43Z",
+          "player": "Leon Draisaitl",
+          "player_id": 8477934,
+          "start_utc": "2026-12-27T23:00:00Z",
+          "team": "EDM"
+        }
+      ],
+      "locked_utc": "2026-12-27T14:22:12Z",
+      "odds": -140,
+      "rationale": "Eight primary assists in ten games and a projected spot alongside McDavid at even strength and on the first power play. He can also finish the play himself, which would leave the assist leg open.",
+      "source": "https://www.optimal-bet.com/nhl/players/439426ee-3eb8-4a37-b60e-43887c932075/leon-draisaitl/assists"
+    },
+    {
+      "book": "BetMGM",
+      "category": "Single",
+      "date": "2026-12-27",
+      "hits": [
+        3,
+        7,
+        12
+      ],
+      "id": "makar",
+      "legs": [
+        {
+          "game": "COL@ANA",
+          "game_id": 2026020618,
+          "line": 2.5,
+          "market": "SOG",
+          "odds_utc": "2026-12-27T14:21:43Z",
+          "player": "Cale Makar",
+          "player_id": 8480069,
+          "start_utc": "2026-12-28T01:00:00Z",
+          "team": "COL"
+        }
+      ],
+      "locked_utc": "2026-12-27T14:22:12Z",
+      "odds": -125,
+      "rationale": "Makar averaged four shots over ten games, including 2.6 at five-on-five. Colorado generated 30.79 shots per 60 there. Anaheim allowed just 23.24, so the first power-play role matters too.",
+      "source": "https://www.optimal-bet.com/nhl/players/bae3ba25-cd26-44b1-a15f-747afbeaab72/cale-makar/shotsTotal"
+    },
+    {
+      "book": "bet365",
+      "category": "Single",
+      "date": "2026-12-27",
+      "hits": [
+        1,
+        4,
+        10
+      ],
+      "id": "snug",
+      "legs": [
+        {
+          "game": "NYR@STL",
+          "game_id": 2026020614,
+          "line": 0.5,
+          "market": "Goal",
+          "odds_utc": "2026-12-27T14:21:44Z",
+          "player": "Jimmy Snuggerud",
+          "player_id": 8483516,
+          "start_utc": "2026-12-27T22:00:00Z",
+          "team": "STL"
+        }
+      ],
+      "locked_utc": "2026-12-27T14:22:12Z",
+      "odds": 155,
+      "rationale": "Snuggerud averaged 3.6 shots and 0.43 individual expected goals over five games. He scored in 10 of 20 and shares a projected line and first power play with Thomas. He has scored only once in his last five.",
+      "source": "https://www.optimal-bet.com/nhl/players/050e6e4c-f5fe-4b04-bcf7-68d6488b6053/jimmy-snuggerud/goals"
+    }
+  ],
+  "top": [
+    "bouch",
+    "sch",
+    "mikaP",
+    "connor2",
+    "connorG",
+    "mikaPP"
+  ]
+}
