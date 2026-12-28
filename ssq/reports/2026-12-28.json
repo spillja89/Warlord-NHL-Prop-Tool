@@ -1,0 +1,138 @@
+{
+  "combos": [
+    {
+      "kind": "SGP",
+      "note": "A Draisaitl pass to McDavid could cover two legs. Bouchard still needs three shots on net. All three depend on Edmonton sustaining possession on a back-to-back. No combined quote, tracked for hits only.",
+      "refs": [
+        "leo",
+        "goal",
+        "shot"
+      ],
+      "title": "Edmonton pressure"
+    }
+  ],
+  "date": "2026-12-28",
+  "extra": [],
+  "locked_utc": "2026-12-28T14:22:45Z",
+  "schema": 1,
+  "tickets": [
+    {
+      "book": "BetMGM",
+      "category": "Single",
+      "date": "2026-12-28",
+      "hits": [
+        5,
+        9,
+        14
+      ],
+      "id": "leo",
+      "legs": [
+        {
+          "game": "EDM@WSH",
+          "game_id": 2026020622,
+          "line": 0.5,
+          "market": "Assists",
+          "odds_utc": "2026-12-28T14:21:56Z",
+          "player": "Leon Draisaitl",
+          "player_id": 8477934,
+          "start_utc": "2026-12-29T00:00:00Z",
+          "team": "EDM"
+        }
+      ],
+      "locked_utc": "2026-12-28T14:22:45Z",
+      "odds": -120,
+      "rationale": "Draisaitl recorded an assist in 5 of 5, 9 of 10 and 14 of 20. Seven of his last 14 assists came at five-on-five, a useful route against Washington’s penalty kill.",
+      "source": "https://www.optimal-bet.com/nhl/players/439426ee-3eb8-4a37-b60e-43887c932075/leon-draisaitl/assists"
+    },
+    {
+      "book": "BetMGM",
+      "category": "Single",
+      "date": "2026-12-28",
+      "hits": [
+        4,
+        7,
+        12
+      ],
+      "id": "mac",
+      "legs": [
+        {
+          "game": "EDM@WSH",
+          "game_id": 2026020622,
+          "line": 1.5,
+          "market": "Points",
+          "odds_utc": "2026-12-28T14:21:57Z",
+          "player": "Connor McDavid",
+          "player_id": 8478402,
+          "start_utc": "2026-12-29T00:00:00Z",
+          "team": "EDM"
+        }
+      ],
+      "locked_utc": "2026-12-28T14:22:45Z",
+      "odds": 125,
+      "rationale": "McDavid recorded multiple points in 4 of 5, 7 of 10 and 12 of 20. He averaged 24 minutes a night in the last ten, with 21 points and 34 shots.",
+      "source": "https://www.optimal-bet.com/nhl/players/676aae69-7455-4cc5-98d5-5c9f8bd39b80/connor-mcdavid/points"
+    },
+    {
+      "book": "BetMGM",
+      "category": "Single",
+      "date": "2026-12-28",
+      "hits": [
+        4,
+        7,
+        11
+      ],
+      "id": "shot",
+      "legs": [
+        {
+          "game": "EDM@WSH",
+          "game_id": 2026020622,
+          "line": 2.5,
+          "market": "SOG",
+          "odds_utc": "2026-12-28T14:21:56Z",
+          "player": "Evan Bouchard",
+          "player_id": 8480803,
+          "start_utc": "2026-12-29T00:00:00Z",
+          "team": "EDM"
+        }
+      ],
+      "locked_utc": "2026-12-28T14:22:45Z",
+      "odds": 100,
+      "rationale": "Bouchard had three shots in 4 of 5, 7 of 10 and 11 of 20. His 20.5 five-on-five minutes per night over ten give him volume even with few penalties.",
+      "source": "https://www.optimal-bet.com/nhl/players/fd7a8741-d32c-4905-9256-31bf234e7876/evan-bouchard/shotsTotal"
+    },
+    {
+      "book": "BetMGM",
+      "category": "Single",
+      "date": "2026-12-28",
+      "hits": [
+        5,
+        8,
+        14
+      ],
+      "id": "goal",
+      "legs": [
+        {
+          "game": "EDM@WSH",
+          "game_id": 2026020622,
+          "line": 0.5,
+          "market": "Goal",
+          "odds_utc": "2026-12-28T14:21:56Z",
+          "player": "Connor McDavid",
+          "player_id": 8478402,
+          "start_utc": "2026-12-29T00:00:00Z",
+          "team": "EDM"
+        }
+      ],
+      "locked_utc": "2026-12-28T14:22:45Z",
+      "odds": 145,
+      "rationale": "McDavid scored in 5 of 5, 8 of 10 and 14 of 20. Ten goals against 5.30 expected over ten makes the finishing pace difficult to sustain.",
+      "source": "https://www.optimal-bet.com/nhl/players/676aae69-7455-4cc5-98d5-5c9f8bd39b80/connor-mcdavid/goals"
+    }
+  ],
+  "top": [
+    "leo",
+    "mac",
+    "shot",
+    "goal"
+  ]
+}
