@@ -9,6 +9,8 @@ import streamlit as st
 from ssq_grading import _utc
 from ssq_reports import COMBO_KINDS, check_report, combo_record, reports
 from ssq_store import ROOT, CT, check_lock, local_locks, local_results, replay
+from ssq_rankings import unpack, mark_tickets
+from ssq_slate_view import render_slate
 
 _BASE = "https://raw.githubusercontent.com/spillja89/Warlord-NHL-Prop-Tool/launch/2026-warlord-readiness/ssq"
 _MARKET = {"Goal": "goals", "Points": "points", "Assists": "assists",
@@ -18,7 +20,7 @@ _MARKET = {"Goal": "goals", "Points": "points", "Assists": "assists",
 @st.cache_data(ttl=120, show_spinner=False)
 def _get(path, bucket):
     r = requests.get(f"{_BASE}/{path}", params={"v": bucket}, timeout=(2, 4))
-    if r.status_code == 404 and path.startswith(("locks/", "reports/")):
+    if r.status_code == 404 and path.startswith(("locks/", "reports/", "rankings/")):
         return None
     r.raise_for_status()
     return r.json()
@@ -272,6 +274,34 @@ def _combo_history(record):
     st.caption("Open Top props & parlays and choose a date to see all three legs of each ticket.")
 
 
+def _rankings(now, tickets):
+    today = now.date().isoformat()
+    saved = {p.stem for p in (ROOT / "rankings").glob("????-??-??.json")}
+    days = sorted(saved | {today} | {t["date"] for t in tickets}, reverse=True)
+    day = st.selectbox("Ranking date", days, key="ssq_ranking_day",
+                       format_func=lambda d: ("Today · " if d == today else "") + d)
+    path = ROOT / "rankings" / (day + ".json")
+    try:
+        if path.is_file():
+            doc = json.loads(path.read_bytes())
+        elif day == today:
+            doc = _get("rankings/" + day + ".json", int(now.timestamp()) // 120)
+        else:
+            doc = None
+        if not doc:
+            st.info("No matchup rankings published for this date. Earlier picks keep their original records.")
+            return
+        slate = unpack(doc, day)
+        mark_tickets(slate, tickets)
+        st.caption(f'Prices captured {_time(slate["observed"])} · Lineups and goalies checked '
+                   f'{_time(slate["roles_observed"])} · Pregame snapshot. Prices can change.')
+        if any(row["locked"] for row in slate["rows"]):
+            st.caption("On locked card marks the same player and line. The ticket price in Picks by date governs grading.")
+        render_slate(slate)
+    except (OSError, requests.RequestException, KeyError, TypeError, ValueError, IndexError, AttributeError):
+        st.warning("Couldn’t verify these rankings. Locked picks and grades are still available.")
+
+
 def render():
     now = datetime.now(CT)
     st.title("SSQ 2.0 Picks")
@@ -291,7 +321,7 @@ def render():
         st.warning("Couldn’t verify the combo reports. Their record is withheld until the files agree.")
     if combos:
         _combo_banner(combos)
-    slate, report, record = st.tabs(["Picks by date", "Top props & parlays", "Results and history"])
+    slate, rankings, report, record = st.tabs(["Picks by date", "Slate rankings", "Top props & parlays", "Results and history"])
     with slate:
         today = now.date().isoformat()
         days = sorted({today, *(t["date"] for t in tickets)}, reverse=True)
@@ -312,6 +342,8 @@ def render():
                                    key=f"ssq_main_download_{day}")
         for t in group:
             _card(t, cases.get(t["id"]))
+    with rankings:
+        _rankings(now, tickets)
     with report:
         try:
             if combos:
