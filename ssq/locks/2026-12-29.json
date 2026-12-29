@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-29",
+  "locked_utc": "2026-12-29T14:30:27Z",
+  "schema": 1,
+  "tickets": [
+    {
+      "book": "BetMGM",
+      "category": "Single",
+      "date": "2026-12-29",
+      "id": "2026-12-29-01",
+      "legs": [
+        {
+          "game": "CAR@PIT",
+          "game_id": 2026020630,
+          "line": 0.5,
+          "market": "Points",
+          "odds_utc": "2026-12-29T14:17:56+00:00",
+          "player": "Sebastian Aho",
+          "player_id": 8478427,
+          "start_utc": "2026-12-30T00:00:00Z",
+          "team": "CAR"
+        }
+      ],
+      "locked_utc": "2026-12-29T14:30:27Z",
+      "odds": -220,
+      "rationale": "Aho has a point in 4/5, 9/10 and 17/20, with 30/38 on the season. He has 14 points in ten, six on the power play. The other eight give him a way to clear this line even on a quiet night for penalties.",
+      "source": "https://betsharp.com/nhl/player/sebastian-aho"
+    },
+    {
+      "book": "BetMGM",
+      "category": "Single",
+      "date": "2026-12-29",
+      "id": "2026-12-29-02",
+      "legs": [
+        {
+          "game": "SJS@CGY",
+          "game_id": 2026020632,
+          "line": 0.5,
+          "market": "Assists",
+          "odds_utc": "2026-12-29T14:17:57+00:00",
+          "player": "Macklin Celebrini",
+          "player_id": 8484801,
+          "start_utc": "2026-12-30T01:00:00Z",
+          "team": "SJS"
+        }
+      ],
+      "locked_utc": "2026-12-29T14:30:27Z",
+      "odds": -135,
+      "rationale": "Celebrini has an assist in 5/5, 10/10 and 16/20, and in 26/40 on the season. He recorded 16 assists in his last ten. Nine were primary. Calgary’s recent shot and chance allowance makes the five-on-five matchup the strongest part of the case.",
+      "source": "https://betsharp.com/nhl/player/macklin-celebrini"
+    },
+    {
+      "book": "BetRivers",
+      "category": "Single",
+      "date": "2026-12-29",
+      "id": "2026-12-29-03",
+      "legs": [
+        {
+          "game": "NSH@TBL",
+          "game_id": 2026020628,
+          "line": 2.5,
+          "market": "SOG",
+          "odds_utc": "2026-12-29T14:17:09+00:00",
+          "player": "Roman Josi",
+          "player_id": 8474600,
+          "start_utc": "2026-12-30T00:00:00Z",
+          "team": "NSH"
+        }
+      ],
+      "locked_utc": "2026-12-29T14:30:27Z",
+      "odds": -121,
+      "rationale": "Josi put 6, 5, 4, 3 and 3 shots on net in his last five. He cleared 2.5 in 5/5, 9/10 and 14/20. Each of his last two five-game stretches averaged 4.2 shots, so the recent pace survives a change of window.",
+      "source": "https://betsharp.com/nhl/props?m=shots"
+    },
+    {
+      "book": "BetMGM",
+      "category": "Longshot",
+      "date": "2026-12-29",
+      "id": "2026-12-29-04",
+      "legs": [
+        {
+          "game": "CBJ@MTL",
+          "game_id": 2026020626,
+          "line": 0.5,
+          "market": "Points",
+          "odds_utc": "2026-12-29T14:17:09+00:00",
+          "player": "Damon Severson",
+          "player_id": 8476923,
+          "start_utc": "2026-12-30T00:00:00Z",
+          "team": "CBJ"
+        }
+      ],
+      "locked_utc": "2026-12-29T14:30:27Z",
+      "odds": 210,
+      "rationale": "Severson has a point in 5/5, 7/10 and 12/20, with 17/36 for the season. Six of his last seven points came outside the power play. The appeal at +210 comes from how often he is on the ice for Columbus chances.",
+      "source": "https://betsharp.com/nhl/props?m=hockey_points"
+    }
+  ]
+}

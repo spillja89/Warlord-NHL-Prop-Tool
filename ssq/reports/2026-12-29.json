@@ -1,0 +1,362 @@
+{
+  "combos": [
+    {
+      "kind": "Parlay",
+      "note": "Aho and Celebrini need teammates to convert chances, while Makar can get there on saves. His 20-game rate is the weakest relative to price. BetMGM individual lines only. No combined quote or units.",
+      "refs": [
+        "aho-point",
+        "celebrini-assist",
+        "makar-shots"
+      ],
+      "title": "Three games, three roles"
+    },
+    {
+      "kind": "SGP",
+      "note": "Aho and Blake can share a scoring play. Jarvis needs three shots on net. All three cleared in 7 of their last 10 common games and 11 of 20, matched by game ID. BetMGM individual lines only. No combined quote or units.",
+      "refs": [
+        "aho-point",
+        "blake-point",
+        "jarvis-shots"
+      ],
+      "title": "Carolina creates pressure"
+    },
+    {
+      "kind": "SGP+",
+      "note": "A Celebrini assist on a Smith goal covers both Sharks legs. They cleared together in 10 of 10 but only 12 of 20 common games. Aho adds a separate game. These options repeat picks and share risk. BetMGM individual lines only. No combined quote or units.",
+      "refs": [
+        "celebrini-assist",
+        "smith-point",
+        "aho-point"
+      ],
+      "title": "Two Sharks and a Hurricane"
+    }
+  ],
+  "date": "2026-12-29",
+  "extra": [
+    "severson-point",
+    "blake-point",
+    "jarvis-shots",
+    "smith-point",
+    "makar-shots"
+  ],
+  "locked_utc": "2026-12-29T14:30:28Z",
+  "schema": 1,
+  "tickets": [
+    {
+      "book": "BetMGM",
+      "category": "Single",
+      "date": "2026-12-29",
+      "hits": [
+        4,
+        9,
+        17
+      ],
+      "id": "aho-point",
+      "legs": [
+        {
+          "game": "CAR@PIT",
+          "game_id": 2026020630,
+          "line": 0.5,
+          "market": "Points",
+          "odds_utc": "2026-12-29T14:17:56+00:00",
+          "player": "Sebastian Aho",
+          "player_id": 8478427,
+          "start_utc": "2026-12-30T00:00:00Z",
+          "team": "CAR"
+        }
+      ],
+      "locked_utc": "2026-12-29T14:30:28Z",
+      "odds": -220,
+      "rationale": "Aho has a point in 4/5, 9/10 and 17/20, with 30/38 on the season. He has 14 points in ten, six on the power play. The other eight give him a way to clear this line even on a quiet night for penalties.",
+      "source": "https://betsharp.com/nhl/player/sebastian-aho"
+    },
+    {
+      "book": "BetMGM",
+      "category": "Single",
+      "date": "2026-12-29",
+      "hits": [
+        5,
+        10,
+        16
+      ],
+      "id": "celebrini-assist",
+      "legs": [
+        {
+          "game": "SJS@CGY",
+          "game_id": 2026020632,
+          "line": 0.5,
+          "market": "Assists",
+          "odds_utc": "2026-12-29T14:17:57+00:00",
+          "player": "Macklin Celebrini",
+          "player_id": 8484801,
+          "start_utc": "2026-12-30T01:00:00Z",
+          "team": "SJS"
+        }
+      ],
+      "locked_utc": "2026-12-29T14:30:28Z",
+      "odds": -135,
+      "rationale": "Celebrini has an assist in 5/5, 10/10 and 16/20, and in 26/40 on the season. He recorded 16 assists in his last ten. Nine were primary. Calgary’s recent shot and chance allowance makes the five-on-five matchup the strongest part of the case.",
+      "source": "https://betsharp.com/nhl/player/macklin-celebrini"
+    },
+    {
+      "book": "BetRivers",
+      "category": "Single",
+      "date": "2026-12-29",
+      "hits": [
+        5,
+        9,
+        14
+      ],
+      "id": "josi-shots",
+      "legs": [
+        {
+          "game": "NSH@TBL",
+          "game_id": 2026020628,
+          "line": 2.5,
+          "market": "SOG",
+          "odds_utc": "2026-12-29T14:17:09+00:00",
+          "player": "Roman Josi",
+          "player_id": 8474600,
+          "start_utc": "2026-12-30T00:00:00Z",
+          "team": "NSH"
+        }
+      ],
+      "locked_utc": "2026-12-29T14:30:28Z",
+      "odds": -121,
+      "rationale": "Josi put 6, 5, 4, 3 and 3 shots on net in his last five. He cleared 2.5 in 5/5, 9/10 and 14/20. Each of his last two five-game stretches averaged 4.2 shots, so the recent pace survives a change of window.",
+      "source": "https://betsharp.com/nhl/props?m=shots"
+    },
+    {
+      "book": "BetMGM",
+      "category": "Single",
+      "date": "2026-12-29",
+      "hits": [
+        5,
+        7,
+        12
+      ],
+      "id": "severson-point",
+      "legs": [
+        {
+          "game": "CBJ@MTL",
+          "game_id": 2026020626,
+          "line": 0.5,
+          "market": "Points",
+          "odds_utc": "2026-12-29T14:17:09+00:00",
+          "player": "Damon Severson",
+          "player_id": 8476923,
+          "start_utc": "2026-12-30T00:00:00Z",
+          "team": "CBJ"
+        }
+      ],
+      "locked_utc": "2026-12-29T14:30:28Z",
+      "odds": 210,
+      "rationale": "Severson has a point in 5/5, 7/10 and 12/20, with 17/36 for the season. Six of his last seven points came outside the power play. The appeal at +210 comes from how often he is on the ice for Columbus chances.",
+      "source": "https://betsharp.com/nhl/props?m=hockey_points"
+    },
+    {
+      "book": "DraftKings",
+      "category": "Single",
+      "date": "2026-12-29",
+      "hits": [
+        2,
+        5,
+        10
+      ],
+      "id": "aho-goal",
+      "legs": [
+        {
+          "game": "CAR@PIT",
+          "game_id": 2026020630,
+          "line": 0.5,
+          "market": "Goal",
+          "odds_utc": "2026-12-29T14:17:56+00:00",
+          "player": "Sebastian Aho",
+          "player_id": 8478427,
+          "start_utc": "2026-12-30T00:00:00Z",
+          "team": "CAR"
+        }
+      ],
+      "locked_utc": "2026-12-29T14:30:28Z",
+      "odds": 175,
+      "rationale": "Aho scored in 5/10 and 10/20 with 0.485 individual xG per game over ten. Pittsburgh’s projected starter carries a .873 save rate. The goal requires Aho himself to finish.",
+      "source": "https://betsharp.com/nhl/player/sebastian-aho"
+    },
+    {
+      "book": "BetMGM",
+      "category": "Single",
+      "date": "2026-12-29",
+      "hits": [
+        2,
+        6,
+        12
+      ],
+      "id": "celebrini-double",
+      "legs": [
+        {
+          "game": "SJS@CGY",
+          "game_id": 2026020632,
+          "line": 1.5,
+          "market": "Points",
+          "odds_utc": "2026-12-29T14:17:57+00:00",
+          "player": "Macklin Celebrini",
+          "player_id": 8484801,
+          "start_utc": "2026-12-30T01:00:00Z",
+          "team": "SJS"
+        }
+      ],
+      "locked_utc": "2026-12-29T14:30:28Z",
+      "odds": 155,
+      "rationale": "Celebrini reached two points in 6/10 and 12/20. Only 2/5 recently and a projected second-unit role both favor the assist as the official selection.",
+      "source": "https://betsharp.com/nhl/player/macklin-celebrini"
+    },
+    {
+      "book": "bet365",
+      "category": "Single",
+      "date": "2026-12-29",
+      "hits": [
+        2,
+        5,
+        7
+      ],
+      "id": "mackinnon-pp",
+      "legs": [
+        {
+          "game": "STL@COL",
+          "game_id": 2026020633,
+          "line": 0.5,
+          "market": "PPP",
+          "odds_utc": "2026-12-29T14:18:03+00:00",
+          "player": "Nathan MacKinnon",
+          "player_id": 8477492,
+          "start_utc": "2026-12-30T02:00:00Z",
+          "team": "COL"
+        }
+      ],
+      "locked_utc": "2026-12-29T14:30:28Z",
+      "odds": 150,
+      "rationale": "MacKinnon leads seven eligible PPP lines. Projected on PP1, he averaged 4:01 of total power-play time and had a hand in 6 of 10 Colorado power-play goals over ten. St. Louis allowed 9.78 xGA/60 and killed 71%. His 7/20 hit rate is below the 40% hurdle and Joel Hofer is projected at .918.",
+      "source": "https://www.optimal-bet.com/nhl/players/2d40019a-083d-45ec-9556-0e890216175f/nathan-mackinnon/powerPlayPoints"
+    },
+    {
+      "book": "BetMGM",
+      "category": "Single",
+      "date": "2026-12-29",
+      "hits": [
+        3,
+        8,
+        17
+      ],
+      "id": "blake-point",
+      "legs": [
+        {
+          "game": "CAR@PIT",
+          "game_id": 2026020630,
+          "line": 0.5,
+          "market": "Points",
+          "odds_utc": "2026-12-29T14:17:09+00:00",
+          "player": "Jackson Blake",
+          "player_id": 8482809,
+          "start_utc": "2026-12-30T00:00:00Z",
+          "team": "CAR"
+        }
+      ],
+      "locked_utc": "2026-12-29T14:30:28Z",
+      "odds": -165,
+      "rationale": "Blake recorded a point in 17/20 and averaged 3:28 per game at 5v4 over ten. He and Aho can share credit on one goal, but both rely on the same Carolina offense.",
+      "source": "https://betsharp.com/nhl/props?m=hockey_points"
+    },
+    {
+      "book": "BetMGM",
+      "category": "Single",
+      "date": "2026-12-29",
+      "hits": [
+        3,
+        7,
+        11
+      ],
+      "id": "jarvis-shots",
+      "legs": [
+        {
+          "game": "CAR@PIT",
+          "game_id": 2026020630,
+          "line": 2.5,
+          "market": "SOG",
+          "odds_utc": "2026-12-29T14:17:09+00:00",
+          "player": "Seth Jarvis",
+          "player_id": 8482093,
+          "start_utc": "2026-12-30T00:00:00Z",
+          "team": "CAR"
+        }
+      ],
+      "locked_utc": "2026-12-29T14:30:28Z",
+      "odds": 125,
+      "rationale": "Jarvis has 7/10 above 2.5. His last five dropped to 2.4 shots from 3.2, making this the fragile leg. The BetMGM reference keeps the three legs at one book. FanDuel offered +134 separately.",
+      "source": "https://betsharp.com/nhl/props?m=shots"
+    },
+    {
+      "book": "BetMGM",
+      "category": "Single",
+      "date": "2026-12-29",
+      "hits": [
+        5,
+        10,
+        14
+      ],
+      "id": "smith-point",
+      "legs": [
+        {
+          "game": "SJS@CGY",
+          "game_id": 2026020632,
+          "line": 0.5,
+          "market": "Points",
+          "odds_utc": "2026-12-29T14:17:09+00:00",
+          "player": "Will Smith",
+          "player_id": 8484227,
+          "start_utc": "2026-12-30T01:00:00Z",
+          "team": "SJS"
+        }
+      ],
+      "locked_utc": "2026-12-29T14:30:28Z",
+      "odds": -140,
+      "rationale": "Smith has a point in ten straight, including nine goals in that window. His 5v5 on-ice xGF per game dropped from 0.90 to 0.71 over the last two five-game samples.",
+      "source": "https://betsharp.com/nhl/props?m=hockey_points"
+    },
+    {
+      "book": "BetMGM",
+      "category": "Single",
+      "date": "2026-12-29",
+      "hits": [
+        4,
+        7,
+        12
+      ],
+      "id": "makar-shots",
+      "legs": [
+        {
+          "game": "STL@COL",
+          "game_id": 2026020633,
+          "line": 2.5,
+          "market": "SOG",
+          "odds_utc": "2026-12-29T14:17:09+00:00",
+          "player": "Cale Makar",
+          "player_id": 8480069,
+          "start_utc": "2026-12-30T02:00:00Z",
+          "team": "COL"
+        }
+      ],
+      "locked_utc": "2026-12-29T14:30:28Z",
+      "odds": -150,
+      "rationale": "Makar has 7/10 over 2.5, taking 7.9 attempts per game. St. Louis allowed 28.51 shots per 60 at five-on-five. The longer 12/20 sample only matches the price hurdle.",
+      "source": "https://betsharp.com/nhl/props?m=shots"
+    }
+  ],
+  "top": [
+    "aho-point",
+    "celebrini-double",
+    "celebrini-assist",
+    "aho-goal",
+    "josi-shots",
+    "mackinnon-pp"
+  ]
+}

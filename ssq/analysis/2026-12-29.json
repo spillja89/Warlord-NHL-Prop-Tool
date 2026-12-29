@@ -1,0 +1,1215 @@
+{
+  "date": "2026-12-29",
+  "locked_utc": "2026-12-29T14:30:27Z",
+  "stories": [
+    {
+      "book": "BetMGM",
+      "forms": [
+        [
+          "L5",
+          "4/5",
+          "80.0%",
+          "1.00"
+        ],
+        [
+          "L10",
+          "9/10",
+          "90.0%",
+          "1.40"
+        ],
+        [
+          "L20",
+          "17/20",
+          "85.0%",
+          "1.35"
+        ],
+        [
+          "Season",
+          "30/38",
+          "78.9%",
+          "1.32"
+        ]
+      ],
+      "game": "CAR@PIT",
+      "game_id": 2026020630,
+      "id": "2026-12-29-01",
+      "intro": "Aho has a point in 4/5, 9/10 and 17/20, with 30/38 on the season. He has 14 points in ten, six on the power play. The other eight give him a way to clear this line even on a quiet night for penalties.",
+      "line": 0.5,
+      "log": [
+        [
+          "2026-12-28",
+          "TBL",
+          1,
+          "18:06"
+        ],
+        [
+          "2026-12-26",
+          "PIT",
+          1,
+          "19:29"
+        ],
+        [
+          "2026-12-21",
+          "VGK",
+          1,
+          "19:51"
+        ],
+        [
+          "2026-12-18",
+          "COL",
+          2,
+          "22:57"
+        ],
+        [
+          "2026-12-17",
+          "UTA",
+          0,
+          "16:51"
+        ],
+        [
+          "2026-12-15",
+          "CBJ",
+          1,
+          "17:41"
+        ],
+        [
+          "2026-12-13",
+          "BOS",
+          1,
+          "17:04"
+        ],
+        [
+          "2026-12-11",
+          "NYI",
+          2,
+          "20:21"
+        ],
+        [
+          "2026-12-08",
+          "NYR",
+          3,
+          "16:24"
+        ],
+        [
+          "2026-12-05",
+          "TOR",
+          2,
+          "20:43"
+        ],
+        [
+          "2026-12-03",
+          "CBJ",
+          0,
+          "24:24"
+        ],
+        [
+          "2026-11-30",
+          "NYR",
+          1,
+          "19:27"
+        ],
+        [
+          "2026-11-28",
+          "OTT",
+          1,
+          "20:22"
+        ],
+        [
+          "2026-11-25",
+          "TBL",
+          1,
+          "19:21"
+        ],
+        [
+          "2026-11-22",
+          "NYR",
+          1,
+          "17:05"
+        ],
+        [
+          "2026-11-21",
+          "EDM",
+          3,
+          "20:40"
+        ],
+        [
+          "2026-11-19",
+          "MTL",
+          0,
+          "21:08"
+        ],
+        [
+          "2026-11-14",
+          "SEA",
+          1,
+          "18:50"
+        ],
+        [
+          "2026-11-12",
+          "SEA",
+          2,
+          "17:53"
+        ],
+        [
+          "2026-11-07",
+          "CHI",
+          3,
+          "14:54"
+        ]
+      ],
+      "market": "Points",
+      "marketnote": "Arturs Silovs is projected for Pittsburgh (.873, 3.39 GAA), with no confirmed start at capture. At this price a loss costs more than two wins earn.",
+      "matchup": [
+        [
+          "CAR 5v5 xGF",
+          "3.29",
+          "3.38",
+          "3.55",
+          "3.20",
+          "3.00"
+        ],
+        [
+          "PIT 5v5 xGA",
+          "2.54",
+          "2.46",
+          "2.30",
+          "2.62",
+          "2.90"
+        ],
+        [
+          "CAR 5v5 shots for",
+          "32.48",
+          "32.69",
+          "32.90",
+          "32.48",
+          "31.02"
+        ],
+        [
+          "PIT 5v5 shots against",
+          "25.90",
+          "26.29",
+          "25.91",
+          "26.66",
+          "28.33"
+        ],
+        [
+          "CAR PP xGF",
+          "9.36",
+          "9.43",
+          "9.32",
+          "9.54",
+          "7.76"
+        ],
+        [
+          "PIT PK xGA",
+          "8.08",
+          "7.56",
+          "6.78",
+          "8.38",
+          "9.17"
+        ]
+      ],
+      "origin": "Single",
+      "player": "Sebastian Aho",
+      "player_id": 8478427,
+      "price": -220,
+      "price_text": "BetMGM -220 requires 68.8% to break even. BetRivers was −265 and FanDuel −280. The −220 quote lowers the hurdle by almost four points versus BetRivers. Aho’s season hit rate is 78.9%.",
+      "sections": [
+        [
+          "Carolina can sustain pressure",
+          "Over ten games Carolina created 3.20 expected goals and 32.48 shots per 60 at five-on-five. Pittsburgh allowed 2.62 and 26.66, rising to 2.90 and 28.33 in its last five. Aho averaged 0.77 on-ice expected goals per game at five-on-five. His own xG across all strengths rose from 0.414 to 0.556 per game across the last two five-game stretches."
+        ],
+        [
+          "Why take a point over the assist",
+          "His primary assists fell from 1.20 to 0.20 per game over those same stretches. The point still pays when he finishes. Projected on PP1, he averaged 3:33 of power-play time and participated in six of nine Carolina power-play goals in his last ten. Carolina generated 9.54 xGF/60 at 5v4 against a kill allowing 8.38."
+        ],
+        [
+          "Power plays and penalty kills",
+          "CAR scored on 9 of 32 power plays in its last 10 games. PIT conceded 5 goals in 25 chances, a 80.0% kill. It gave up at least one in 4 of those 10 games."
+        ]
+      ],
+      "sources": [
+        [
+          "NHL log",
+          "https://api-web.nhle.com/v1/player/8478427/game-log/20262027/2"
+        ],
+        [
+          "MoneyPuck",
+          "https://moneypuck.com/data.htm"
+        ],
+        [
+          "Price",
+          "https://betsharp.com/nhl/player/sebastian-aho"
+        ],
+        [
+          "Lines",
+          "https://www.rotowire.com/hockey/nhl-lineups.php"
+        ],
+        [
+          "Goalies",
+          "https://www.dailyfaceoff.com/starting-goalies/2026-12-29"
+        ],
+        [
+          "NHL schedule",
+          "https://api-web.nhle.com/v1/schedule/2026-12-29"
+        ]
+      ],
+      "tag": "Two ways onto the scoresheet",
+      "test": "The season check uses all 38 appearances through 2026-12-28 against the same line. The last 10 and the prior 10 are disjoint. These rates describe past games. No historical odds or projected win rate were used.",
+      "trend": [
+        [
+          "Hits",
+          "8/10",
+          "9/10"
+        ],
+        [
+          "5v5 minutes/game",
+          "13.15",
+          "12.81"
+        ],
+        [
+          "5v5 shots/game",
+          "0.80",
+          "2.40"
+        ],
+        [
+          "5v5 individual xG/game",
+          "0.17",
+          "0.21"
+        ],
+        [
+          "5v5 on-ice xGF/game",
+          "0.73",
+          "0.77"
+        ],
+        [
+          "5v4 minutes/game",
+          "3.60",
+          "3.37"
+        ],
+        [
+          "5v4 on-ice xGF/game",
+          "0.58",
+          "0.58"
+        ],
+        [
+          "All attempts/game",
+          "5.40",
+          "6.50"
+        ],
+        [
+          "All primary assists",
+          "4.00",
+          "7.00"
+        ]
+      ]
+    },
+    {
+      "book": "BetMGM",
+      "forms": [
+        [
+          "L5",
+          "5/5",
+          "100.0%",
+          "1.00"
+        ],
+        [
+          "L10",
+          "10/10",
+          "100.0%",
+          "1.60"
+        ],
+        [
+          "L20",
+          "16/20",
+          "80.0%",
+          "1.20"
+        ],
+        [
+          "Season",
+          "26/40",
+          "65.0%",
+          "1.00"
+        ]
+      ],
+      "game": "SJS@CGY",
+      "game_id": 2026020632,
+      "id": "2026-12-29-02",
+      "intro": "Celebrini has an assist in 5/5, 10/10 and 16/20, and in 26/40 on the season. He recorded 16 assists in his last ten. Nine were primary. Calgary’s recent shot and chance allowance makes the five-on-five matchup the strongest part of the case.",
+      "line": 0.5,
+      "log": [
+        [
+          "2026-12-28",
+          "WPG",
+          1,
+          "16:33"
+        ],
+        [
+          "2026-12-26",
+          "VGK",
+          1,
+          "24:59"
+        ],
+        [
+          "2026-12-22",
+          "SEA",
+          1,
+          "22:40"
+        ],
+        [
+          "2026-12-19",
+          "VAN",
+          1,
+          "21:33"
+        ],
+        [
+          "2026-12-16",
+          "VGK",
+          1,
+          "22:13"
+        ],
+        [
+          "2026-12-14",
+          "VAN",
+          2,
+          "18:06"
+        ],
+        [
+          "2026-12-11",
+          "LAK",
+          3,
+          "20:37"
+        ],
+        [
+          "2026-12-09",
+          "LAK",
+          1,
+          "17:25"
+        ],
+        [
+          "2026-12-08",
+          "SEA",
+          3,
+          "22:09"
+        ],
+        [
+          "2026-12-06",
+          "PIT",
+          2,
+          "20:16"
+        ],
+        [
+          "2026-12-04",
+          "NYI",
+          0,
+          "23:12"
+        ],
+        [
+          "2026-12-03",
+          "NYR",
+          1,
+          "20:07"
+        ],
+        [
+          "2026-12-01",
+          "NJD",
+          0,
+          "23:52"
+        ],
+        [
+          "2026-11-28",
+          "COL",
+          1,
+          "20:30"
+        ],
+        [
+          "2026-11-27",
+          "VGK",
+          1,
+          "20:21"
+        ],
+        [
+          "2026-11-25",
+          "ANA",
+          0,
+          "19:08"
+        ],
+        [
+          "2026-11-23",
+          "MIN",
+          2,
+          "22:28"
+        ],
+        [
+          "2026-11-21",
+          "SEA",
+          1,
+          "19:29"
+        ],
+        [
+          "2026-11-17",
+          "CGY",
+          0,
+          "23:10"
+        ],
+        [
+          "2026-11-15",
+          "NSH",
+          2,
+          "19:28"
+        ]
+      ],
+      "market": "Assists",
+      "marketnote": "San Jose averaged just 18.94 five-on-five shots per 60 over five. If the Sharks cannot sustain possession, the assist streak offers little protection. Wolf and the units are projections.",
+      "matchup": [
+        [
+          "SJS 5v5 xGF",
+          "2.31",
+          "2.39",
+          "2.58",
+          "2.21",
+          "2.12"
+        ],
+        [
+          "CGY 5v5 xGA",
+          "2.94",
+          "3.23",
+          "3.07",
+          "3.40",
+          "3.28"
+        ],
+        [
+          "SJS 5v5 shots for",
+          "25.27",
+          "25.65",
+          "26.42",
+          "24.94",
+          "18.94"
+        ],
+        [
+          "CGY 5v5 shots against",
+          "28.72",
+          "29.69",
+          "28.57",
+          "30.79",
+          "30.70"
+        ],
+        [
+          "SJS PP xGF",
+          "6.36",
+          "6.89",
+          "6.27",
+          "7.59",
+          "6.15"
+        ],
+        [
+          "CGY PK xGA",
+          "7.91",
+          "8.37",
+          "7.31",
+          "9.44",
+          "9.30"
+        ]
+      ],
+      "origin": "Single",
+      "player": "Macklin Celebrini",
+      "player_id": 8484801,
+      "price": -135,
+      "price_text": "BetMGM -135 requires 57.4% to break even. The 65% season frequency sits above the listed hurdle. At −154 on FanDuel the same assist would require 60.6%.",
+      "sections": [
+        [
+          "Where the chances come from",
+          "Celebrini played 16:34 per game at five-on-five over ten and 17:19 over five. His group created 0.875 expected goals per appearance at that strength over ten. San Jose as a team created only 2.21 per 60, but Calgary allowed 3.40 and 30.79 shots per 60. Projected starter Dustin Wolf had a .883 save rate and 3.38 GAA."
+        ],
+        [
+          "Why one assist",
+          "Five straight games with exactly one assist hid a dip in primary assists from 1.40 per game in the prior five to 0.40. He still averaged 3:00 on the power play across ten, contributing to six of nine Sharks power-play goals. The morning projection puts him on PP2. Calgary killed 89.3% over ten despite allowing 9.44 xGA/60 at 4v5."
+        ],
+        [
+          "Power plays and penalty kills",
+          "SJS scored on 9 of 27 power plays in its last 10 games. CGY conceded 3 goals in 28 chances, a 89.3% kill. It gave up at least one in 2 of those 10 games."
+        ]
+      ],
+      "sources": [
+        [
+          "NHL log",
+          "https://api-web.nhle.com/v1/player/8484801/game-log/20262027/2"
+        ],
+        [
+          "MoneyPuck",
+          "https://moneypuck.com/data.htm"
+        ],
+        [
+          "Price",
+          "https://betsharp.com/nhl/player/macklin-celebrini"
+        ],
+        [
+          "Lines",
+          "https://www.rotowire.com/hockey/nhl-lineups.php"
+        ],
+        [
+          "Goalies",
+          "https://www.dailyfaceoff.com/starting-goalies/2026-12-29"
+        ],
+        [
+          "NHL schedule",
+          "https://api-web.nhle.com/v1/schedule/2026-12-29"
+        ]
+      ],
+      "tag": "Start with the pass at even strength",
+      "test": "The season check uses all 40 appearances through 2026-12-28 against the same line. The last 10 and the prior 10 are disjoint. These rates describe past games. No historical odds or projected win rate were used.",
+      "trend": [
+        [
+          "Hits",
+          "6/10",
+          "10/10"
+        ],
+        [
+          "5v5 minutes/game",
+          "15.54",
+          "16.57"
+        ],
+        [
+          "5v5 shots/game",
+          "2.40",
+          "2.00"
+        ],
+        [
+          "5v5 individual xG/game",
+          "0.34",
+          "0.26"
+        ],
+        [
+          "5v5 on-ice xGF/game",
+          "0.84",
+          "0.88"
+        ],
+        [
+          "5v4 minutes/game",
+          "3.15",
+          "2.81"
+        ],
+        [
+          "5v4 on-ice xGF/game",
+          "0.32",
+          "0.32"
+        ],
+        [
+          "All attempts/game",
+          "6.70",
+          "6.00"
+        ],
+        [
+          "All primary assists",
+          "2.00",
+          "9.00"
+        ]
+      ]
+    },
+    {
+      "book": "BetRivers",
+      "forms": [
+        [
+          "L5",
+          "5/5",
+          "100.0%",
+          "4.20"
+        ],
+        [
+          "L10",
+          "9/10",
+          "90.0%",
+          "4.20"
+        ],
+        [
+          "L20",
+          "14/20",
+          "70.0%",
+          "3.45"
+        ],
+        [
+          "Season",
+          "21/39",
+          "53.8%",
+          "3.08"
+        ]
+      ],
+      "game": "NSH@TBL",
+      "game_id": 2026020628,
+      "id": "2026-12-29-03",
+      "intro": "Josi put 6, 5, 4, 3 and 3 shots on net in his last five. He cleared 2.5 in 5/5, 9/10 and 14/20. Each of his last two five-game stretches averaged 4.2 shots, so the recent pace survives a change of window.",
+      "line": 2.5,
+      "log": [
+        [
+          "2026-12-28",
+          "FLA",
+          6,
+          "23:36"
+        ],
+        [
+          "2026-12-26",
+          "DET",
+          5,
+          "24:59"
+        ],
+        [
+          "2026-12-22",
+          "WPG",
+          4,
+          "28:41"
+        ],
+        [
+          "2026-12-20",
+          "NJD",
+          3,
+          "27:36"
+        ],
+        [
+          "2026-12-18",
+          "NYR",
+          3,
+          "22:08"
+        ],
+        [
+          "2026-12-15",
+          "SEA",
+          5,
+          "23:11"
+        ],
+        [
+          "2026-12-12",
+          "SEA",
+          1,
+          "24:32"
+        ],
+        [
+          "2026-12-10",
+          "VAN",
+          3,
+          "20:53"
+        ],
+        [
+          "2026-12-08",
+          "CGY",
+          4,
+          "26:47"
+        ],
+        [
+          "2026-12-06",
+          "STL",
+          8,
+          "29:19"
+        ],
+        [
+          "2026-12-05",
+          "CBJ",
+          2,
+          "27:13"
+        ],
+        [
+          "2026-12-03",
+          "CHI",
+          2,
+          "22:32"
+        ],
+        [
+          "2026-11-30",
+          "OTT",
+          5,
+          "23:51"
+        ],
+        [
+          "2026-11-28",
+          "DET",
+          2,
+          "21:16"
+        ],
+        [
+          "2026-11-27",
+          "UTA",
+          1,
+          "23:56"
+        ],
+        [
+          "2026-11-25",
+          "DAL",
+          3,
+          "21:16"
+        ],
+        [
+          "2026-11-21",
+          "PIT",
+          2,
+          "24:44"
+        ],
+        [
+          "2026-11-17",
+          "MIN",
+          3,
+          "20:27"
+        ],
+        [
+          "2026-11-15",
+          "SJS",
+          4,
+          "27:19"
+        ],
+        [
+          "2026-11-13",
+          "VGK",
+          3,
+          "31:40"
+        ]
+      ],
+      "market": "SOG",
+      "marketnote": "Two of the last five finished exactly on three. A blocked attempt or less power-play time could remove the margin.",
+      "matchup": [
+        [
+          "NSH 5v5 xGF",
+          "2.53",
+          "2.56",
+          "2.50",
+          "2.61",
+          "2.59"
+        ],
+        [
+          "TBL 5v5 xGA",
+          "2.37",
+          "2.42",
+          "2.14",
+          "2.72",
+          "3.23"
+        ],
+        [
+          "NSH 5v5 shots for",
+          "25.00",
+          "26.65",
+          "25.53",
+          "27.80",
+          "26.15"
+        ],
+        [
+          "TBL 5v5 shots against",
+          "23.86",
+          "24.25",
+          "21.44",
+          "27.21",
+          "30.61"
+        ],
+        [
+          "NSH PP xGF",
+          "7.61",
+          "7.48",
+          "6.36",
+          "8.51",
+          "7.15"
+        ],
+        [
+          "TBL PK xGA",
+          "6.84",
+          "6.12",
+          "5.86",
+          "6.29",
+          "7.73"
+        ]
+      ],
+      "origin": "Single",
+      "player": "Roman Josi",
+      "player_id": 8474600,
+      "price": -121,
+      "price_text": "BetRivers -121 requires 54.8% to break even. His season mark of 21/39 is just below the required rate. The case depends on the sustained volume increase and the gap between −121 here and −140 at BetMGM.",
+      "sections": [
+        [
+          "How he gets to three",
+          "He attempted 8.4 shots per game over ten and put half on net. Five-on-five supplied 2.1 shots per game in 18:21 of ice time. Nashville averaged 27.80 shots per 60 at that strength. Tampa Bay allowed 27.21 over ten and 30.61 over five, up from 24.13 in the previous five."
+        ],
+        [
+          "The extra minutes",
+          "Josi is projected on PP1. His all-strength power-play time jumped from 3:19 to 5:43 per appearance in consecutive five-game samples. Tampa went shorthanded 3.7 times per game over ten. Nashville generated 8.51 xGF/60 at 5v4, but Tampa limited its opposition to 6.29. A save by projected starter Dennis Hildeby still counts."
+        ],
+        [
+          "Power plays and penalty kills",
+          "NSH scored on 9 of 36 power plays in its last 10 games. TBL conceded 9 goals in 37 chances, a 75.7% kill. It gave up at least one in 6 of those 10 games."
+        ]
+      ],
+      "sources": [
+        [
+          "NHL log",
+          "https://api-web.nhle.com/v1/player/8474600/game-log/20262027/2"
+        ],
+        [
+          "MoneyPuck",
+          "https://moneypuck.com/data.htm"
+        ],
+        [
+          "Price",
+          "https://betsharp.com/nhl/props?m=shots"
+        ],
+        [
+          "Lines",
+          "https://www.rotowire.com/hockey/nhl-lineups.php"
+        ],
+        [
+          "Goalies",
+          "https://www.dailyfaceoff.com/starting-goalies/2026-12-29"
+        ],
+        [
+          "NHL schedule",
+          "https://api-web.nhle.com/v1/schedule/2026-12-29"
+        ]
+      ],
+      "tag": "Three shots from repeat volume",
+      "test": "The season check uses all 39 appearances through 2026-12-28 against the same line. The last 10 and the prior 10 are disjoint. These rates describe past games. No historical odds or projected win rate were used.",
+      "trend": [
+        [
+          "Hits",
+          "5/10",
+          "9/10"
+        ],
+        [
+          "5v5 minutes/game",
+          "18.84",
+          "18.35"
+        ],
+        [
+          "5v5 shots/game",
+          "2.20",
+          "2.10"
+        ],
+        [
+          "5v5 individual xG/game",
+          "0.14",
+          "0.15"
+        ],
+        [
+          "5v5 on-ice xGF/game",
+          "0.79",
+          "0.85"
+        ],
+        [
+          "5v4 minutes/game",
+          "3.13",
+          "4.34"
+        ],
+        [
+          "5v4 on-ice xGF/game",
+          "0.38",
+          "0.66"
+        ],
+        [
+          "All attempts/game",
+          "5.70",
+          "8.40"
+        ],
+        [
+          "All primary assists",
+          "1.00",
+          "5.00"
+        ]
+      ]
+    },
+    {
+      "book": "BetMGM",
+      "forms": [
+        [
+          "L5",
+          "5/5",
+          "100.0%",
+          "1.00"
+        ],
+        [
+          "L10",
+          "7/10",
+          "70.0%",
+          "0.70"
+        ],
+        [
+          "L20",
+          "12/20",
+          "60.0%",
+          "0.60"
+        ],
+        [
+          "Season",
+          "17/36",
+          "47.2%",
+          "0.53"
+        ]
+      ],
+      "game": "CBJ@MTL",
+      "game_id": 2026020626,
+      "id": "2026-12-29-04",
+      "intro": "Severson has a point in 5/5, 7/10 and 12/20, with 17/36 for the season. Six of his last seven points came outside the power play. The appeal at +210 comes from how often he is on the ice for Columbus chances.",
+      "line": 0.5,
+      "log": [
+        [
+          "2026-12-27",
+          "EDM",
+          1,
+          "25:32"
+        ],
+        [
+          "2026-12-26",
+          "WSH",
+          1,
+          "20:59"
+        ],
+        [
+          "2026-12-22",
+          "MTL",
+          1,
+          "23:49"
+        ],
+        [
+          "2026-12-21",
+          "PHI",
+          1,
+          "21:59"
+        ],
+        [
+          "2026-12-19",
+          "LAK",
+          1,
+          "23:33"
+        ],
+        [
+          "2026-12-17",
+          "SEA",
+          0,
+          "22:15"
+        ],
+        [
+          "2026-12-15",
+          "CAR",
+          1,
+          "20:55"
+        ],
+        [
+          "2026-12-13",
+          "NYR",
+          0,
+          "23:56"
+        ],
+        [
+          "2026-12-12",
+          "MTL",
+          0,
+          "22:33"
+        ],
+        [
+          "2026-12-10",
+          "MIN",
+          1,
+          "21:23"
+        ],
+        [
+          "2026-12-07",
+          "TBL",
+          0,
+          "22:54"
+        ],
+        [
+          "2026-12-05",
+          "NSH",
+          1,
+          "20:17"
+        ],
+        [
+          "2026-12-03",
+          "CAR",
+          0,
+          "24:00"
+        ],
+        [
+          "2026-11-30",
+          "PIT",
+          1,
+          "20:45"
+        ],
+        [
+          "2026-11-27",
+          "DET",
+          0,
+          "23:00"
+        ],
+        [
+          "2026-11-25",
+          "NJD",
+          0,
+          "24:32"
+        ],
+        [
+          "2026-11-23",
+          "NJD",
+          1,
+          "23:55"
+        ],
+        [
+          "2026-11-21",
+          "TOR",
+          1,
+          "24:36"
+        ],
+        [
+          "2026-11-19",
+          "CHI",
+          1,
+          "22:18"
+        ],
+        [
+          "2026-11-17",
+          "NYI",
+          0,
+          "16:42"
+        ]
+      ],
+      "market": "Points",
+      "marketnote": "Three goals on 14 shots in ten against about 1.02 individual xG looks difficult to repeat. Montreal projects Jacob Fowler (.906 save rate, +11.2 goals saved above expected). This carries the most uncertainty.",
+      "matchup": [
+        [
+          "CBJ 5v5 xGF",
+          "2.49",
+          "2.50",
+          "2.65",
+          "2.37",
+          "2.35"
+        ],
+        [
+          "MTL 5v5 xGA",
+          "2.47",
+          "2.37",
+          "2.29",
+          "2.45",
+          "2.60"
+        ],
+        [
+          "CBJ 5v5 shots for",
+          "25.24",
+          "25.52",
+          "26.25",
+          "24.85",
+          "26.31"
+        ],
+        [
+          "MTL 5v5 shots against",
+          "24.57",
+          "23.61",
+          "22.76",
+          "24.44",
+          "27.06"
+        ],
+        [
+          "CBJ PP xGF",
+          "6.08",
+          "5.63",
+          "5.54",
+          "5.75",
+          "5.95"
+        ],
+        [
+          "MTL PK xGA",
+          "8.10",
+          "7.84",
+          "7.52",
+          "8.17",
+          "9.02"
+        ]
+      ],
+      "origin": "Longshot",
+      "player": "Damon Severson",
+      "player_id": 8476923,
+      "price": 210,
+      "price_text": "BetMGM +210 requires 32.3% to break even. BetRivers offered +200. Even over the whole season he recorded a point in 47.2% of appearances. That is historical context, with a volatile scoring mix.",
+      "sections": [
+        [
+          "A long look at five-on-five",
+          "He averaged 20:04 at five-on-five in the last ten and 20:24 in the last five. Columbus generated 0.822 expected goals per appearance with him out there over ten. Team-wide, Columbus created 2.37 xGF/60 against Montreal’s 2.45 xGA/60. Montreal allowed 2.60 over five. This is a modest matchup."
+        ],
+        [
+          "Treat the unit projection cautiously",
+          "RotoWire projects PP1, but his last ten averaged just 35 seconds of total power-play time. His participation was one of five team power-play goals. Columbus generated 5.75 xGF/60 at 5v4 while Montreal allowed 8.17 at 4v5. The main path is an assist from the blue line."
+        ],
+        [
+          "Power plays and penalty kills",
+          "CBJ scored on 5 of 21 power plays in its last 10 games. MTL conceded 6 goals in 29 chances, a 79.3% kill. It gave up at least one in 4 of those 10 games."
+        ]
+      ],
+      "sources": [
+        [
+          "NHL log",
+          "https://api-web.nhle.com/v1/player/8476923/game-log/20262027/2"
+        ],
+        [
+          "MoneyPuck",
+          "https://moneypuck.com/data.htm"
+        ],
+        [
+          "Price",
+          "https://betsharp.com/nhl/props?m=hockey_points"
+        ],
+        [
+          "Lines",
+          "https://www.rotowire.com/hockey/nhl-lineups.php"
+        ],
+        [
+          "Goalies",
+          "https://www.dailyfaceoff.com/starting-goalies/2026-12-29"
+        ],
+        [
+          "NHL schedule",
+          "https://api-web.nhle.com/v1/schedule/2026-12-29"
+        ]
+      ],
+      "tag": "A defenseman priced below his usual point rate",
+      "test": "The season check uses all 36 appearances through 2026-12-27 against the same line. The last 10 and the prior 10 are disjoint. These rates describe past games. No historical odds or projected win rate were used.",
+      "trend": [
+        [
+          "Hits",
+          "5/10",
+          "7/10"
+        ],
+        [
+          "5v5 minutes/game",
+          "18.76",
+          "20.07"
+        ],
+        [
+          "5v5 shots/game",
+          "1.50",
+          "1.30"
+        ],
+        [
+          "5v5 individual xG/game",
+          "0.10",
+          "0.08"
+        ],
+        [
+          "5v5 on-ice xGF/game",
+          "1.18",
+          "0.82"
+        ],
+        [
+          "5v4 minutes/game",
+          "0.95",
+          "0.52"
+        ],
+        [
+          "5v4 on-ice xGF/game",
+          "0.03",
+          "0.04"
+        ],
+        [
+          "All attempts/game",
+          "3.90",
+          "3.50"
+        ],
+        [
+          "All primary assists",
+          "2.00",
+          "2.00"
+        ]
+      ]
+    }
+  ],
+  "written_utc": "2026-12-29T14:30:28Z"
+}
