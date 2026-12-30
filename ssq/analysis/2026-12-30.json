@@ -1,0 +1,1215 @@
+{
+  "date": "2026-12-30",
+  "locked_utc": "2026-12-30T14:26:11Z",
+  "stories": [
+    {
+      "book": "FanDuel",
+      "forms": [
+        [
+          "L5",
+          "5/5",
+          "100.0%",
+          "1.60"
+        ],
+        [
+          "L10",
+          "8/10",
+          "80.0%",
+          "1.30"
+        ],
+        [
+          "L20",
+          "15/20",
+          "75.0%",
+          "1.30"
+        ],
+        [
+          "Season",
+          "26/37",
+          "70.3%",
+          "1.11"
+        ]
+      ],
+      "game": "BUF@FLA",
+      "game_id": 2026020638,
+      "id": "2026-12-30-01",
+      "intro": "Benson has a point in 5/5, 8/10 and 15/20 games, with 26/37 this season. Buffalo scored just once in 29 power plays over ten. Benson still had 13 points, all outside the power play. That is why I prefer his point to a bet that needs Buffalo to fix its special teams.",
+      "line": 0.5,
+      "log": [
+        [
+          "2026-12-28",
+          "DET",
+          1,
+          "24:24"
+        ],
+        [
+          "2026-12-26",
+          "NJD",
+          1,
+          "18:32"
+        ],
+        [
+          "2026-12-22",
+          "PIT",
+          1,
+          "21:12"
+        ],
+        [
+          "2026-12-20",
+          "LAK",
+          3,
+          "24:13"
+        ],
+        [
+          "2026-12-18",
+          "MTL",
+          2,
+          "23:41"
+        ],
+        [
+          "2026-12-15",
+          "CGY",
+          0,
+          "24:23"
+        ],
+        [
+          "2026-12-14",
+          "OTT",
+          3,
+          "23:42"
+        ],
+        [
+          "2026-12-12",
+          "ANA",
+          1,
+          "19:13"
+        ],
+        [
+          "2026-12-10",
+          "EDM",
+          1,
+          "19:58"
+        ],
+        [
+          "2026-12-06",
+          "SEA",
+          0,
+          "21:38"
+        ],
+        [
+          "2026-12-04",
+          "VAN",
+          4,
+          "18:41"
+        ],
+        [
+          "2026-12-03",
+          "CGY",
+          1,
+          "20:17"
+        ],
+        [
+          "2026-11-25",
+          "NYR",
+          2,
+          "19:56"
+        ],
+        [
+          "2026-11-22",
+          "TBL",
+          3,
+          "20:28"
+        ],
+        [
+          "2026-11-21",
+          "FLA",
+          1,
+          "23:31"
+        ],
+        [
+          "2026-11-19",
+          "WSH",
+          1,
+          "19:52"
+        ],
+        [
+          "2026-11-17",
+          "PHI",
+          1,
+          "20:50"
+        ],
+        [
+          "2026-11-14",
+          "DAL",
+          0,
+          "21:21"
+        ],
+        [
+          "2026-11-12",
+          "CHI",
+          0,
+          "19:22"
+        ],
+        [
+          "2026-11-11",
+          "TBL",
+          0,
+          "18:49"
+        ]
+      ],
+      "market": "Points",
+      "marketnote": "His power-play minutes fell from 4:27 to 2:36 per game across the two five-game stretches. Florida can hurt this pick by limiting his even-strength shifts with the first line.",
+      "matchup": [
+        [
+          "BUF 5v5 xGF",
+          "2.66",
+          "2.70",
+          "2.28",
+          "3.14",
+          "2.99"
+        ],
+        [
+          "FLA 5v5 xGA",
+          "2.39",
+          "2.53",
+          "2.40",
+          "2.66",
+          "2.41"
+        ],
+        [
+          "BUF 5v5 shots for",
+          "25.77",
+          "24.96",
+          "21.40",
+          "28.60",
+          "29.01"
+        ],
+        [
+          "FLA 5v5 shots against",
+          "24.20",
+          "24.33",
+          "22.86",
+          "25.84",
+          "26.13"
+        ],
+        [
+          "BUF PP xGF",
+          "7.33",
+          "7.16",
+          "8.84",
+          "5.74",
+          "5.34"
+        ],
+        [
+          "FLA PK xGA",
+          "6.70",
+          "7.22",
+          "9.23",
+          "5.72",
+          "6.29"
+        ]
+      ],
+      "origin": "Single",
+      "player": "Zach Benson",
+      "player_id": 8484145,
+      "price": -138,
+      "price_text": "FanDuel -138 requires 58.0% to break even. FanDuel offered −138 compared with −140 at BetMGM and −159 at BetRivers. A goal or an assist counts. He had six of his 13 recent points as primary assists.",
+      "sections": [
+        [
+          "The extra shifts are paying off",
+          "The projected first-line winger went from 14:45 at five-on-five in the prior five games to 16:51 over his last five. His on-ice expected goals per game at that strength climbed from 0.800 to 1.169. His individual xG across all situations rose from 0.434 to 0.488 even as his attempts fell from 4.8 to 3.2."
+        ],
+        [
+          "Where Florida can slow him down",
+          "Buffalo generated 3.14 xGF per 60 at five-on-five over ten, while Florida allowed 2.66. The Panthers cut that to 2.41 in the last five. Projected starter Jacob Markstrom has a .902 save percentage and a 2.56 GAA. Benson projects on PP1, but Buffalo generated only 5.74 xGF per 60 at five-on-four against a Florida kill allowing 5.72."
+        ],
+        [
+          "Power plays and penalty kills",
+          "BUF scored on 1 of 29 power plays in its last 10 games. FLA conceded 9 goals in 40 chances, a 77.5% kill. It gave up at least one in 7 of those 10 games."
+        ]
+      ],
+      "sources": [
+        [
+          "NHL log",
+          "https://api-web.nhle.com/v1/player/8484145/game-log/20262027/2"
+        ],
+        [
+          "MoneyPuck",
+          "https://moneypuck.com/data.htm"
+        ],
+        [
+          "Price",
+          "https://betsharp.com/nhl/props?m=hockey_points"
+        ],
+        [
+          "Lines",
+          "https://linecombos.com/lines/buffalo-sabres"
+        ],
+        [
+          "Goalies",
+          "https://www.dailyfaceoff.com/starting-goalies/2026-12-30"
+        ],
+        [
+          "NHL schedule",
+          "https://api-web.nhle.com/v1/schedule/2026-12-30"
+        ]
+      ],
+      "tag": "Benson is creating at even strength",
+      "test": "The season check uses all 37 appearances through 2026-12-28 against the same line. The last 10 and the prior 10 are disjoint. These rates describe past games. No historical odds or projected win rate were used.",
+      "trend": [
+        [
+          "Hits",
+          "7/10",
+          "8/10"
+        ],
+        [
+          "5v5 minutes/game",
+          "15.29",
+          "15.80"
+        ],
+        [
+          "5v5 shots/game",
+          "1.40",
+          "1.10"
+        ],
+        [
+          "5v5 individual xG/game",
+          "0.24",
+          "0.21"
+        ],
+        [
+          "5v5 on-ice xGF/game",
+          "0.95",
+          "0.98"
+        ],
+        [
+          "5v4 minutes/game",
+          "2.99",
+          "3.14"
+        ],
+        [
+          "5v4 on-ice xGF/game",
+          "0.44",
+          "0.39"
+        ],
+        [
+          "All attempts/game",
+          "3.80",
+          "4.00"
+        ],
+        [
+          "All primary assists",
+          "4.00",
+          "6.00"
+        ]
+      ]
+    },
+    {
+      "book": "BetMGM",
+      "forms": [
+        [
+          "L5",
+          "5/5",
+          "100.0%",
+          "1.20"
+        ],
+        [
+          "L10",
+          "8/10",
+          "80.0%",
+          "1.00"
+        ],
+        [
+          "L20",
+          "15/20",
+          "75.0%",
+          "0.85"
+        ],
+        [
+          "Season",
+          "24/41",
+          "58.5%",
+          "0.68"
+        ]
+      ],
+      "game": "EDM@BOS",
+      "game_id": 2026020639,
+      "id": "2026-12-30-02",
+      "intro": "McDavid scored in 5/5, 8/10 and 15/20 games, with 24/41 on the season. BetMGM pays +125 where DraftKings offered even money. The price matters against Boston’s Michael DiPietro, who is listed as confirmed and carries a .925 save percentage over 14 appearances.",
+      "line": 0.5,
+      "log": [
+        [
+          "2026-12-28",
+          "WSH",
+          1,
+          "23:30"
+        ],
+        [
+          "2026-12-27",
+          "CBJ",
+          1,
+          "25:50"
+        ],
+        [
+          "2026-12-20",
+          "ANA",
+          1,
+          "25:17"
+        ],
+        [
+          "2026-12-19",
+          "UTA",
+          1,
+          "24:10"
+        ],
+        [
+          "2026-12-17",
+          "DAL",
+          2,
+          "23:21"
+        ],
+        [
+          "2026-12-14",
+          "MTL",
+          1,
+          "24:56"
+        ],
+        [
+          "2026-12-12",
+          "OTT",
+          0,
+          "23:09"
+        ],
+        [
+          "2026-12-10",
+          "BUF",
+          2,
+          "24:27"
+        ],
+        [
+          "2026-12-08",
+          "MIN",
+          1,
+          "21:59"
+        ],
+        [
+          "2026-12-06",
+          "CHI",
+          0,
+          "23:37"
+        ],
+        [
+          "2026-12-03",
+          "WSH",
+          1,
+          "23:25"
+        ],
+        [
+          "2026-12-01",
+          "BUF",
+          1,
+          "25:07"
+        ],
+        [
+          "2026-11-28",
+          "SEA",
+          1,
+          "26:38"
+        ],
+        [
+          "2026-11-27",
+          "SEA",
+          1,
+          "24:18"
+        ],
+        [
+          "2026-11-24",
+          "VGK",
+          1,
+          "23:14"
+        ],
+        [
+          "2026-11-22",
+          "STL",
+          0,
+          "26:58"
+        ],
+        [
+          "2026-11-21",
+          "CAR",
+          0,
+          "25:04"
+        ],
+        [
+          "2026-11-19",
+          "TBL",
+          0,
+          "22:57"
+        ],
+        [
+          "2026-11-17",
+          "FLA",
+          1,
+          "21:29"
+        ],
+        [
+          "2026-11-15",
+          "PHI",
+          1,
+          "22:29"
+        ]
+      ],
+      "market": "Goal",
+      "marketnote": "He scored 10 times on 32 shots in ten games against about 5.27 individual expected goals. That finishing pace can fall sharply, especially against a goalie with 13.4 goals saved above expected. An assist alone loses this ticket.",
+      "matchup": [
+        [
+          "EDM 5v5 xGF",
+          "2.09",
+          "2.16",
+          "2.04",
+          "2.28",
+          "2.54"
+        ],
+        [
+          "BOS 5v5 xGA",
+          "2.57",
+          "2.66",
+          "2.61",
+          "2.70",
+          "2.52"
+        ],
+        [
+          "EDM 5v5 shots for",
+          "22.77",
+          "23.49",
+          "22.39",
+          "24.55",
+          "24.39"
+        ],
+        [
+          "BOS 5v5 shots against",
+          "26.29",
+          "26.45",
+          "25.44",
+          "27.40",
+          "27.05"
+        ],
+        [
+          "EDM PP xGF",
+          "9.40",
+          "10.22",
+          "10.89",
+          "9.29",
+          "8.00"
+        ],
+        [
+          "BOS PK xGA",
+          "8.10",
+          "7.97",
+          "7.34",
+          "8.60",
+          "10.28"
+        ]
+      ],
+      "origin": "Single",
+      "player": "Connor McDavid",
+      "player_id": 8478402,
+      "price": 125,
+      "price_text": "BetMGM +125 requires 44.4% to break even. At +125 the hurdle is 5.6 percentage points lower than the 50% required at +100. His season scoring frequency is 58.5%.",
+      "sections": [
+        [
+          "The chances behind the streak",
+          "McDavid averaged 3.2 shots in each five-game block. His individual expected goals per game improved from 0.486 to 0.568. At five-on-five, shots rose from 1.2 to 1.6 and expected goals with him on the ice climbed from 0.670 to 1.034. Edmonton generated 2.28 xGF per 60 over ten and Boston conceded 2.70 at that strength."
+        ],
+        [
+          "How he can score against this goalie",
+          "He is projected on the first line and PP1. His power-play time grew from 2:28 to 3:53 per game. Edmonton created 9.29 xGF per 60 at five-on-four against a Boston kill allowing 8.60. He contributed to six of seven power-play goals in ten games, scoring two himself. The other eight goals he scored came outside the power play."
+        ],
+        [
+          "Power plays and penalty kills",
+          "EDM scored on 7 of 27 power plays in its last 10 games. BOS conceded 8 goals in 30 chances, a 73.3% kill. It gave up at least one in 6 of those 10 games."
+        ]
+      ],
+      "sources": [
+        [
+          "NHL log",
+          "https://api-web.nhle.com/v1/player/8478402/game-log/20262027/2"
+        ],
+        [
+          "MoneyPuck",
+          "https://moneypuck.com/data.htm"
+        ],
+        [
+          "Price",
+          "https://betsharp.com/nhl/props?m=anytime_goal"
+        ],
+        [
+          "Lines",
+          "https://linecombos.com/lines/edmonton-oilers"
+        ],
+        [
+          "Goalies",
+          "https://www.dailyfaceoff.com/starting-goalies/2026-12-30"
+        ],
+        [
+          "NHL schedule",
+          "https://api-web.nhle.com/v1/schedule/2026-12-30"
+        ]
+      ],
+      "tag": "A plus price for McDavid to finish",
+      "test": "The season check uses all 41 appearances through 2026-12-28 against the same line. The last 10 and the prior 10 are disjoint. These rates describe past games. No historical odds or projected win rate were used.",
+      "trend": [
+        [
+          "Hits",
+          "7/10",
+          "8/10"
+        ],
+        [
+          "5v5 minutes/game",
+          "15.92",
+          "17.47"
+        ],
+        [
+          "5v5 shots/game",
+          "1.40",
+          "1.40"
+        ],
+        [
+          "5v5 individual xG/game",
+          "0.20",
+          "0.21"
+        ],
+        [
+          "5v5 on-ice xGF/game",
+          "0.71",
+          "0.85"
+        ],
+        [
+          "5v4 minutes/game",
+          "4.41",
+          "2.99"
+        ],
+        [
+          "5v4 on-ice xGF/game",
+          "0.90",
+          "0.54"
+        ],
+        [
+          "All attempts/game",
+          "4.80",
+          "5.10"
+        ],
+        [
+          "All primary assists",
+          "5.00",
+          "7.00"
+        ]
+      ]
+    },
+    {
+      "book": "BetMGM",
+      "forms": [
+        [
+          "L5",
+          "5/5",
+          "100.0%",
+          "4.40"
+        ],
+        [
+          "L10",
+          "9/10",
+          "90.0%",
+          "4.00"
+        ],
+        [
+          "L20",
+          "13/20",
+          "65.0%",
+          "3.10"
+        ],
+        [
+          "Season",
+          "24/36",
+          "66.7%",
+          "3.19"
+        ]
+      ],
+      "game": "TOR@LAK",
+      "game_id": 2026020641,
+      "id": "2026-12-30-03",
+      "intro": "Kempe has cleared 2.5 shots in 5/5, 9/10 and 13/20 games, with 24/36 this season. His last five totals were 3, 5, 4, 4 and 6. The strongest evidence is the jump from 2.0 to 3.6 shots per game at five-on-five even as his power-play time fell.",
+      "line": 2.5,
+      "log": [
+        [
+          "2026-12-28",
+          "VAN",
+          3,
+          "20:47"
+        ],
+        [
+          "2026-12-26",
+          "UTA",
+          5,
+          "18:02"
+        ],
+        [
+          "2026-12-22",
+          "MIN",
+          4,
+          "16:08"
+        ],
+        [
+          "2026-12-20",
+          "BUF",
+          4,
+          "17:59"
+        ],
+        [
+          "2026-12-19",
+          "CBJ",
+          6,
+          "20:01"
+        ],
+        [
+          "2026-12-17",
+          "PIT",
+          4,
+          "22:42"
+        ],
+        [
+          "2026-12-15",
+          "DET",
+          4,
+          "20:03"
+        ],
+        [
+          "2026-12-12",
+          "VAN",
+          4,
+          "20:13"
+        ],
+        [
+          "2026-12-11",
+          "SJS",
+          2,
+          "17:57"
+        ],
+        [
+          "2026-12-09",
+          "SJS",
+          4,
+          "18:09"
+        ],
+        [
+          "2026-12-05",
+          "UTA",
+          2,
+          "16:38"
+        ],
+        [
+          "2026-12-03",
+          "MIN",
+          2,
+          "17:59"
+        ],
+        [
+          "2026-12-01",
+          "VGK",
+          1,
+          "22:14"
+        ],
+        [
+          "2026-11-28",
+          "ANA",
+          5,
+          "14:22"
+        ],
+        [
+          "2026-11-27",
+          "ANA",
+          4,
+          "17:38"
+        ],
+        [
+          "2026-11-23",
+          "MTL",
+          3,
+          "19:31"
+        ],
+        [
+          "2026-11-21",
+          "OTT",
+          0,
+          "22:06"
+        ],
+        [
+          "2026-11-19",
+          "TOR",
+          2,
+          "17:21"
+        ],
+        [
+          "2026-11-17",
+          "BOS",
+          0,
+          "17:26"
+        ],
+        [
+          "2026-11-14",
+          "CGY",
+          3,
+          "21:41"
+        ]
+      ],
+      "market": "SOG",
+      "marketnote": "The attempt count is flat. If fewer attempts reach the net, the recent 4.4 shots per game can drop quickly. He finished exactly on three in his latest game.",
+      "matchup": [
+        [
+          "LAK 5v5 xGF",
+          "2.40",
+          "2.42",
+          "2.21",
+          "2.61",
+          "2.67"
+        ],
+        [
+          "TOR 5v5 xGA",
+          "2.49",
+          "2.37",
+          "2.23",
+          "2.50",
+          "2.89"
+        ],
+        [
+          "LAK 5v5 shots for",
+          "25.18",
+          "25.59",
+          "22.69",
+          "28.41",
+          "27.26"
+        ],
+        [
+          "TOR 5v5 shots against",
+          "27.28",
+          "26.81",
+          "25.83",
+          "27.81",
+          "29.00"
+        ],
+        [
+          "LAK PP xGF",
+          "8.37",
+          "8.56",
+          "8.54",
+          "8.58",
+          "9.38"
+        ],
+        [
+          "TOR PK xGA",
+          "8.31",
+          "8.32",
+          "8.19",
+          "8.41",
+          "12.53"
+        ]
+      ],
+      "origin": "Single",
+      "player": "Adrian Kempe",
+      "player_id": 8477960,
+      "price": -175,
+      "price_text": "BetMGM -175 requires 63.6% to break even. BetMGM offered −175 versus −190 at BetRivers. His 65% hit rate across twenty games clears the listed break-even by just 1.4 percentage points.",
+      "sections": [
+        [
+          "What changed at five-on-five",
+          "The projected first-line winger averaged 6.6 attempts across all situations in both five-game blocks. Shots on goal rose from 3.6 to 4.4 and individual expected goals rose from 0.421 to 0.705 per game. His on-ice five-on-five expected goals moved from 0.827 to 0.892. Los Angeles generated 28.41 shots per 60 over ten. Toronto allowed 27.81, rising to 29.00 in its last five."
+        ],
+        [
+          "How much work PP1 needs to do",
+          "Kempe projects on the first unit. His power-play minutes fell from 3:24 to 2:07 per game. The Kings created 8.58 expected goals per 60 at five-on-four against a Toronto kill allowing 8.41. He contributed to five of nine team power-play goals over ten. A save by projected starter Sergei Bobrovsky still counts as a shot."
+        ],
+        [
+          "Power plays and penalty kills",
+          "LAK scored on 9 of 27 power plays in its last 10 games. TOR conceded 7 goals in 27 chances, a 74.1% kill. It gave up at least one in 5 of those 10 games."
+        ]
+      ],
+      "sources": [
+        [
+          "NHL log",
+          "https://api-web.nhle.com/v1/player/8477960/game-log/20262027/2"
+        ],
+        [
+          "MoneyPuck",
+          "https://moneypuck.com/data.htm"
+        ],
+        [
+          "Price",
+          "https://betsharp.com/nhl/props?m=shots"
+        ],
+        [
+          "Lines",
+          "https://linecombos.com/lines/los-angeles-kings"
+        ],
+        [
+          "Goalies",
+          "https://www.dailyfaceoff.com/starting-goalies/2026-12-30"
+        ],
+        [
+          "NHL schedule",
+          "https://api-web.nhle.com/v1/schedule/2026-12-30"
+        ]
+      ],
+      "tag": "Kempe can get three shots without a power play",
+      "test": "The season check uses all 36 appearances through 2026-12-28 against the same line. The last 10 and the prior 10 are disjoint. These rates describe past games. No historical odds or projected win rate were used.",
+      "trend": [
+        [
+          "Hits",
+          "4/10",
+          "9/10"
+        ],
+        [
+          "5v5 minutes/game",
+          "14.81",
+          "15.38"
+        ],
+        [
+          "5v5 shots/game",
+          "1.30",
+          "2.80"
+        ],
+        [
+          "5v5 individual xG/game",
+          "0.24",
+          "0.31"
+        ],
+        [
+          "5v5 on-ice xGF/game",
+          "0.67",
+          "0.86"
+        ],
+        [
+          "5v4 minutes/game",
+          "2.76",
+          "2.71"
+        ],
+        [
+          "5v4 on-ice xGF/game",
+          "0.43",
+          "0.41"
+        ],
+        [
+          "All attempts/game",
+          "5.10",
+          "6.60"
+        ],
+        [
+          "All primary assists",
+          "2.00",
+          "4.00"
+        ]
+      ]
+    },
+    {
+      "book": "BetRivers",
+      "forms": [
+        [
+          "L5",
+          "2/5",
+          "40.0%",
+          "0.40"
+        ],
+        [
+          "L10",
+          "4/10",
+          "40.0%",
+          "0.60"
+        ],
+        [
+          "L20",
+          "10/20",
+          "50.0%",
+          "0.60"
+        ],
+        [
+          "Season",
+          "13/36",
+          "36.1%",
+          "0.42"
+        ]
+      ],
+      "game": "WSH@NYI",
+      "game_id": 2026020637,
+      "id": "2026-12-30-04",
+      "intro": "Hutson recorded a power-play point in 2/5, 4/10 and 10/20 games, with 13/36 on the season. He contributed to six of Washington’s eight power-play goals in his last ten appearances. Two multi-point games helped produce those six credits. The bet cashed in four games.",
+      "line": 0.5,
+      "log": [
+        [
+          "2026-12-28",
+          "EDM",
+          0,
+          "18:24"
+        ],
+        [
+          "2026-12-26",
+          "CBJ",
+          1,
+          "17:09"
+        ],
+        [
+          "2026-12-21",
+          "TOR",
+          0,
+          "20:42"
+        ],
+        [
+          "2026-12-19",
+          "STL",
+          1,
+          "20:43"
+        ],
+        [
+          "2026-12-17",
+          "DET",
+          0,
+          "23:40"
+        ],
+        [
+          "2026-12-15",
+          "DAL",
+          0,
+          "18:31"
+        ],
+        [
+          "2026-12-12",
+          "COL",
+          0,
+          "20:20"
+        ],
+        [
+          "2026-12-10",
+          "SEA",
+          0,
+          "22:06"
+        ],
+        [
+          "2026-12-07",
+          "VAN",
+          2,
+          "16:46"
+        ],
+        [
+          "2026-12-05",
+          "CGY",
+          2,
+          "18:20"
+        ],
+        [
+          "2026-12-03",
+          "EDM",
+          1,
+          "24:03"
+        ],
+        [
+          "2026-12-01",
+          "VAN",
+          0,
+          "19:21"
+        ],
+        [
+          "2026-11-28",
+          "STL",
+          1,
+          "21:44"
+        ],
+        [
+          "2026-11-27",
+          "FLA",
+          1,
+          "16:45"
+        ],
+        [
+          "2026-11-25",
+          "PHI",
+          1,
+          "19:27"
+        ],
+        [
+          "2026-11-21",
+          "BOS",
+          0,
+          "21:43"
+        ],
+        [
+          "2026-11-19",
+          "BUF",
+          0,
+          "18:49"
+        ],
+        [
+          "2026-11-17",
+          "TBL",
+          0,
+          "21:28"
+        ],
+        [
+          "2026-11-14",
+          "NJD",
+          1,
+          "21:29"
+        ],
+        [
+          "2026-11-12",
+          "NJD",
+          1,
+          "20:34"
+        ]
+      ],
+      "market": "PPP",
+      "marketnote": "RotoWire lists Ilya Sorokin as confirmed while Daily Faceoff lists him as likely. He has a .918 save percentage. Hutson needs an opportunity, a conversion and a scoring credit. His primary assists per game across all situations fell from 1.0 to 0.2 over the two five-game windows.",
+      "matchup": [
+        [
+          "WSH 5v5 xGF",
+          "3.10",
+          "3.12",
+          "3.00",
+          "3.24",
+          "3.44"
+        ],
+        [
+          "NYI 5v5 xGA",
+          "2.70",
+          "2.70",
+          "2.82",
+          "2.58",
+          "2.43"
+        ],
+        [
+          "WSH 5v5 shots for",
+          "28.45",
+          "29.97",
+          "30.92",
+          "29.03",
+          "30.73"
+        ],
+        [
+          "NYI 5v5 shots against",
+          "27.10",
+          "26.81",
+          "26.36",
+          "27.27",
+          "24.15"
+        ],
+        [
+          "WSH PP xGF",
+          "6.98",
+          "7.99",
+          "9.41",
+          "6.68",
+          "7.08"
+        ],
+        [
+          "NYI PK xGA",
+          "9.18",
+          "10.36",
+          "9.25",
+          "11.11",
+          "11.05"
+        ]
+      ],
+      "origin": "Longshot",
+      "player": "Cole Hutson",
+      "player_id": 8484873,
+      "price": 230,
+      "price_text": "BetRivers +230 requires 30.3% to break even. At +230 the observed season frequency of 36.1% is 5.8 percentage points above break-even. BetRivers was the sole verified book for this line. Only this matchup had verified PPP prices this morning.",
+      "sections": [
+        [
+          "How Washington uses him",
+          "Hutson projects on PP1. Over ten he averaged 3:00 on the power play and 2:50 at five-on-four. His five-on-four on-ice xG per game was 0.292 for the season, 0.403 over twenty, 0.333 over ten and 0.310 over five. L10 sits 0.041 above season, but the last five slipped from 0.357 in the prior five as total PP time fell from 3:25 to 2:34."
+        ],
+        [
+          "The Islanders are giving up chances",
+          "Washington created 6.68 expected goals per 60 at five-on-four over ten games. The Islanders allowed 11.11 per 60 on the kill, conceded a power-play goal in six of ten games and went shorthanded 2.8 times per game. Washington also created 3.24 xGF per 60 at five-on-five against 2.58 allowed. Even-strength points do not count for this ticket."
+        ],
+        [
+          "Power plays and penalty kills",
+          "WSH scored on 8 of 27 power plays in its last 10 games. NYI conceded 7 goals in 28 chances, a 75.0% kill. It gave up at least one in 6 of those 10 games."
+        ]
+      ],
+      "sources": [
+        [
+          "NHL log",
+          "https://api-web.nhle.com/v1/player/8484873/game-log/20262027/2"
+        ],
+        [
+          "MoneyPuck",
+          "https://moneypuck.com/data.htm"
+        ],
+        [
+          "Price",
+          "https://betsharp.com/nhl/props?m=pp_points"
+        ],
+        [
+          "Lines",
+          "https://www.nhl.com/news/washington-capitals-new-york-islanders-game-preview-december-30-2026"
+        ],
+        [
+          "Goalies",
+          "https://www.dailyfaceoff.com/starting-goalies/2026-12-30"
+        ],
+        [
+          "NHL schedule",
+          "https://api-web.nhle.com/v1/schedule/2026-12-30"
+        ]
+      ],
+      "tag": "Hutson has a hand in most Washington power-play goals",
+      "test": "The season check uses all 36 appearances through 2026-12-28 against the same line. The last 10 and the prior 10 are disjoint. These rates describe past games. No historical odds or projected win rate were used.",
+      "trend": [
+        [
+          "Hits",
+          "6/10",
+          "4/10"
+        ],
+        [
+          "5v5 minutes/game",
+          "16.74",
+          "16.19"
+        ],
+        [
+          "5v5 shots/game",
+          "2.40",
+          "2.00"
+        ],
+        [
+          "5v5 individual xG/game",
+          "0.18",
+          "0.26"
+        ],
+        [
+          "5v5 on-ice xGF/game",
+          "0.87",
+          "1.24"
+        ],
+        [
+          "5v4 minutes/game",
+          "2.66",
+          "2.83"
+        ],
+        [
+          "5v4 on-ice xGF/game",
+          "0.47",
+          "0.33"
+        ],
+        [
+          "All attempts/game",
+          "6.30",
+          "5.40"
+        ],
+        [
+          "All primary assists",
+          "4.00",
+          "6.00"
+        ]
+      ]
+    }
+  ],
+  "written_utc": "2026-12-30T14:26:11Z"
+}

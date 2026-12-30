@@ -1,0 +1,333 @@
+{
+  "combos": [
+    {
+      "kind": "Parlay",
+      "note": "Jones and Eberle each need a point. Kempe needs three shots. Jones and Eberle get first-unit time, but Buffalo’s 88.9% penalty kill makes the Florida leg less forgiving. No combined quote.",
+      "refs": [
+        "jones-point",
+        "kempe-shots",
+        "eberle-point"
+      ],
+      "title": "Three games at BetMGM"
+    },
+    {
+      "kind": "SGP",
+      "note": "One McDavid goal assisted by Draisaitl and Bouchard can cover all three legs. In the last 20 games all three played together, this combination hit 11 times, including 7/10 and 5/5. Boston’s goalie is a shared risk. Draisaitl is −160 at BetMGM here. No combined quote.",
+      "refs": [
+        "mcdavid-goal",
+        "bouchard-point",
+        "draisaitl-assist-mgm"
+      ],
+      "title": "Edmonton scores through its first unit"
+    },
+    {
+      "kind": "SGP+",
+      "note": "Bouchard recorded a point and McDavid earned an assist together in 15 of their last 20 shared games, including 8/10 and 5/5. Kempe adds a separate shot-volume leg in Los Angeles. This is the Edmonton pair’s history only. No combined quote.",
+      "refs": [
+        "bouchard-point",
+        "mcdavid-assist",
+        "kempe-shots"
+      ],
+      "title": "Edmonton creates and Kempe shoots"
+    }
+  ],
+  "date": "2026-12-30",
+  "extra": [
+    "bouchard-point",
+    "jones-point",
+    "draisaitl-assist-mgm",
+    "eberle-point"
+  ],
+  "locked_utc": "2026-12-30T14:26:11Z",
+  "schema": 1,
+  "tickets": [
+    {
+      "book": "FanDuel",
+      "category": "Single",
+      "date": "2026-12-30",
+      "hits": [
+        5,
+        8,
+        15
+      ],
+      "id": "benson-point",
+      "legs": [
+        {
+          "game": "BUF@FLA",
+          "game_id": 2026020638,
+          "line": 0.5,
+          "market": "Points",
+          "odds_utc": "2026-12-30T14:20:15+00:00",
+          "player": "Zach Benson",
+          "player_id": 8484145,
+          "start_utc": "2026-12-31T00:00:00Z",
+          "team": "BUF"
+        }
+      ],
+      "locked_utc": "2026-12-30T14:26:11Z",
+      "odds": -138,
+      "rationale": "Benson has a point in 5/5, 8/10 and 15/20 games, with 26/37 this season. Buffalo scored just once in 29 power plays over ten. Benson still had 13 points, all outside the power play. That is why I prefer his point to a bet that needs Buffalo to fix its special teams.",
+      "source": "https://betsharp.com/nhl/props?m=hockey_points"
+    },
+    {
+      "book": "BetMGM",
+      "category": "Single",
+      "date": "2026-12-30",
+      "hits": [
+        5,
+        8,
+        15
+      ],
+      "id": "mcdavid-goal",
+      "legs": [
+        {
+          "game": "EDM@BOS",
+          "game_id": 2026020639,
+          "line": 0.5,
+          "market": "Goal",
+          "odds_utc": "2026-12-30T14:20:15+00:00",
+          "player": "Connor McDavid",
+          "player_id": 8478402,
+          "start_utc": "2026-12-31T00:30:00Z",
+          "team": "EDM"
+        }
+      ],
+      "locked_utc": "2026-12-30T14:26:11Z",
+      "odds": 125,
+      "rationale": "McDavid scored in 5/5, 8/10 and 15/20 games, with 24/41 on the season. BetMGM pays +125 where DraftKings offered even money. The price matters against Boston’s Michael DiPietro, who is listed as confirmed and carries a .925 save percentage over 14 appearances.",
+      "source": "https://betsharp.com/nhl/props?m=anytime_goal"
+    },
+    {
+      "book": "BetMGM",
+      "category": "Single",
+      "date": "2026-12-30",
+      "hits": [
+        5,
+        9,
+        13
+      ],
+      "id": "kempe-shots",
+      "legs": [
+        {
+          "game": "TOR@LAK",
+          "game_id": 2026020641,
+          "line": 2.5,
+          "market": "SOG",
+          "odds_utc": "2026-12-30T14:20:15+00:00",
+          "player": "Adrian Kempe",
+          "player_id": 8477960,
+          "start_utc": "2026-12-31T03:00:00Z",
+          "team": "LAK"
+        }
+      ],
+      "locked_utc": "2026-12-30T14:26:11Z",
+      "odds": -175,
+      "rationale": "Kempe has cleared 2.5 shots in 5/5, 9/10 and 13/20 games, with 24/36 this season. His last five totals were 3, 5, 4, 4 and 6. The strongest evidence is the jump from 2.0 to 3.6 shots per game at five-on-five even as his power-play time fell.",
+      "source": "https://betsharp.com/nhl/props?m=shots"
+    },
+    {
+      "book": "BetRivers",
+      "category": "Single",
+      "date": "2026-12-30",
+      "hits": [
+        2,
+        4,
+        10
+      ],
+      "id": "hutson-ppp",
+      "legs": [
+        {
+          "game": "WSH@NYI",
+          "game_id": 2026020637,
+          "line": 0.5,
+          "market": "PPP",
+          "odds_utc": "2026-12-30T14:20:15+00:00",
+          "player": "Cole Hutson",
+          "player_id": 8484873,
+          "start_utc": "2026-12-30T21:00:00Z",
+          "team": "WSH"
+        }
+      ],
+      "locked_utc": "2026-12-30T14:26:11Z",
+      "odds": 230,
+      "rationale": "Hutson recorded a power-play point in 2/5, 4/10 and 10/20 games, with 13/36 on the season. He contributed to six of Washington’s eight power-play goals in his last ten appearances. Two multi-point games helped produce those six credits. The bet cashed in four games.",
+      "source": "https://betsharp.com/nhl/props?m=pp_points"
+    },
+    {
+      "book": "BetMGM",
+      "category": "Single",
+      "date": "2026-12-30",
+      "hits": [
+        5,
+        9,
+        18
+      ],
+      "id": "bouchard-point",
+      "legs": [
+        {
+          "game": "EDM@BOS",
+          "game_id": 2026020639,
+          "line": 0.5,
+          "market": "Points",
+          "odds_utc": "2026-12-30T14:20:15+00:00",
+          "player": "Evan Bouchard",
+          "player_id": 8480803,
+          "start_utc": "2026-12-31T00:30:00Z",
+          "team": "EDM"
+        }
+      ],
+      "locked_utc": "2026-12-30T14:26:11Z",
+      "odds": -210,
+      "rationale": "Bouchard has a point in 18 of 20. His five-on-five on-ice xG rose from 0.732 to 1.094 per game over consecutive five-game stretches. A projected PP1 spot gives him a second route, but the −210 price leaves little room for a quiet Edmonton night.",
+      "source": "https://betsharp.com/nhl/props?m=hockey_points"
+    },
+    {
+      "book": "BetMGM",
+      "category": "Single",
+      "date": "2026-12-30",
+      "hits": [
+        5,
+        8,
+        15
+      ],
+      "id": "mcdavid-assist",
+      "legs": [
+        {
+          "game": "EDM@BOS",
+          "game_id": 2026020639,
+          "line": 0.5,
+          "market": "Assists",
+          "odds_utc": "2026-12-30T14:20:15+00:00",
+          "player": "Connor McDavid",
+          "player_id": 8478402,
+          "start_utc": "2026-12-31T00:30:00Z",
+          "team": "EDM"
+        }
+      ],
+      "locked_utc": "2026-12-30T14:26:11Z",
+      "odds": -250,
+      "rationale": "McDavid has an assist in 35 of 41 games. Primary assists rose from 0.2 to 1.2 per game across the last two five-game samples. The best quote still requires 71.4% and DiPietro has stopped more than 92% of shots.",
+      "source": "https://betsharp.com/nhl/props?m=hockey_assists"
+    },
+    {
+      "book": "BetMGM",
+      "category": "Single",
+      "date": "2026-12-30",
+      "hits": [
+        5,
+        7,
+        12
+      ],
+      "id": "draisaitl-two",
+      "legs": [
+        {
+          "game": "EDM@BOS",
+          "game_id": 2026020639,
+          "line": 1.5,
+          "market": "Points",
+          "odds_utc": "2026-12-30T14:20:25+00:00",
+          "player": "Leon Draisaitl",
+          "player_id": 8477934,
+          "start_utc": "2026-12-31T00:30:00Z",
+          "team": "EDM"
+        }
+      ],
+      "locked_utc": "2026-12-30T14:26:11Z",
+      "odds": 115,
+      "rationale": "Draisaitl has two or more points in five straight. His shots rose from 2.6 to 4.2 per game and his five-on-five on-ice expected goals improved from 0.637 to 1.017. Edmonton has converted seven of 27 power plays over ten. A single scoring play is insufficient.",
+      "source": "https://betsharp.com/nhl/player/leon-draisaitl"
+    },
+    {
+      "book": "BetMGM",
+      "category": "Single",
+      "date": "2026-12-30",
+      "hits": [
+        4,
+        9,
+        15
+      ],
+      "id": "jones-point",
+      "legs": [
+        {
+          "game": "BUF@FLA",
+          "game_id": 2026020638,
+          "line": 0.5,
+          "market": "Points",
+          "odds_utc": "2026-12-30T14:20:15+00:00",
+          "player": "Seth Jones",
+          "player_id": 8477495,
+          "start_utc": "2026-12-31T00:00:00Z",
+          "team": "FLA"
+        }
+      ],
+      "locked_utc": "2026-12-30T14:26:11Z",
+      "odds": -125,
+      "rationale": "Jones has a point in nine of ten and contributed to five of Florida’s 11 power-play goals. His power-play time rose from 2:45 to 5:51, but Buffalo conceded only three goals on 27 kills over ten.",
+      "source": "https://betsharp.com/nhl/props?m=hockey_points"
+    },
+    {
+      "book": "BetMGM",
+      "category": "Single",
+      "date": "2026-12-30",
+      "hits": [
+        5,
+        9,
+        14
+      ],
+      "id": "draisaitl-assist-mgm",
+      "legs": [
+        {
+          "game": "EDM@BOS",
+          "game_id": 2026020639,
+          "line": 0.5,
+          "market": "Assists",
+          "odds_utc": "2026-12-30T14:20:25+00:00",
+          "player": "Leon Draisaitl",
+          "player_id": 8477934,
+          "start_utc": "2026-12-31T00:30:00Z",
+          "team": "EDM"
+        }
+      ],
+      "locked_utc": "2026-12-30T14:26:11Z",
+      "odds": -160,
+      "rationale": "Draisaitl has an assist in nine of ten games, with 15 assists and one primary assist per game. This ticket uses the BetMGM quote for the shared game. The better standalone price is −155 at BetRivers.",
+      "source": "https://betsharp.com/nhl/player/leon-draisaitl"
+    },
+    {
+      "book": "BetMGM",
+      "category": "Single",
+      "date": "2026-12-30",
+      "hits": [
+        4,
+        7,
+        15
+      ],
+      "id": "eberle-point",
+      "legs": [
+        {
+          "game": "SEA@VAN",
+          "game_id": 2026020640,
+          "line": 0.5,
+          "market": "Points",
+          "odds_utc": "2026-12-30T14:20:30+00:00",
+          "player": "Jordan Eberle",
+          "player_id": 8474586,
+          "start_utc": "2026-12-31T02:30:00Z",
+          "team": "SEA"
+        }
+      ],
+      "locked_utc": "2026-12-30T14:26:11Z",
+      "odds": -125,
+      "rationale": "Eberle has a point in 15 of 20. His shots rose from 0.8 to 3.2 per game over consecutive five-game stretches. He participated in four of Seattle’s seven power-play goals over ten. Vancouver allowed eight goals on 24 kills, but Seattle generated only 2.01 xGF per 60 at five-on-five.",
+      "source": "https://www.optimal-bet.com/nhl/players/d6d7c02c-75d1-4758-a3cc-f38ef9c43954/jordan-eberle/points"
+    }
+  ],
+  "top": [
+    "benson-point",
+    "draisaitl-two",
+    "mcdavid-assist",
+    "mcdavid-goal",
+    "kempe-shots",
+    "hutson-ppp"
+  ]
+}
