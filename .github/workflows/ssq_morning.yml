@@ -2,7 +2,7 @@ name: Grade SSQ 2.0 Picks
 
 on:
   schedule:
-    - cron: '35 7,9,12 * * *'
+    - cron: '15 8 * * *'
       timezone: America/Chicago
   workflow_dispatch:
   push:
@@ -28,6 +28,14 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
+          cache: pip
+          cache-dependency-path: requirements.txt
+      - name: Install Streamlit for SSQ board tests
+        shell: bash
+        run: |
+          set -euo pipefail
+          pin=$(tr -d '\r' < requirements.txt | grep -E '^streamlit==[0-9.]+$')
+          python -m pip install --disable-pip-version-check "$pin"
       - name: Verify SSQ lock and grading behavior
         run: python -m unittest discover -p 'test_ssq_*.py'
       - name: Grade prior SSQ slates and publish only the SSQ results
@@ -37,6 +45,7 @@ jobs:
           rc=0
           python ssq_morning.py || rc=$?
           if ! git diff --quiet -- ssq/results.json; then
+            python ssq_tools/daily/recap.py ssq/results.json --root ssq > /dev/null
             git add -- ssq/results.json
             git -c user.name=github-actions[bot] -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m "Grade SSQ paper tickets from official NHL results" -- ssq/results.json
             git push origin HEAD:launch/2026-warlord-readiness
