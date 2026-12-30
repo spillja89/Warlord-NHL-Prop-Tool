@@ -13,7 +13,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 sys.path[:0] = [str(HERE.parent), str(HERE.parents[1])]
 from ssq_grading import _utc
-from ssq_rankings import PROPS, CT, pack, unpack, breakeven, require, safe_url
+from ssq_rankings import MIN_RANK_GAMES, PROPS, CT, pack, unpack, breakeven, require, safe_url
 
 WINDOWS = ("season", "L20", "L10", "prior5", "L5")
 SAMPLES = dict(season=None, L20=20, L10=10, L5=5, prior5=5, prior10=10)
@@ -25,7 +25,9 @@ METHOD = (
     "games 11–20 get 2× and older games 1×. A 20-point gap above or below break-even "
     "maxes out the price adjustment. Goalie save percentage affects scoring props only, "
     "with half weight for projected starters and neutral treatment when unknown. "
-    "These weights are a research judgment, not a tested win forecast."
+    "Small sample marks 10–19 appearances. Season uses all games played so far. "
+    "Only complete player windows are shown. Team windows are independent. "
+    "The score compares plays and does not predict win probability."
 )
 
 
@@ -125,8 +127,15 @@ def display(v, kind="rate"):
 
 def tables(d, p, day):
     team, opp, pid = p["team"], p["opponent"], str(p["id"])
+    # Keep the shared table layout for archived reports. Only skater windows
+    # depend on this player's appearances, including after a trade or injury.
+    available = set(WINDOWS)
+    if len(p["games"]) < 20:
+        available.remove("L20")
 
     def get(table, code, mode, w):
+        if table == "sk" and w not in available:
+            return {}
         row = d[table].get((code, w, mode), {})
         if row:
             if (
@@ -137,6 +146,7 @@ def tables(d, p, day):
                     and (
                         row["last"] != p["form"][w]["last"]
                         or row["first"] != p["form"][w]["first"]
+                        or int(row["gp"]) != p["form"][w]["gp"]
                         or row["team"] != team
                     )
                 )
@@ -171,7 +181,8 @@ def tables(d, p, day):
         pl.insert(
             8,
             ["PP time / game (all strengths)"]
-            + [display(official[w] / 60, "time") if official.get(w) is not None else "—" for w in WINDOWS],
+            + [display(official[w] / 60, "time") if w in available and official.get(w) is not None else "—"
+               for w in WINDOWS],
         )
     for label, fn in (
         ("PP goals + assists", lambda f: f"{f['ppg']} + {f['ppp_points']-f['ppg']}"),
@@ -180,6 +191,9 @@ def tables(d, p, day):
     ):
         cells = []
         for w in WINDOWS:
+            if w not in available:
+                cells.append("—")
+                continue
             start = 5 if w == "prior5" else 0
             sample = p["games"][start:][: SAMPLES[w]]
             form = dict(
@@ -337,7 +351,11 @@ def rank_case(offer, p, role, goalie, info, forms, day):
         )
     if not confirmed and m != "SOG":
         risk += " The opposing starter is unconfirmed."
-    why += f" The last 20 hit rate was {forms[2][2]} versus {be:.1f}% break-even."
+    if len(games) < 20:
+        why += (f" Small sample. He cleared this line in {forms[-1][1]} games this season "
+                f"({forms[-1][2]}) versus {be:.1f}% break-even.")
+    else:
+        why += f" The last 20 hit rate was {forms[2][2]} versus {be:.1f}% break-even."
     parts = [
         round(w * v, 2)
         for w, v in zip((30, 25, 20, 10, 15), (form, price, production, opportunity, matchup))
@@ -353,9 +371,13 @@ def make_row(x, data, day, tables_cache):
         "No matching NHL log",
     )
     games = p["games"]
-    require(len(games) >= 20, "Fewer than 20 appearances")
+    require(len(games) >= MIN_RANK_GAMES, f"Fewer than {MIN_RANK_GAMES} appearances")
     dates = [g["gameDate"] for g in games]
-    require(dates == sorted(set(dates), reverse=True) and dates[0] < day, "Incomplete or future log")
+    require(
+        dates == sorted(set(dates), reverse=True) and dates[0] < day
+        and len({g["gameId"] for g in games}) == len(games),
+        "Incomplete or future log",
+    )
     roles = data["roles"]
     role = roles["players"].get(pid) or {}
     require(
@@ -376,6 +398,8 @@ def make_row(x, data, day, tables_cache):
     pl, mt, info = tables_cache[pid]
     forms = []
     for label, n in (("L5", 5), ("L10", 10), ("L20", 20), ("Season", None)):
+        if n and n > len(games):
+            continue
         raw = [g[COLUMNS[x["market"]]] for g in games[:n]]
         hits = sum(s > x["line"] for s in raw)
         forms.append([label, f"{hits}/{len(raw)}", f"{100*hits/len(raw):.1f}%", f"{sum(raw)/len(raw):.2f}"])
@@ -407,6 +431,8 @@ def make_row(x, data, day, tables_cache):
     identity = {
         k: x[k] for k in ("id", "team", "game", "game_id", "start_utc", "price", "book", "observed", "url")
     }
+    if len(games) < 20:
+        identity["sample_games"] = len(games)
     return dict(
         **identity,
         prop=PROPS[x["market"], x["line"]],
@@ -513,6 +539,13 @@ def write_new(path, doc):
         f.write("\n")
 
 
+def pp_subjects(players, roles):
+    return {
+        pid: p for pid, p in players.items()
+        if len(p["games"]) >= MIN_RANK_GAMES and roles["players"].get(pid, {}).get("unit")
+    }
+
+
 def research(day, coverage, root):
     import slate_inputs, slate_roles, slate_pp_time
 
@@ -535,11 +568,7 @@ def research(day, coverage, root):
         write_new(role_path, slate_roles.collect(day, snapshot))
     roles = read(role_path)
     if not (folder / "pp_time.json").exists():
-        subjects = {
-            pid: p
-            for pid, p in read(folder / "players.json").items()
-            if len(p["games"]) >= 20 and roles["players"].get(pid, {}).get("unit")
-        }
+        subjects = pp_subjects(read(folder / "players.json"), roles)
         write_new(folder / "pp_time.json", slate_pp_time.collect(day, subjects, cache=root / "pp_reports"))
     data = dataset(folder, snapshot, run, roles)
     doc = build(snapshot, data, now())
@@ -549,7 +578,8 @@ def research(day, coverage, root):
         print(g["game"], g["ranked"], g["note"])
     for row in doc["rows"]:
         if row["rank"] <= 10 or row["prop_rank"] == 1:
-            print(row["rank"], row["player"], row["prop"], row["price"], row["book"], row["score"])
+            badge = f" · Small sample · {row['sample_games']} games" if "sample_games" in row else ""
+            print(row["rank"], row["player"], row["prop"], row["price"], row["book"], f"{row['score']}{badge}")
 
 
 if __name__ == "__main__":

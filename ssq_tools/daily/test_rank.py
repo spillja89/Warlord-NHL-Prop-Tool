@@ -18,7 +18,7 @@ START = "2026-12-29T02:30:00Z"
 DAY = T[:10]
 
 
-def fixture():
+def fixture(gp=20):
     g = dict(game="LAK@VAN", start_utc=START, state="priced")
     q = dict(game=g["game"], start_utc=START, team="LAK", id=12, name="Test Player", game_id=54)
     offers = [
@@ -57,7 +57,7 @@ def fixture():
         q,
         opponent="VAN",
         source="https://example.org/log",
-        games=games,
+        games=games[:gp],
         form={
             win: dict(
                 metric(group),
@@ -65,7 +65,7 @@ def fixture():
                 team_ppg=len(group),
                 ppp_involvement_pct=50,
             )
-            for win, group in windows(games)
+            for win, group in windows(games[:gp])
         },
     )
     roles = dict(
@@ -84,9 +84,13 @@ def fixture():
         goalies={"VAN": dict(name="Goalie", sv=0.91, status="Confirmed")},
     )
     data = dict(roles=roles, players={"12": p}, games={"54": g}, sk={}, tm={}, pp={})
-    for win, f in p["form"].items():
+    # Team histories stay complete even for a player returning from injury.
+    for win, group in windows(games):
+        f = p["form"].get(win, metric(group))
         rec = {k: f[k] for k in ("last", "first", "gp")}
         for mode in ("all", "5on5", "5on4"):
+            if win not in p["form"]:
+                continue
             data["sk"]["12", win, mode] = dict(
                 rec,
                 team="LAK",
@@ -143,6 +147,68 @@ class TestRanks(unittest.TestCase):
         self.assertEqual(len(s["rows"]), 6)
         self.assertEqual(next(r["price"] for r in s["rows"] if r["prop"] == "Points 0.5"), 125)
         self.assertEqual(sum(s["excluded"].values()), 2)
+
+    def test_short_history_boundaries_all_six_markets(self):
+        for gp in (9, 10, 11, 17, 19, 20):
+            with self.subTest(gp=gp):
+                self.scan, self.data = fixture(gp)
+                self.assertEqual(bool(rank.pp_subjects(self.data["players"], self.data["roles"])), gp >= 10)
+                self.data["times"] = {"12": {"L5": 120, "prior5": 90, "L10": 105}}
+                s = self.run_case()
+                if gp == 9:
+                    self.assertEqual(s["excluded"], {"Fewer than 10 appearances": 6})
+                    self.assertFalse(s["rows"])
+                    continue
+                self.assertEqual({r["prop"] for r in s["rows"]}, set(PROPS.values()))
+                if gp == 20:
+                    self.assertTrue(all("sample_games" not in r for r in s["rows"]))
+                    self.assertEqual(s["rows"][0]["forms"][2][0], "L20")
+                    continue
+                for row in s["rows"]:
+                    self.assertEqual(row["sample_games"], gp)
+                    self.assertFalse(row["locked"])
+                    self.assertEqual([f[0] for f in row["forms"]], ["L5", "L10", "Season"])
+                    self.assertTrue(row["forms"][-1][1].endswith(f"/{gp}"))
+                    self.assertIn("Small sample", row["why"])
+                    self.assertNotIn("last 20", row["why"])
+                    self.assertTrue(all(c[2] == "—" for c in row["player_rows"]))
+                    self.assertEqual(row["matchup"][0][2], "3.00")
+                pp = next(r for r in s["rows"] if r["prop"] == "PPP 0.5")
+                self.assertEqual(pp["forms"][-1][1], f"{(gp+1)//2}/{gp}")
+                self.assertEqual(next(c[3] for c in pp["player_rows"] if c[0].startswith("PP time")), "1:45")
+                # 3 hits in L5, 2 in the prior 5 and every other older game.
+                expected = (3 * 4 + 2 * 3 + 2 * ((gp - 9) // 2)) / (35 + 2 * (gp - 10))
+                self.assertEqual(pp["parts"][0], round(30 * expected, 2))
+
+    def test_short_history_still_requires_verified_inputs(self):
+        self.scan, self.data = fixture(17)
+        self.data["roles"]["players"]["12"]["status"] = "Scratch"
+        self.assertFalse(self.run_case()["rows"])
+        self.data["roles"]["players"]["12"].update(status="Projected", unit=None)
+        self.assertFalse(rank.pp_subjects(self.data["players"], self.data["roles"]))
+        self.assertEqual(len(self.run_case()["rows"]), 5)
+        self.data["sk"].pop(("12", "L10", "5on4"))
+        self.assertFalse(self.run_case()["rows"])
+        for key, value in (("gameDate", DAY), ("gameId", 2026020011)):
+            self.scan, self.data = fixture(10)
+            self.data["players"]["12"]["games"][0][key] = value
+            self.assertFalse(self.run_case()["rows"])
+
+    def test_sample_label_and_denominator_survive_round_trip(self):
+        doc = rank.build(*fixture(17), T)
+        for wrong in (None, 9, 16, 20):
+            bad = deepcopy(doc)
+            if wrong is None:
+                del bad["rows"][0]["sample_games"]
+            else:
+                bad["rows"][0]["sample_games"] = wrong
+            with self.assertRaises(ValueError):
+                unpack(bad, DAY)
+        for col, wrong in ((0, "L20"), (1, "12/20"), (2, "999%")):
+            bad = deepcopy(doc)
+            bad["rows"][0]["forms"][-1][col] = wrong
+            with self.assertRaises(ValueError):
+                unpack(bad, DAY)
 
     def test_strength_of_opponent_and_goalie(self):
         scores = lambda: {r["prop"]: r["score"] for r in self.run_case()["rows"]}

@@ -58,7 +58,61 @@ def snapshot():
     )
 
 
+def with_short_history(games=17):
+    slate = snapshot()
+    for row in slate["rows"][:6]:
+        row["sample_games"] = games
+        row["forms"][2] = ["Season", f"5/{games}", f"{500/games:.1f}%", f"{7/games:.2f}"]
+        row["player_rows"][0][2] = "—"
+    return slate
+
+
 class TestSlateView(unittest.TestCase):
+    def test_small_sample_uses_available_season_and_keeps_team_history(self):
+        for n in (10, 17, 19):
+            with self.subTest(games=n):
+                row = with_short_history(n)["rows"][0]
+                before = deepcopy(row)
+                card = _listing([row])
+                summary, body = card.split("</summary>")
+                self.assertIn(f"Small sample · {n} games", summary)
+                self.assertIn(f"Season <b>5/{n}</b> {500/n:.1f}%", summary)
+                self.assertIn("L10 <b>5/10</b>", summary)
+                player, team = body.split("Both sides of the matchup")
+                self.assertNotIn("L20", summary + player)
+                self.assertIn("<td>.42</td><td>.40</td><td>.24</td><td>.56</td>", player)
+                self.assertIn('scope="col">L20</th>', team)
+                self.assertIn("<td>9.59</td>", team)
+                self.assertEqual(row, before)
+
+    def test_full_and_legacy_history_keep_l20(self):
+        row = snapshot()["rows"][0]
+        legacy = _listing([row])
+        self.assertIn("L20 <b>9/20</b> 45%", legacy)
+        self.assertNotIn("Small sample", legacy)
+        self.assertEqual(_listing([dict(row, sample_games=20)]), legacy)
+
+    def test_short_history_download_and_streamlit_filters(self):
+        from streamlit.testing.v1 import AppTest
+
+        page = slate_html(with_short_history())
+        badge = "Small sample · 17 games"
+        self.assertIn(badge, page.split("Points 0.5 · Top three")[0])
+        for prop in ("Points 0.5", "PPP 0.5"):
+            self.assertIn(badge, page.split(prop + " · Top three</h3>")[1].split("<h3>")[0])
+
+        app = AppTest.from_string(
+            "from test_ssq_slate_view import render_slate, with_short_history\n"
+            "render_slate(with_short_history())"
+        ).run()
+        for market in ("Overall", "Prop leaders", "Assists 0.5"):
+            if market != "Overall":
+                app.selectbox[0].select(market).run()
+            self.assertFalse(app.exception)
+            summary = app.get("html")[-1].proto.body.split("</summary>")[0]
+            self.assertIn(badge, summary)
+            self.assertIn("Season <b>5/17</b> 29.4%", summary)
+
     def test_download(self):
         slate = snapshot()
         before = deepcopy(slate)

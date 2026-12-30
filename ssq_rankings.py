@@ -10,6 +10,7 @@ import re
 from ssq_grading import _utc
 
 CT = ZoneInfo("America/Chicago")
+MIN_RANK_GAMES = 10
 PROPS = {
     ("Points", 0.5): "Points 0.5",
     ("Points", 1.5): "Points 1.5",
@@ -63,6 +64,27 @@ def pack(slate):
             row[field] = indexes[key]
         rows.append(row)
     return dict(slate, tables=tables, rows=rows)
+
+
+def _check_form(row):
+    forms = row["forms"]
+    require(all(len(f) == 4 for f in forms), "Missing history")
+    if "sample_games" not in row:
+        # Original full-history snapshots carry four rows and no sample marker.
+        require(len(forms) == 4, "Missing history")
+        return
+    gp = row["sample_games"]
+    require(type(gp) is int and MIN_RANK_GAMES <= gp < 20, "Invalid small sample")
+    require([f[0] for f in forms] == ["L5", "L10", "Season"], "Invalid small-sample windows")
+    prior_hits = prior_gp = 0
+    for (_, record, rate, _), size in zip(forms, (5, 10, gp)):
+        hits, games = map(int, record.split("/"))
+        require(
+            games == size and 0 <= hits - prior_hits <= games - prior_gp
+            and rate == f"{100 * hits / games:.1f}%",
+            "Inconsistent small-sample record",
+        )
+        prior_hits, prior_gp = hits, games
 
 
 def unpack(doc, day, published=None):
@@ -131,7 +153,7 @@ def unpack(doc, day, published=None):
             require(table and all(len(r) == width for r in table), "Malformed comparison")
             row[field] = table
         require(all(safe_url(u) for _, u in row["sources"]), "Bad source")
-        require(len(row["forms"]) == 4 and all(len(r) == 4 for r in row["forms"]), "Missing history")
+        _check_form(row)
         rows.append(row)
     for name, g in games.items():
         require(

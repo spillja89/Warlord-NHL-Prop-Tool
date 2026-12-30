@@ -28,6 +28,8 @@ _STYLE = """<style>
 .ssq-slate .sq-meta{font-size:.87rem;color:var(--muted)}
 .ssq-slate .sq-meta b{color:var(--ice)}
 .ssq-slate .sq-gold{color:var(--gold);font-weight:750}
+.ssq-slate .sq-sample{display:inline-block;padding:2px 9px;border-radius:12px;
+ background:#392f21;border:1px solid #93713a;color:var(--gold);font-size:.8rem;font-weight:700}
 .ssq-slate .sq-price{color:var(--mint);font-weight:760;font-size:1.16rem}
 .ssq-slate .sq-spacer{margin-top:9px}
 .ssq-slate summary{cursor:pointer;list-style:none;padding:14px 18px;color:var(--ice)}
@@ -137,19 +139,33 @@ results. Scores compare plays on a 100-point scale and do not predict hit probab
 previous appearances. Plays from the same player or game can overlap.</div></details></div>"""
 
 
+def _sample_badge(row):
+    games = row.get("sample_games")
+    if games is None or games >= 20:
+        return ""
+    return f'<span class="sq-sample">Small sample · {games:d} games</span>'
+
+
 def _card(r):
     prop, _, line = r["prop"].rpartition(" ")
     label = f"Over {line} {prop}" if prop else f"Over {r['prop']}"
     saved = '<span class="sq-gold">On locked card</span>' if r.get("locked") else ""
+    badge = _sample_badge(r)
     rates = {str(window).lower(): (record, pct) for window, record, pct, _ in r["forms"]}
     hits = "".join(
         f"<span>{w} <b>{_h(n)}</b> {_h(pct)}</span>"
-        for w in ("L5", "L10", "L20")
+        for w in ("L5", "L10", "Season" if badge else "L20")
         for n, pct in [rates.get(w.lower(), ("—", ""))]
     )
     sources = " ".join(_link(title, url) for title, url in r["sources"] if url and url != r["url"])
     form = _table("Hit rate at this line", ["Window", "Hits", "Hit rate", "Average"], r["forms"])
-    player = _table("Skater trends", ["Player metric", *_SPLITS], r["player_rows"])
+    player_headers = ["Player metric", *_SPLITS]
+    player_rows = r["player_rows"]
+    if badge:
+        # The skater lacks a full L20. Team windows are independent.
+        del player_headers[2]
+        player_rows = [row[:2] + row[3:] for row in player_rows]
+    player = _table("Skater trends", player_headers, player_rows)
     matchup = _table("Team and opponent", ["Team metric", *_SPLITS], r["matchup"])
     parts = " · ".join(
         f"{label} {n:.1f}/{limit}"
@@ -158,7 +174,7 @@ def _card(r):
         )
     )
     return f"""<details class="sq-panel"><summary>
-<div class="sq-flex"><span class="sq-tag">#{r["rank"]:d} overall · #{r["prop_rank"]:d} {_h(r["prop"])}</span>
+<div class="sq-flex"><span class="sq-tag">#{r["rank"]:d} overall · #{r["prop_rank"]:d} {_h(r["prop"])}</span>{badge}
 <span class="sq-meta">{saved} &nbsp; Score <b>{r["score"]:.1f}</b></span></div>
 <div class="sq-flex sq-spacer"><span class="sq-name">{_h(r["player"])} · {_h(label)}</span>
 <span><span class="sq-price">{r["price"]:+d}</span> · {_h(r["book"])} · BE {r["be"]:.1f}%</span></div>
@@ -205,7 +221,7 @@ def slate_html(slate):
             if row["rank"] <= 3:
                 blocks.append(
                     f'<div class="sq-panel sq-body">#{row["prop_rank"]:d} · {_h(row["player"])}'
-                    f' · See #{row["rank"]:d} overall above</div>'
+                    f' · See #{row["rank"]:d} overall above {_sample_badge(row)}</div>'
                 )
             else:
                 blocks.append(_card(row))

@@ -22,7 +22,8 @@ from zoneinfo import ZoneInfo
 import requests
 
 HERE = Path(__file__).resolve().parent
-sys.path.insert(0, str(HERE.parent))
+sys.path[:0] = [str(HERE.parent), str(HERE.parents[1])]
+from ssq_rankings import MIN_RANK_GAMES
 from today import windows as w
 
 CT = ZoneInfo("America/Chicago")
@@ -570,7 +571,7 @@ def collect(day, coverage, root=None):
         totals = official(season, keys, dest, gaps)
         write_csv(dest / "official_pp.csv", list(team_special(teams, totals)), "team,window,side")
         for pid, p in players.items():
-            if len(p["games"]) < 20:
+            if len(p["games"]) < MIN_RANK_GAMES:
                 gaps.append([str(pid), f'Only {len(p["games"])} prior appearances'])
             involvement(p, totals, gaps)
             games[str(p["game_id"])]["valid_players"] += 1
