@@ -2799,6 +2799,723 @@
         "thomas": "LOSS"
       },
       "published_utc": "2026-12-27T08:23:19-06:00"
+    },
+    "2026-12-28": {
+      "games": {
+        "2026020622": [
+          {
+            "Actual_Assists": 2,
+            "Actual_Goal": 0,
+            "Actual_PPP": 1,
+            "Actual_Points": 2,
+            "Actual_SOG": 4,
+            "Date": "2026-12-28",
+            "Game_ID": 2026020622,
+            "Grade_Status": "FINAL",
+            "Player_ID": 8477934,
+            "Resolved_Game_ID": 2026020622,
+            "Resolved_Player_ID": 8477934,
+            "StartTimeUTC": "2026-12-29T00:00:00+00:00"
+          },
+          {
+            "Actual_Assists": 1,
+            "Actual_Goal": 1,
+            "Actual_PPP": 1,
+            "Actual_Points": 2,
+            "Actual_SOG": 3,
+            "Date": "2026-12-28",
+            "Game_ID": 2026020622,
+            "Grade_Status": "FINAL",
+            "Player_ID": 8478402,
+            "Resolved_Game_ID": 2026020622,
+            "Resolved_Player_ID": 8478402,
+            "StartTimeUTC": "2026-12-29T00:00:00+00:00"
+          },
+          {
+            "Actual_Assists": 1,
+            "Actual_Goal": 1,
+            "Actual_PPP": 1,
+            "Actual_Points": 2,
+            "Actual_SOG": 5,
+            "Date": "2026-12-28",
+            "Game_ID": 2026020622,
+            "Grade_Status": "FINAL",
+            "Player_ID": 8480803,
+            "Resolved_Game_ID": 2026020622,
+            "Resolved_Player_ID": 8480803,
+            "StartTimeUTC": "2026-12-29T00:00:00+00:00"
+          }
+        ]
+      },
+      "lock": {
+        "combos": [
+          {
+            "kind": "SGP",
+            "note": "A Draisaitl pass to McDavid could cover two legs. Bouchard still needs three shots on net. All three depend on Edmonton sustaining possession on a back-to-back. No combined quote, tracked for hits only.",
+            "refs": [
+              "leo",
+              "goal",
+              "shot"
+            ],
+            "title": "Edmonton pressure"
+          }
+        ],
+        "date": "2026-12-28",
+        "extra": [],
+        "locked_utc": "2026-12-28T14:22:45Z",
+        "schema": 1,
+        "tickets": [
+          {
+            "book": "BetMGM",
+            "category": "Single",
+            "date": "2026-12-28",
+            "hits": [
+              5,
+              9,
+              14
+            ],
+            "id": "leo",
+            "legs": [
+              {
+                "game": "EDM@WSH",
+                "game_id": 2026020622,
+                "line": 0.5,
+                "market": "Assists",
+                "odds_utc": "2026-12-28T14:21:56Z",
+                "player": "Leon Draisaitl",
+                "player_id": 8477934,
+                "start_utc": "2026-12-29T00:00:00Z",
+                "team": "EDM"
+              }
+            ],
+            "locked_utc": "2026-12-28T14:22:45Z",
+            "odds": -120,
+            "rationale": "Draisaitl recorded an assist in 5 of 5, 9 of 10 and 14 of 20. Seven of his last 14 assists came at five-on-five, a useful route against Washington’s penalty kill.",
+            "source": "https://www.optimal-bet.com/nhl/players/439426ee-3eb8-4a37-b60e-43887c932075/leon-draisaitl/assists"
+          },
+          {
+            "book": "BetMGM",
+            "category": "Single",
+            "date": "2026-12-28",
+            "hits": [
+              4,
+              7,
+              12
+            ],
+            "id": "mac",
+            "legs": [
+              {
+                "game": "EDM@WSH",
+                "game_id": 2026020622,
+                "line": 1.5,
+                "market": "Points",
+                "odds_utc": "2026-12-28T14:21:57Z",
+                "player": "Connor McDavid",
+                "player_id": 8478402,
+                "start_utc": "2026-12-29T00:00:00Z",
+                "team": "EDM"
+              }
+            ],
+            "locked_utc": "2026-12-28T14:22:45Z",
+            "odds": 125,
+            "rationale": "McDavid recorded multiple points in 4 of 5, 7 of 10 and 12 of 20. He averaged 24 minutes a night in the last ten, with 21 points and 34 shots.",
+            "source": "https://www.optimal-bet.com/nhl/players/676aae69-7455-4cc5-98d5-5c9f8bd39b80/connor-mcdavid/points"
+          },
+          {
+            "book": "BetMGM",
+            "category": "Single",
+            "date": "2026-12-28",
+            "hits": [
+              4,
+              7,
+              11
+            ],
+            "id": "shot",
+            "legs": [
+              {
+                "game": "EDM@WSH",
+                "game_id": 2026020622,
+                "line": 2.5,
+                "market": "SOG",
+                "odds_utc": "2026-12-28T14:21:56Z",
+                "player": "Evan Bouchard",
+                "player_id": 8480803,
+                "start_utc": "2026-12-29T00:00:00Z",
+                "team": "EDM"
+              }
+            ],
+            "locked_utc": "2026-12-28T14:22:45Z",
+            "odds": 100,
+            "rationale": "Bouchard had three shots in 4 of 5, 7 of 10 and 11 of 20. His 20.5 five-on-five minutes per night over ten give him volume even with few penalties.",
+            "source": "https://www.optimal-bet.com/nhl/players/fd7a8741-d32c-4905-9256-31bf234e7876/evan-bouchard/shotsTotal"
+          },
+          {
+            "book": "BetMGM",
+            "category": "Single",
+            "date": "2026-12-28",
+            "hits": [
+              5,
+              8,
+              14
+            ],
+            "id": "goal",
+            "legs": [
+              {
+                "game": "EDM@WSH",
+                "game_id": 2026020622,
+                "line": 0.5,
+                "market": "Goal",
+                "odds_utc": "2026-12-28T14:21:56Z",
+                "player": "Connor McDavid",
+                "player_id": 8478402,
+                "start_utc": "2026-12-29T00:00:00Z",
+                "team": "EDM"
+              }
+            ],
+            "locked_utc": "2026-12-28T14:22:45Z",
+            "odds": 145,
+            "rationale": "McDavid scored in 5 of 5, 8 of 10 and 14 of 20. Ten goals against 5.30 expected over ten makes the finishing pace difficult to sustain.",
+            "source": "https://www.optimal-bet.com/nhl/players/676aae69-7455-4cc5-98d5-5c9f8bd39b80/connor-mcdavid/goals"
+          }
+        ],
+        "top": [
+          "leo",
+          "mac",
+          "shot",
+          "goal"
+        ]
+      },
+      "outcomes": {
+        "SGP": "Hit"
+      },
+      "props": {
+        "goal": "WIN",
+        "leo": "WIN",
+        "mac": "WIN",
+        "shot": "WIN"
+      },
+      "published_utc": "2026-12-28T08:23:31-06:00"
+    },
+    "2026-12-29": {
+      "games": {
+        "2026020626": [
+          {
+            "Actual_Assists": 0,
+            "Actual_Goal": 0,
+            "Actual_PPP": 0,
+            "Actual_Points": 0,
+            "Actual_SOG": 2,
+            "Date": "2026-12-29",
+            "Game_ID": 2026020626,
+            "Grade_Status": "FINAL",
+            "Player_ID": 8476923,
+            "Resolved_Game_ID": 2026020626,
+            "Resolved_Player_ID": 8476923,
+            "StartTimeUTC": "2026-12-30T00:00:00+00:00"
+          }
+        ],
+        "2026020628": [
+          {
+            "Actual_Assists": 0,
+            "Actual_Goal": 0,
+            "Actual_PPP": 0,
+            "Actual_Points": 0,
+            "Actual_SOG": 3,
+            "Date": "2026-12-29",
+            "Game_ID": 2026020628,
+            "Grade_Status": "FINAL",
+            "Player_ID": 8474600,
+            "Resolved_Game_ID": 2026020628,
+            "Resolved_Player_ID": 8474600,
+            "StartTimeUTC": "2026-12-30T00:00:00+00:00"
+          }
+        ],
+        "2026020630": [
+          {
+            "Actual_Assists": 2,
+            "Actual_Goal": 0,
+            "Actual_PPP": 0,
+            "Actual_Points": 2,
+            "Actual_SOG": 1,
+            "Date": "2026-12-29",
+            "Game_ID": 2026020630,
+            "Grade_Status": "FINAL",
+            "Player_ID": 8478427,
+            "Resolved_Game_ID": 2026020630,
+            "Resolved_Player_ID": 8478427,
+            "StartTimeUTC": "2026-12-30T00:00:00+00:00"
+          },
+          {
+            "Actual_Assists": 2,
+            "Actual_Goal": 0,
+            "Actual_PPP": 0,
+            "Actual_Points": 2,
+            "Actual_SOG": 0,
+            "Date": "2026-12-29",
+            "Game_ID": 2026020630,
+            "Grade_Status": "FINAL",
+            "Player_ID": 8482809,
+            "Resolved_Game_ID": 2026020630,
+            "Resolved_Player_ID": 8482809,
+            "StartTimeUTC": "2026-12-30T00:00:00+00:00"
+          },
+          {
+            "Actual_Assists": 0,
+            "Actual_Goal": 2,
+            "Actual_PPP": 0,
+            "Actual_Points": 2,
+            "Actual_SOG": 3,
+            "Date": "2026-12-29",
+            "Game_ID": 2026020630,
+            "Grade_Status": "FINAL",
+            "Player_ID": 8482093,
+            "Resolved_Game_ID": 2026020630,
+            "Resolved_Player_ID": 8482093,
+            "StartTimeUTC": "2026-12-30T00:00:00+00:00"
+          }
+        ],
+        "2026020632": [
+          {
+            "Actual_Assists": 1,
+            "Actual_Goal": 0,
+            "Actual_PPP": 0,
+            "Actual_Points": 1,
+            "Actual_SOG": 2,
+            "Date": "2026-12-29",
+            "Game_ID": 2026020632,
+            "Grade_Status": "FINAL",
+            "Player_ID": 8484801,
+            "Resolved_Game_ID": 2026020632,
+            "Resolved_Player_ID": 8484801,
+            "StartTimeUTC": "2026-12-30T01:00:00+00:00"
+          },
+          {
+            "Actual_Assists": 0,
+            "Actual_Goal": 1,
+            "Actual_PPP": 0,
+            "Actual_Points": 1,
+            "Actual_SOG": 2,
+            "Date": "2026-12-29",
+            "Game_ID": 2026020632,
+            "Grade_Status": "FINAL",
+            "Player_ID": 8484227,
+            "Resolved_Game_ID": 2026020632,
+            "Resolved_Player_ID": 8484227,
+            "StartTimeUTC": "2026-12-30T01:00:00+00:00"
+          }
+        ],
+        "2026020633": [
+          {
+            "Actual_Assists": 1,
+            "Actual_Goal": 1,
+            "Actual_PPP": 1,
+            "Actual_Points": 2,
+            "Actual_SOG": 4,
+            "Date": "2026-12-29",
+            "Game_ID": 2026020633,
+            "Grade_Status": "FINAL",
+            "Player_ID": 8477492,
+            "Resolved_Game_ID": 2026020633,
+            "Resolved_Player_ID": 8477492,
+            "StartTimeUTC": "2026-12-30T02:00:00+00:00"
+          },
+          {
+            "Actual_Assists": 0,
+            "Actual_Goal": 1,
+            "Actual_PPP": 0,
+            "Actual_Points": 1,
+            "Actual_SOG": 1,
+            "Date": "2026-12-29",
+            "Game_ID": 2026020633,
+            "Grade_Status": "FINAL",
+            "Player_ID": 8480069,
+            "Resolved_Game_ID": 2026020633,
+            "Resolved_Player_ID": 8480069,
+            "StartTimeUTC": "2026-12-30T02:00:00+00:00"
+          }
+        ]
+      },
+      "lock": {
+        "combos": [
+          {
+            "kind": "Parlay",
+            "note": "Aho and Celebrini need teammates to convert chances, while Makar can get there on saves. His 20-game rate is the weakest relative to price. BetMGM individual lines only. No combined quote or units.",
+            "refs": [
+              "aho-point",
+              "celebrini-assist",
+              "makar-shots"
+            ],
+            "title": "Three games, three roles"
+          },
+          {
+            "kind": "SGP",
+            "note": "Aho and Blake can share a scoring play. Jarvis needs three shots on net. All three cleared in 7 of their last 10 common games and 11 of 20, matched by game ID. BetMGM individual lines only. No combined quote or units.",
+            "refs": [
+              "aho-point",
+              "blake-point",
+              "jarvis-shots"
+            ],
+            "title": "Carolina creates pressure"
+          },
+          {
+            "kind": "SGP+",
+            "note": "A Celebrini assist on a Smith goal covers both Sharks legs. They cleared together in 10 of 10 but only 12 of 20 common games. Aho adds a separate game. These options repeat picks and share risk. BetMGM individual lines only. No combined quote or units.",
+            "refs": [
+              "celebrini-assist",
+              "smith-point",
+              "aho-point"
+            ],
+            "title": "Two Sharks and a Hurricane"
+          }
+        ],
+        "date": "2026-12-29",
+        "extra": [
+          "severson-point",
+          "blake-point",
+          "jarvis-shots",
+          "smith-point",
+          "makar-shots"
+        ],
+        "locked_utc": "2026-12-29T14:30:28Z",
+        "schema": 1,
+        "tickets": [
+          {
+            "book": "BetMGM",
+            "category": "Single",
+            "date": "2026-12-29",
+            "hits": [
+              4,
+              9,
+              17
+            ],
+            "id": "aho-point",
+            "legs": [
+              {
+                "game": "CAR@PIT",
+                "game_id": 2026020630,
+                "line": 0.5,
+                "market": "Points",
+                "odds_utc": "2026-12-29T14:17:56+00:00",
+                "player": "Sebastian Aho",
+                "player_id": 8478427,
+                "start_utc": "2026-12-30T00:00:00Z",
+                "team": "CAR"
+              }
+            ],
+            "locked_utc": "2026-12-29T14:30:28Z",
+            "odds": -220,
+            "rationale": "Aho has a point in 4/5, 9/10 and 17/20, with 30/38 on the season. He has 14 points in ten, six on the power play. The other eight give him a way to clear this line even on a quiet night for penalties.",
+            "source": "https://betsharp.com/nhl/player/sebastian-aho"
+          },
+          {
+            "book": "BetMGM",
+            "category": "Single",
+            "date": "2026-12-29",
+            "hits": [
+              5,
+              10,
+              16
+            ],
+            "id": "celebrini-assist",
+            "legs": [
+              {
+                "game": "SJS@CGY",
+                "game_id": 2026020632,
+                "line": 0.5,
+                "market": "Assists",
+                "odds_utc": "2026-12-29T14:17:57+00:00",
+                "player": "Macklin Celebrini",
+                "player_id": 8484801,
+                "start_utc": "2026-12-30T01:00:00Z",
+                "team": "SJS"
+              }
+            ],
+            "locked_utc": "2026-12-29T14:30:28Z",
+            "odds": -135,
+            "rationale": "Celebrini has an assist in 5/5, 10/10 and 16/20, and in 26/40 on the season. He recorded 16 assists in his last ten. Nine were primary. Calgary’s recent shot and chance allowance makes the five-on-five matchup the strongest part of the case.",
+            "source": "https://betsharp.com/nhl/player/macklin-celebrini"
+          },
+          {
+            "book": "BetRivers",
+            "category": "Single",
+            "date": "2026-12-29",
+            "hits": [
+              5,
+              9,
+              14
+            ],
+            "id": "josi-shots",
+            "legs": [
+              {
+                "game": "NSH@TBL",
+                "game_id": 2026020628,
+                "line": 2.5,
+                "market": "SOG",
+                "odds_utc": "2026-12-29T14:17:09+00:00",
+                "player": "Roman Josi",
+                "player_id": 8474600,
+                "start_utc": "2026-12-30T00:00:00Z",
+                "team": "NSH"
+              }
+            ],
+            "locked_utc": "2026-12-29T14:30:28Z",
+            "odds": -121,
+            "rationale": "Josi put 6, 5, 4, 3 and 3 shots on net in his last five. He cleared 2.5 in 5/5, 9/10 and 14/20. Each of his last two five-game stretches averaged 4.2 shots, so the recent pace survives a change of window.",
+            "source": "https://betsharp.com/nhl/props?m=shots"
+          },
+          {
+            "book": "BetMGM",
+            "category": "Single",
+            "date": "2026-12-29",
+            "hits": [
+              5,
+              7,
+              12
+            ],
+            "id": "severson-point",
+            "legs": [
+              {
+                "game": "CBJ@MTL",
+                "game_id": 2026020626,
+                "line": 0.5,
+                "market": "Points",
+                "odds_utc": "2026-12-29T14:17:09+00:00",
+                "player": "Damon Severson",
+                "player_id": 8476923,
+                "start_utc": "2026-12-30T00:00:00Z",
+                "team": "CBJ"
+              }
+            ],
+            "locked_utc": "2026-12-29T14:30:28Z",
+            "odds": 210,
+            "rationale": "Severson has a point in 5/5, 7/10 and 12/20, with 17/36 for the season. Six of his last seven points came outside the power play. The appeal at +210 comes from how often he is on the ice for Columbus chances.",
+            "source": "https://betsharp.com/nhl/props?m=hockey_points"
+          },
+          {
+            "book": "DraftKings",
+            "category": "Single",
+            "date": "2026-12-29",
+            "hits": [
+              2,
+              5,
+              10
+            ],
+            "id": "aho-goal",
+            "legs": [
+              {
+                "game": "CAR@PIT",
+                "game_id": 2026020630,
+                "line": 0.5,
+                "market": "Goal",
+                "odds_utc": "2026-12-29T14:17:56+00:00",
+                "player": "Sebastian Aho",
+                "player_id": 8478427,
+                "start_utc": "2026-12-30T00:00:00Z",
+                "team": "CAR"
+              }
+            ],
+            "locked_utc": "2026-12-29T14:30:28Z",
+            "odds": 175,
+            "rationale": "Aho scored in 5/10 and 10/20 with 0.485 individual xG per game over ten. Pittsburgh’s projected starter carries a .873 save rate. The goal requires Aho himself to finish.",
+            "source": "https://betsharp.com/nhl/player/sebastian-aho"
+          },
+          {
+            "book": "BetMGM",
+            "category": "Single",
+            "date": "2026-12-29",
+            "hits": [
+              2,
+              6,
+              12
+            ],
+            "id": "celebrini-double",
+            "legs": [
+              {
+                "game": "SJS@CGY",
+                "game_id": 2026020632,
+                "line": 1.5,
+                "market": "Points",
+                "odds_utc": "2026-12-29T14:17:57+00:00",
+                "player": "Macklin Celebrini",
+                "player_id": 8484801,
+                "start_utc": "2026-12-30T01:00:00Z",
+                "team": "SJS"
+              }
+            ],
+            "locked_utc": "2026-12-29T14:30:28Z",
+            "odds": 155,
+            "rationale": "Celebrini reached two points in 6/10 and 12/20. Only 2/5 recently and a projected second-unit role both favor the assist as the official selection.",
+            "source": "https://betsharp.com/nhl/player/macklin-celebrini"
+          },
+          {
+            "book": "bet365",
+            "category": "Single",
+            "date": "2026-12-29",
+            "hits": [
+              2,
+              5,
+              7
+            ],
+            "id": "mackinnon-pp",
+            "legs": [
+              {
+                "game": "STL@COL",
+                "game_id": 2026020633,
+                "line": 0.5,
+                "market": "PPP",
+                "odds_utc": "2026-12-29T14:18:03+00:00",
+                "player": "Nathan MacKinnon",
+                "player_id": 8477492,
+                "start_utc": "2026-12-30T02:00:00Z",
+                "team": "COL"
+              }
+            ],
+            "locked_utc": "2026-12-29T14:30:28Z",
+            "odds": 150,
+            "rationale": "MacKinnon leads seven eligible PPP lines. Projected on PP1, he averaged 4:01 of total power-play time and had a hand in 6 of 10 Colorado power-play goals over ten. St. Louis allowed 9.78 xGA/60 and killed 71%. His 7/20 hit rate is below the 40% hurdle and Joel Hofer is projected at .918.",
+            "source": "https://www.optimal-bet.com/nhl/players/2d40019a-083d-45ec-9556-0e890216175f/nathan-mackinnon/powerPlayPoints"
+          },
+          {
+            "book": "BetMGM",
+            "category": "Single",
+            "date": "2026-12-29",
+            "hits": [
+              3,
+              8,
+              17
+            ],
+            "id": "blake-point",
+            "legs": [
+              {
+                "game": "CAR@PIT",
+                "game_id": 2026020630,
+                "line": 0.5,
+                "market": "Points",
+                "odds_utc": "2026-12-29T14:17:09+00:00",
+                "player": "Jackson Blake",
+                "player_id": 8482809,
+                "start_utc": "2026-12-30T00:00:00Z",
+                "team": "CAR"
+              }
+            ],
+            "locked_utc": "2026-12-29T14:30:28Z",
+            "odds": -165,
+            "rationale": "Blake recorded a point in 17/20 and averaged 3:28 per game at 5v4 over ten. He and Aho can share credit on one goal, but both rely on the same Carolina offense.",
+            "source": "https://betsharp.com/nhl/props?m=hockey_points"
+          },
+          {
+            "book": "BetMGM",
+            "category": "Single",
+            "date": "2026-12-29",
+            "hits": [
+              3,
+              7,
+              11
+            ],
+            "id": "jarvis-shots",
+            "legs": [
+              {
+                "game": "CAR@PIT",
+                "game_id": 2026020630,
+                "line": 2.5,
+                "market": "SOG",
+                "odds_utc": "2026-12-29T14:17:09+00:00",
+                "player": "Seth Jarvis",
+                "player_id": 8482093,
+                "start_utc": "2026-12-30T00:00:00Z",
+                "team": "CAR"
+              }
+            ],
+            "locked_utc": "2026-12-29T14:30:28Z",
+            "odds": 125,
+            "rationale": "Jarvis has 7/10 above 2.5. His last five dropped to 2.4 shots from 3.2, making this the fragile leg. The BetMGM reference keeps the three legs at one book. FanDuel offered +134 separately.",
+            "source": "https://betsharp.com/nhl/props?m=shots"
+          },
+          {
+            "book": "BetMGM",
+            "category": "Single",
+            "date": "2026-12-29",
+            "hits": [
+              5,
+              10,
+              14
+            ],
+            "id": "smith-point",
+            "legs": [
+              {
+                "game": "SJS@CGY",
+                "game_id": 2026020632,
+                "line": 0.5,
+                "market": "Points",
+                "odds_utc": "2026-12-29T14:17:09+00:00",
+                "player": "Will Smith",
+                "player_id": 8484227,
+                "start_utc": "2026-12-30T01:00:00Z",
+                "team": "SJS"
+              }
+            ],
+            "locked_utc": "2026-12-29T14:30:28Z",
+            "odds": -140,
+            "rationale": "Smith has a point in ten straight, including nine goals in that window. His 5v5 on-ice xGF per game dropped from 0.90 to 0.71 over the last two five-game samples.",
+            "source": "https://betsharp.com/nhl/props?m=hockey_points"
+          },
+          {
+            "book": "BetMGM",
+            "category": "Single",
+            "date": "2026-12-29",
+            "hits": [
+              4,
+              7,
+              12
+            ],
+            "id": "makar-shots",
+            "legs": [
+              {
+                "game": "STL@COL",
+                "game_id": 2026020633,
+                "line": 2.5,
+                "market": "SOG",
+                "odds_utc": "2026-12-29T14:17:09+00:00",
+                "player": "Cale Makar",
+                "player_id": 8480069,
+                "start_utc": "2026-12-30T02:00:00Z",
+                "team": "COL"
+              }
+            ],
+            "locked_utc": "2026-12-29T14:30:28Z",
+            "odds": -150,
+            "rationale": "Makar has 7/10 over 2.5, taking 7.9 attempts per game. St. Louis allowed 28.51 shots per 60 at five-on-five. The longer 12/20 sample only matches the price hurdle.",
+            "source": "https://betsharp.com/nhl/props?m=shots"
+          }
+        ],
+        "top": [
+          "aho-point",
+          "celebrini-double",
+          "celebrini-assist",
+          "aho-goal",
+          "josi-shots",
+          "mackinnon-pp"
+        ]
+      },
+      "outcomes": {
+        "Parlay": "Miss",
+        "SGP": "Hit",
+        "SGP+": "Hit"
+      },
+      "props": {
+        "aho-goal": "LOSS",
+        "aho-point": "WIN",
+        "blake-point": "WIN",
+        "celebrini-assist": "WIN",
+        "celebrini-double": "LOSS",
+        "jarvis-shots": "WIN",
+        "josi-shots": "WIN",
+        "mackinnon-pp": "WIN",
+        "makar-shots": "LOSS",
+        "severson-point": "LOSS",
+        "smith-point": "WIN"
+      },
+      "published_utc": "2026-12-29T08:32:08-06:00"
     }
   },
   "schema": 1,
@@ -3798,32 +4515,288 @@
         ]
       },
       "published_utc": "2026-12-27T08:23:19-06:00"
+    },
+    "2026-12-28": {
+      "games": {
+        "2026020622": [
+          {
+            "Actual_Assists": 2,
+            "Actual_Goal": 0,
+            "Actual_PPP": 1,
+            "Actual_Points": 2,
+            "Actual_SOG": 4,
+            "Date": "2026-12-28",
+            "Game_ID": 2026020622,
+            "Grade_Status": "FINAL",
+            "Player_ID": 8477934,
+            "Resolved_Game_ID": 2026020622,
+            "Resolved_Player_ID": 8477934,
+            "StartTimeUTC": "2026-12-29T00:00:00+00:00"
+          },
+          {
+            "Actual_Assists": 1,
+            "Actual_Goal": 1,
+            "Actual_PPP": 1,
+            "Actual_Points": 2,
+            "Actual_SOG": 3,
+            "Date": "2026-12-28",
+            "Game_ID": 2026020622,
+            "Grade_Status": "FINAL",
+            "Player_ID": 8478402,
+            "Resolved_Game_ID": 2026020622,
+            "Resolved_Player_ID": 8478402,
+            "StartTimeUTC": "2026-12-29T00:00:00+00:00"
+          }
+        ]
+      },
+      "lock": {
+        "date": "2026-12-28",
+        "locked_utc": "2026-12-28T14:22:45Z",
+        "schema": 1,
+        "tickets": [
+          {
+            "book": "BetMGM",
+            "category": "Single",
+            "date": "2026-12-28",
+            "id": "2026-12-28-01",
+            "legs": [
+              {
+                "game": "EDM@WSH",
+                "game_id": 2026020622,
+                "line": 0.5,
+                "market": "Assists",
+                "odds_utc": "2026-12-28T14:21:56Z",
+                "player": "Leon Draisaitl",
+                "player_id": 8477934,
+                "start_utc": "2026-12-29T00:00:00Z",
+                "team": "EDM"
+              }
+            ],
+            "locked_utc": "2026-12-28T14:22:45Z",
+            "odds": -120,
+            "rationale": "Draisaitl recorded an assist in 5 of 5, 9 of 10 and 14 of 20. Seven of his last 14 assists came at five-on-five, a useful route against Washington’s penalty kill.",
+            "source": "https://www.optimal-bet.com/nhl/players/439426ee-3eb8-4a37-b60e-43887c932075/leon-draisaitl/assists"
+          },
+          {
+            "book": "BetMGM",
+            "category": "Single",
+            "date": "2026-12-28",
+            "id": "2026-12-28-02",
+            "legs": [
+              {
+                "game": "EDM@WSH",
+                "game_id": 2026020622,
+                "line": 1.5,
+                "market": "Points",
+                "odds_utc": "2026-12-28T14:21:57Z",
+                "player": "Connor McDavid",
+                "player_id": 8478402,
+                "start_utc": "2026-12-29T00:00:00Z",
+                "team": "EDM"
+              }
+            ],
+            "locked_utc": "2026-12-28T14:22:45Z",
+            "odds": 125,
+            "rationale": "McDavid recorded multiple points in 4 of 5, 7 of 10 and 12 of 20. He averaged 24 minutes a night in the last ten, with 21 points and 34 shots.",
+            "source": "https://www.optimal-bet.com/nhl/players/676aae69-7455-4cc5-98d5-5c9f8bd39b80/connor-mcdavid/points"
+          }
+        ]
+      },
+      "published_utc": "2026-12-28T08:23:31-06:00"
+    },
+    "2026-12-29": {
+      "games": {
+        "2026020626": [
+          {
+            "Actual_Assists": 0,
+            "Actual_Goal": 0,
+            "Actual_PPP": 0,
+            "Actual_Points": 0,
+            "Actual_SOG": 2,
+            "Date": "2026-12-29",
+            "Game_ID": 2026020626,
+            "Grade_Status": "FINAL",
+            "Player_ID": 8476923,
+            "Resolved_Game_ID": 2026020626,
+            "Resolved_Player_ID": 8476923,
+            "StartTimeUTC": "2026-12-30T00:00:00+00:00"
+          }
+        ],
+        "2026020628": [
+          {
+            "Actual_Assists": 0,
+            "Actual_Goal": 0,
+            "Actual_PPP": 0,
+            "Actual_Points": 0,
+            "Actual_SOG": 3,
+            "Date": "2026-12-29",
+            "Game_ID": 2026020628,
+            "Grade_Status": "FINAL",
+            "Player_ID": 8474600,
+            "Resolved_Game_ID": 2026020628,
+            "Resolved_Player_ID": 8474600,
+            "StartTimeUTC": "2026-12-30T00:00:00+00:00"
+          }
+        ],
+        "2026020630": [
+          {
+            "Actual_Assists": 2,
+            "Actual_Goal": 0,
+            "Actual_PPP": 0,
+            "Actual_Points": 2,
+            "Actual_SOG": 1,
+            "Date": "2026-12-29",
+            "Game_ID": 2026020630,
+            "Grade_Status": "FINAL",
+            "Player_ID": 8478427,
+            "Resolved_Game_ID": 2026020630,
+            "Resolved_Player_ID": 8478427,
+            "StartTimeUTC": "2026-12-30T00:00:00+00:00"
+          }
+        ],
+        "2026020632": [
+          {
+            "Actual_Assists": 1,
+            "Actual_Goal": 0,
+            "Actual_PPP": 0,
+            "Actual_Points": 1,
+            "Actual_SOG": 2,
+            "Date": "2026-12-29",
+            "Game_ID": 2026020632,
+            "Grade_Status": "FINAL",
+            "Player_ID": 8484801,
+            "Resolved_Game_ID": 2026020632,
+            "Resolved_Player_ID": 8484801,
+            "StartTimeUTC": "2026-12-30T01:00:00+00:00"
+          }
+        ]
+      },
+      "lock": {
+        "date": "2026-12-29",
+        "locked_utc": "2026-12-29T14:30:27Z",
+        "schema": 1,
+        "tickets": [
+          {
+            "book": "BetMGM",
+            "category": "Single",
+            "date": "2026-12-29",
+            "id": "2026-12-29-01",
+            "legs": [
+              {
+                "game": "CAR@PIT",
+                "game_id": 2026020630,
+                "line": 0.5,
+                "market": "Points",
+                "odds_utc": "2026-12-29T14:17:56+00:00",
+                "player": "Sebastian Aho",
+                "player_id": 8478427,
+                "start_utc": "2026-12-30T00:00:00Z",
+                "team": "CAR"
+              }
+            ],
+            "locked_utc": "2026-12-29T14:30:27Z",
+            "odds": -220,
+            "rationale": "Aho has a point in 4/5, 9/10 and 17/20, with 30/38 on the season. He has 14 points in ten, six on the power play. The other eight give him a way to clear this line even on a quiet night for penalties.",
+            "source": "https://betsharp.com/nhl/player/sebastian-aho"
+          },
+          {
+            "book": "BetMGM",
+            "category": "Single",
+            "date": "2026-12-29",
+            "id": "2026-12-29-02",
+            "legs": [
+              {
+                "game": "SJS@CGY",
+                "game_id": 2026020632,
+                "line": 0.5,
+                "market": "Assists",
+                "odds_utc": "2026-12-29T14:17:57+00:00",
+                "player": "Macklin Celebrini",
+                "player_id": 8484801,
+                "start_utc": "2026-12-30T01:00:00Z",
+                "team": "SJS"
+              }
+            ],
+            "locked_utc": "2026-12-29T14:30:27Z",
+            "odds": -135,
+            "rationale": "Celebrini has an assist in 5/5, 10/10 and 16/20, and in 26/40 on the season. He recorded 16 assists in his last ten. Nine were primary. Calgary’s recent shot and chance allowance makes the five-on-five matchup the strongest part of the case.",
+            "source": "https://betsharp.com/nhl/player/macklin-celebrini"
+          },
+          {
+            "book": "BetRivers",
+            "category": "Single",
+            "date": "2026-12-29",
+            "id": "2026-12-29-03",
+            "legs": [
+              {
+                "game": "NSH@TBL",
+                "game_id": 2026020628,
+                "line": 2.5,
+                "market": "SOG",
+                "odds_utc": "2026-12-29T14:17:09+00:00",
+                "player": "Roman Josi",
+                "player_id": 8474600,
+                "start_utc": "2026-12-30T00:00:00Z",
+                "team": "NSH"
+              }
+            ],
+            "locked_utc": "2026-12-29T14:30:27Z",
+            "odds": -121,
+            "rationale": "Josi put 6, 5, 4, 3 and 3 shots on net in his last five. He cleared 2.5 in 5/5, 9/10 and 14/20. Each of his last two five-game stretches averaged 4.2 shots, so the recent pace survives a change of window.",
+            "source": "https://betsharp.com/nhl/props?m=shots"
+          },
+          {
+            "book": "BetMGM",
+            "category": "Longshot",
+            "date": "2026-12-29",
+            "id": "2026-12-29-04",
+            "legs": [
+              {
+                "game": "CBJ@MTL",
+                "game_id": 2026020626,
+                "line": 0.5,
+                "market": "Points",
+                "odds_utc": "2026-12-29T14:17:09+00:00",
+                "player": "Damon Severson",
+                "player_id": 8476923,
+                "start_utc": "2026-12-30T00:00:00Z",
+                "team": "CBJ"
+              }
+            ],
+            "locked_utc": "2026-12-29T14:30:27Z",
+            "odds": 210,
+            "rationale": "Severson has a point in 5/5, 7/10 and 12/20, with 17/36 for the season. Six of his last seven points came outside the power play. The appeal at +210 comes from how often he is on the ice for Columbus chances.",
+            "source": "https://betsharp.com/nhl/props?m=hockey_points"
+          }
+        ]
+      },
+      "published_utc": "2026-12-29T08:32:08-06:00"
     }
   },
   "totals": [
     {
-      "be_pct": 52.81509750921055,
-      "bets": 17,
+      "be_pct": 53.536113471765276,
+      "bets": 22,
       "category": "Single",
-      "hit_pct": 52.94117647058823,
+      "hit_pct": 63.63636363636363,
       "invalid": 0,
       "losses": 8,
       "pending": 0,
-      "roi_pct": 2.1022559561458984,
-      "units": 0.3573835125448027,
+      "roi_pct": 20.283860555254847,
+      "units": 4.462449322156067,
       "void": 0,
-      "wins": 9
+      "wins": 14
     },
     {
-      "be_pct": 29.260977611049345,
-      "bets": 6,
+      "be_pct": 29.68913288320359,
+      "bets": 7,
       "category": "Longshot",
-      "hit_pct": 16.666666666666668,
+      "hit_pct": 14.285714285714286,
       "invalid": 0,
-      "losses": 5,
+      "losses": 6,
       "pending": 1,
-      "roi_pct": -47.5,
-      "units": -2.85,
+      "roi_pct": -55.0,
+      "units": -3.85,
       "void": 0,
       "wins": 1
     },
@@ -3841,17 +4814,17 @@
       "wins": 0
     },
     {
-      "be_pct": 46.67054449229894,
-      "bets": 23,
+      "be_pct": 47.779945743491766,
+      "bets": 29,
       "category": "Overall",
-      "hit_pct": 43.47826086956522,
+      "hit_pct": 51.724137931034484,
       "invalid": 0,
-      "losses": 13,
+      "losses": 14,
       "pending": 1,
-      "roi_pct": -10.837462988935641,
-      "units": -2.4926164874551975,
+      "roi_pct": 2.1118942143312647,
+      "units": 0.6124493221560667,
       "void": 0,
-      "wins": 10
+      "wins": 15
     }
   ]
 }
