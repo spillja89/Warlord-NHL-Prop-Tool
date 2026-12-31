@@ -4450,6 +4450,7 @@ def _current_goalie_reports(day: date) -> dict:
         return {}
 
 
+changed_starters = set()
 if source == "latest" and {"Date", "Opp", "Opp_Goalie", "Opp_Goalie_Status"}.issubset(df.columns):
     today_ct = datetime.now(ZoneInfo("America/Chicago")).date()
     if df["Date"].astype(str).eq(today_ct.isoformat()).any():
@@ -4513,6 +4514,13 @@ if page == "⚒ Forge":
             _forge_frame = filter_common(df)
             _forge_market = st.sidebar.selectbox("Forge market", ["All props", *MARKETS])
             _forge_view = st.sidebar.selectbox("Forge view", ["All matches", "Core only", "Forward tests only"])
+            try:
+                from forge_rebuild import render as render_first_half_trials
+                render_first_half_trials(st, _forge_frame, market=MARKETS.get(_forge_market),
+                                         view=_forge_view, status=_card_return_status,
+                                         fetch=_published_grade_bytes, changes=changed_starters)
+            except Exception:
+                st.warning("First-half trials are unavailable. Other Forge records are separate.")
             render_forge_moves(st, _forge_frame, market=MARKETS.get(_forge_market), standalone=True,
                                view=_forge_view, through=_card_return_status.get("through"))
     st.stop()

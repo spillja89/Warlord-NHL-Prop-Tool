@@ -6075,6 +6075,13 @@ def build_tracker(today_local: date, debug: bool = False, api_key: str | None = 
     except Exception as exc:
         print(f"[Forge] Capture unavailable ({type(exc).__name__})")
 
+    # Forward trials only. Never recalculate archived rows or change legacy ranks.
+    try:
+        from forge_rebuild import capture as capture_first_half_trials
+        tracker = capture_first_half_trials(tracker, today_local.isoformat())
+    except Exception as exc:
+        print(f"[Forge] First-half trial capture unavailable ({type(exc).__name__})")
+
     # Display supplements never participate in eligibility, tags or ranking.
     try:
         from hot_players import attach_display_history
