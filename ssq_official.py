@@ -2,6 +2,7 @@
 from collections import Counter
 from datetime import date as Date, datetime, timezone
 from decimal import Decimal, InvalidOperation
+from functools import cache, partial
 from http.client import HTTPException
 import re
 import json
@@ -89,8 +90,8 @@ def _scoring(box, landing, teams):
     return goals, assists, ppg, ppa
 
 
-def _rows(day, game, legs):
-    box = _read(game, "boxscore")
+def _rows(day, game, legs, read):
+    box = read(game, "boxscore")
     teams, start = _identity(box, day, game)
     requested = {}
     for leg in legs:
@@ -100,7 +101,7 @@ def _rows(day, game, legs):
         _require(team in teams and requested.setdefault(player, team) == team, "Frozen team mismatch")
     if box["gameState"] not in _FINAL:
         return []
-    landing = _read(game, "landing")
+    landing = read(game, "landing")
     _require(_identity(landing, day, game) == (teams, start), "NHL teams or start time mismatch")
     if landing["gameState"] not in _FINAL:
         return []
@@ -139,7 +140,7 @@ def _rows(day, game, legs):
     return rows
 
 
-def fetch_rows(date, game_id, legs):
+def fetch_rows(date, game_id, legs, *, read=None):
     """Return one grading row per requested skater. Live games yield no rows.
 
     Pass these rows directly to ssq_grading.grade_tickets, which also checks
@@ -147,6 +148,11 @@ def fetch_rows(date, game_id, legs):
     """
     try:
         _require(Date.fromisoformat(date).isoformat() == date, "Invalid slate date")
-        return _rows(date, _id(game_id), legs)
+        return _rows(date, _id(game_id), legs, read or _read)
     except (KeyError, IndexError, TypeError, ValueError, AttributeError, InvalidOperation, OverflowError) as exc:
         raise ValueError(f"NHL game {game_id} cannot be verified: {exc}") from exc
+
+
+def morning_fetcher():
+    """Share one official game snapshot across priced tickets and report legs."""
+    return partial(fetch_rows, read=cache(_read))

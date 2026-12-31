@@ -10,7 +10,9 @@ SSQ is a separate paper record of hand-selected NHL picks. The page reads only t
 
 ## Settlement
 
-The separate Grade SSQ 2.0 Picks job on main checks the preview branch at 7:35, 9:35 and 12:35 Central. It reads prior locks, official NHL box scores and scoring summaries. It verifies the identities, start time, team, player and recorded ice time, and writes only `ssq/results.json`. It retries missing results, rechecks recent corrections for three days and preserves previously verified results during outages. A scratch or missing official stat remains pending until resolved. A partially void parlay needs an actual sportsbook adjustment.
+SSQ grades prior days at 8:15 AM America/Chicago. The morning card pass can publish verified grades independently of today's card. The existing hosted Grade SSQ 2.0 Picks job uses the same date check and can run when the PC is off. An already verified date with complete ticket and report coverage is skipped. There are no follow-up runs.
+
+Only ssq/results.json changes during settlement. The grader checks the original pregame publication, official game and player IDs, team, playing time, box scores and scoring credits. The next morning it revisits unresolved games and recent corrections. A missing skater stays pending. A partially void parlay needs an actual sportsbook adjustment. Unpriced combos are tracked separately.
 
 Each Single, Longshot or Parlay risks one unit. A winning +A returns A/100 in profit and a winning −A returns 100/A. A loss costs one unit. Break-even is 100/(1 + profit) percent for each ticket. The results table gives the arithmetic mean of those break-even percentages. Hit rate is wins divided by decisions. ROI is net profit divided by the one-unit stakes on decided tickets. Pending, invalid and void tickets do not enter either denominator. Legs of a parlay are never graded as extra bets.
 

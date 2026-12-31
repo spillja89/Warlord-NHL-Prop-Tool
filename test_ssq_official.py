@@ -37,6 +37,14 @@ class Official(unittest.TestCase):
         self.read = self.mock.start()
         self.addCleanup(self.mock.stop)
 
+    def test_official_snapshot_is_shared_only_within_one_morning(self):
+        today = nhl.morning_fetcher()
+        today(DAY, GAME, [LEG])
+        today(DAY, GAME, [dict(LEG, player_id=2)])
+        self.assertEqual(self.read.call_count, 2)
+        nhl.morning_fetcher()(DAY, GAME, [LEG])
+        self.assertEqual(self.read.call_count, 4)
+
     def rows(self, *legs):
         return nhl.fetch_rows(DAY, GAME, list(legs or [LEG]))
 
