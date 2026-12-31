@@ -1,6 +1,7 @@
 """Isolated live-badge polling; never rerenders the roster or accesses pick storage."""
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime,timezone
+from zoneinfo import ZoneInfo
 from html import escape
 import requests
 import streamlit as st
@@ -86,8 +87,14 @@ def fetch_bundles(picks,now):
 @st.fragment(run_every=60)
 def render_live_badges(picks,scope='chosen_champion_details'):
     now=datetime.now(timezone.utc)
-    bundles=fetch_bundles(picks,now)
+    # This fragment can wake independently while yesterday's roster is closing.
+    today=now.astimezone(ZoneInfo('America/Chicago')).date().isoformat()
+    picks=[p for p in picks if p.get('date')==today]
     key='chosen_live_results_'+scope
+    if not picks:
+        st.session_state.pop(key,None)
+        return
+    bundles=fetch_bundles(picks,now)
     results=apply_results(picks,bundles,now,st.session_state.get(key,{}))
     st.session_state[key]=results
     _live_bridge(data={'scope':scope,'results':results},key='chosen_live_bridge_'+scope)

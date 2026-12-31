@@ -1,5 +1,7 @@
 """Read-only, privacy-aware deployment showcase for owner-selected picks."""
+from datetime import date, datetime, time, timedelta
 from html import escape
+from zoneinfo import ZoneInfo
 import streamlit as st
 from matchup_display import matchup_label
 from slate_browsing import CHOSEN_ORDERS, TIER_ORDER, browse_picks, prop_label, slot_key, slot_options
@@ -8,10 +10,40 @@ from chosen_live_ui import render_live_badges,pick_placeholder,CSS as LIVE_CSS
 import json
 
 ROLES={'Goal':'Carry','Assists':'Support','Points':'Tank','SOG':'Jungle','PPP':'Support'}
+_CENTRAL = ZoneInfo('America/Chicago')
+
+
+def _today():
+    return datetime.now(_CENTRAL).date().isoformat()
+
+
+def _rollover_ms(day):
+    # Compare instants, not wall times. Central days can last 23 or 25 hours.
+    tomorrow = date.fromisoformat(day) + timedelta(days=1)
+    midnight = datetime.combine(tomorrow, time.min, tzinfo=_CENTRAL)
+    return max(0, round((midnight.timestamp() - datetime.now(_CENTRAL).timestamp()) * 1000))
+
 
 _CHAMPION_JS=r"""
 export default function({data,setTriggerValue}) {
   const controller=new AbortController();
+  // Wake just the roster once. A background tab may have slept through midnight.
+  const deadline = Date.now() + data.rollover_ms;
+  let expired = false;
+  function rollover() {
+    if (expired || controller.signal.aborted) return;
+    clearTimeout(midnightTimer);
+    const remaining = deadline - Date.now();
+    if (remaining > 0) {
+      midnightTimer = setTimeout(rollover, remaining);
+      return;
+    }
+    expired = true;
+    setTriggerValue('rollover', data.day);
+  }
+  let midnightTimer = setTimeout(rollover, data.rollover_ms);
+  document.addEventListener('visibilitychange', rollover, {signal:controller.signal});
+  window.addEventListener('pageshow', rollover, {signal:controller.signal});
   let timer,attempts=0;
   function attach() {
     if(controller.signal.aborted)return;
@@ -19,11 +51,12 @@ export default function({data,setTriggerValue}) {
       .filter(button=>button.dataset.battleScope===data.scope);
     if(!buttons.length&&data.has_champions&&attempts++<20){timer=setTimeout(attach,50);return;}
     buttons.forEach(button=>button.addEventListener('click',()=>{
+      if (expired || Date.now() >= deadline) {rollover();return;}
       setTriggerValue('selection',{champion:button.dataset.battleChampion,pick_id:button.dataset.battlePick,nonce:crypto.randomUUID()});
     },{signal:controller.signal}));
   }
   attach();
-  return()=>{clearTimeout(timer);controller.abort();};
+  return()=>{clearTimeout(timer);clearTimeout(midnightTimer);controller.abort();};
 }
 """
 _champion_bridge=st.components.v2.component('warlord_champion_details',js=_CHAMPION_JS)
@@ -103,6 +136,9 @@ def champion_details_html(pick, boards, frame):
 
 @st.dialog('Champion details',width='large')
 def _open_champion(selections, boards, frame, initial_pick_id=None, request_key='default'):
+    if not selections or selections[0].get('date') != _today():
+        st.caption('This slate has ended. Earlier selections are saved in Played and Tail.')
+        return
     by_id={pick['pick_id']:pick for pick in selections}
     initial=initial_pick_id if initial_pick_id in by_id else default_pick(selections)['pick_id']
     selected=st.radio('Played prop',list(by_id),index=list(by_id).index(initial),horizontal=True,
@@ -116,6 +152,8 @@ def _open_champion(selections, boards, frame, initial_pick_id=None, request_key=
 
 def roster_picks(store, day, *, owner_access):
     # One shared deployment view for everyone. Never publish older private history.
+    if day != _today():
+        return []
     rows=store.public_rows()
     return [row for row in rows if row.get('date')==day]
 
@@ -236,7 +274,12 @@ def render_battle_roster(day, boards, frame=None, *, owner_access, setting):
     from played_cards import storage_url
     from played_picks import PickStore
     st.subheader("⚔️ The Warlord’s Chosen for Battle")
-    st.caption('Champions deployed to cook the books.')
+    today = _today()
+    if day != today:
+        st.session_state.pop('chosen_open_request', None)
+        st.caption(f'Chosen resets at midnight Central. Load the {today} slate to see today’s picks. Earlier picks stay in Played and Tail.')
+        return
+    st.caption(f'{today} · Resets at midnight Central')
     st.caption('Live battle badges check official NHL stats every minute while this page is open. Live hits can change with scoring corrections; units and ROI update after final grading.')
     st.button('↻ Update the Chosen',key='refresh_battle_roster',help='Refreshes only this roster, without rebuilding the board or running the slate.')
     url=storage_url(setting)
@@ -288,7 +331,12 @@ def render_battle_roster(day, boards, frame=None, *, owner_access, setting):
     for pick in picks:
         registry.setdefault(champion_key(pick),[]).append(pick)
     bridge_key='chosen_champion_details'
+    def on_rollover():
+        st.session_state.pop('chosen_open_request', None)
+
     def on_selection():
+        if day != _today():
+            return
         action=st.session_state.get(bridge_key,{}).get('selection')
         if not isinstance(action,dict):
             return
@@ -299,8 +347,9 @@ def render_battle_roster(day, boards, frame=None, *, owner_access, setting):
             if pick_id not in {pick['pick_id'] for pick in selections} or not isinstance(request_key,str) or len(request_key)>64:
                 return
             st.session_state['chosen_open_request']={'champion':action['champion'],'pick_id':pick_id,'nonce':request_key}
-    _champion_bridge(data={'scope':bridge_key,'has_champions':bool(registry)},
-                     key=bridge_key,on_selection_change=on_selection)
+    _champion_bridge(data={'scope':bridge_key,'has_champions':bool(registry),
+                           'day':day,'rollover_ms':_rollover_ms(day)},
+                     key=bridge_key,on_selection_change=on_selection,on_rollover_change=on_rollover)
     render_live_badges(picks,scope=bridge_key)
     request=st.session_state.pop('chosen_open_request',None)
     if request and request['champion'] in registry:
