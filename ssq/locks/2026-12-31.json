@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-31",
+  "locked_utc": "2026-12-31T14:22:13Z",
+  "schema": 1,
+  "tickets": [
+    {
+      "book": "BetMGM",
+      "category": "Single",
+      "date": "2026-12-31",
+      "id": "2026-12-31-01",
+      "legs": [
+        {
+          "game": "CAR@DET",
+          "game_id": 2026020643,
+          "line": 0.5,
+          "market": "Points",
+          "odds_utc": "2026-12-31T14:14:55+00:00",
+          "player": "Jackson Blake",
+          "player_id": 8482809,
+          "start_utc": "2026-12-31T19:00:00Z",
+          "team": "CAR"
+        }
+      ],
+      "locked_utc": "2026-12-31T14:22:13Z",
+      "odds": -160,
+      "rationale": "Blake recorded a point in 32 of 39 games, including 17 of 20, 8 of 10 and 4 of 5. Aho also cleared this line in 17 of 20. Blake costs -160 against -235 for Aho, and nine of his last 12 points came outside the power play.",
+      "source": "https://betsharp.com/nhl/props?m=hockey_points"
+    },
+    {
+      "book": "BetMGM",
+      "category": "Single",
+      "date": "2026-12-31",
+      "id": "2026-12-31-02",
+      "legs": [
+        {
+          "game": "MTL@TBL",
+          "game_id": 2026020644,
+          "line": 0.5,
+          "market": "Points",
+          "odds_utc": "2026-12-31T14:14:55+00:00",
+          "player": "Lane Hutson",
+          "player_id": 8483457,
+          "start_utc": "2026-12-31T19:00:00Z",
+          "team": "MTL"
+        }
+      ],
+      "locked_utc": "2026-12-31T14:22:13Z",
+      "odds": -140,
+      "rationale": "Lane Hutson has a point in 5 of 5, 9 of 10 and 13 of 20 games, with 26 hits in 41 this season. Montreal converted just one of ten power plays over the last five. Hutson still had seven points, six outside the power play.",
+      "source": "https://betsharp.com/nhl/props?m=hockey_points"
+    },
+    {
+      "book": "BetMGM",
+      "category": "Single",
+      "date": "2026-12-31",
+      "id": "2026-12-31-03",
+      "legs": [
+        {
+          "game": "NYR@DAL",
+          "game_id": 2026020649,
+          "line": 0.5,
+          "market": "Goal",
+          "odds_utc": "2026-12-31T14:15:16+00:00",
+          "player": "Wyatt Johnston",
+          "player_id": 8482740,
+          "start_utc": "2027-01-01T02:00:00Z",
+          "team": "DAL"
+        }
+      ],
+      "locked_utc": "2026-12-31T14:22:13Z",
+      "odds": 120,
+      "rationale": "Johnston has scored in 5 of 5, 6 of 10 and 12 of 20. His season mark is 15 of 36. The reason to consider +120 is the change in his chances. His individual expected goals per game rose from 0.362 to 0.926 across the two most recent five-game windows.",
+      "source": "https://betsharp.com/nhl/player/wyatt-johnston"
+    },
+    {
+      "book": "BetRivers",
+      "category": "Longshot",
+      "date": "2026-12-31",
+      "id": "2026-12-31-04",
+      "legs": [
+        {
+          "game": "WSH@CBJ",
+          "game_id": 2026020645,
+          "line": 0.5,
+          "market": "PPP",
+          "odds_utc": "2026-12-31T14:14:55+00:00",
+          "player": "Cole Hutson",
+          "player_id": 8484873,
+          "start_utc": "2026-12-31T19:00:00Z",
+          "team": "WSH"
+        }
+      ],
+      "locked_utc": "2026-12-31T14:22:13Z",
+      "odds": 265,
+      "rationale": "Cole Hutson recorded a power-play point in 3 of 5, 4 of 10 and 10 of 20 games, with 14 hits in 37 this season. He had a hand in five of Washington’s seven power-play goals over ten. Columbus allowed at least one in six of ten games.",
+      "source": "https://betsharp.com/nhl/props?m=pp_points"
+    }
+  ]
+}

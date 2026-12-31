@@ -1,0 +1,1219 @@
+{
+  "date": "2026-12-31",
+  "locked_utc": "2026-12-31T14:22:13Z",
+  "stories": [
+    {
+      "book": "BetMGM",
+      "forms": [
+        [
+          "L5",
+          "4/5",
+          "80.0%",
+          "1.00"
+        ],
+        [
+          "L10",
+          "8/10",
+          "80.0%",
+          "1.20"
+        ],
+        [
+          "L20",
+          "17/20",
+          "85.0%",
+          "1.10"
+        ],
+        [
+          "Season",
+          "32/39",
+          "82.1%",
+          "1.05"
+        ]
+      ],
+      "game": "CAR@DET",
+      "game_id": 2026020643,
+      "id": "2026-12-31-01",
+      "intro": "Blake recorded a point in 32 of 39 games, including 17 of 20, 8 of 10 and 4 of 5. Aho also cleared this line in 17 of 20. Blake costs -160 against -235 for Aho, and nine of his last 12 points came outside the power play.",
+      "line": 0.5,
+      "log": [
+        [
+          "2026-12-29",
+          "PIT",
+          2,
+          "13:50"
+        ],
+        [
+          "2026-12-28",
+          "TBL",
+          1,
+          "20:46"
+        ],
+        [
+          "2026-12-26",
+          "PIT",
+          1,
+          "17:52"
+        ],
+        [
+          "2026-12-21",
+          "VGK",
+          1,
+          "19:28"
+        ],
+        [
+          "2026-12-18",
+          "COL",
+          0,
+          "18:53"
+        ],
+        [
+          "2026-12-17",
+          "UTA",
+          0,
+          "18:43"
+        ],
+        [
+          "2026-12-15",
+          "CBJ",
+          4,
+          "17:09"
+        ],
+        [
+          "2026-12-13",
+          "BOS",
+          1,
+          "14:36"
+        ],
+        [
+          "2026-12-11",
+          "NYI",
+          1,
+          "16:52"
+        ],
+        [
+          "2026-12-08",
+          "NYR",
+          1,
+          "18:08"
+        ],
+        [
+          "2026-12-05",
+          "TOR",
+          2,
+          "19:12"
+        ],
+        [
+          "2026-12-03",
+          "CBJ",
+          1,
+          "21:22"
+        ],
+        [
+          "2026-11-30",
+          "NYR",
+          1,
+          "18:40"
+        ],
+        [
+          "2026-11-28",
+          "OTT",
+          1,
+          "21:28"
+        ],
+        [
+          "2026-11-25",
+          "TBL",
+          1,
+          "16:38"
+        ],
+        [
+          "2026-11-22",
+          "NYR",
+          1,
+          "15:59"
+        ],
+        [
+          "2026-11-21",
+          "EDM",
+          1,
+          "17:46"
+        ],
+        [
+          "2026-11-19",
+          "MTL",
+          0,
+          "17:35"
+        ],
+        [
+          "2026-11-14",
+          "SEA",
+          1,
+          "16:55"
+        ],
+        [
+          "2026-11-12",
+          "SEA",
+          1,
+          "17:52"
+        ]
+      ],
+      "market": "Points",
+      "marketnote": "Detroit projects Michal Postava, who has stopped 93.7% of shots in nine appearances. That is a short sample, but Detroit has also allowed a power-play goal in just three of ten games.",
+      "matchup": [
+        [
+          "CAR 5v5 xGF",
+          "3.29",
+          "3.31",
+          "3.38",
+          "3.25",
+          "3.05"
+        ],
+        [
+          "DET 5v5 xGA",
+          "2.50",
+          "2.63",
+          "2.74",
+          "2.51",
+          "2.42"
+        ],
+        [
+          "CAR 5v5 shots for",
+          "32.48",
+          "32.66",
+          "32.91",
+          "32.42",
+          "31.65"
+        ],
+        [
+          "DET 5v5 shots against",
+          "23.70",
+          "23.44",
+          "23.50",
+          "23.38",
+          "24.76"
+        ],
+        [
+          "CAR PP xGF",
+          "9.26",
+          "9.25",
+          "9.27",
+          "9.24",
+          "7.18"
+        ],
+        [
+          "DET PK xGA",
+          "8.18",
+          "7.45",
+          "6.80",
+          "7.80",
+          "8.85"
+        ]
+      ],
+      "origin": "Single",
+      "player": "Jackson Blake",
+      "player_id": 8482809,
+      "price": -160,
+      "price_text": "BetMGM -160 requires 61.5% to break even. The 61.5% threshold is 8.6 percentage points below the cost of Aho to record a point. Both saw the same team offense, and Blake has cleared this line in 82.1% of his season appearances.",
+      "sections": [
+        [
+          "Why the point beats the goal",
+          "Blake averaged 0.178 individual expected goals in his last five, down from 0.360 in the previous five. His primary assists rose from 0.40 to 0.60 per game. He even picked up three points across two games with no shots on goal in that stretch. Taking the point keeps those passing games in play."
+        ],
+        [
+          "What Detroit takes away",
+          "Carolina generated 3.25 expected goals and 32.42 shots per 60 at five-on-five over ten. Detroit allowed just 2.51 and 23.38. Blake still averaged 0.694 on-ice xG a game at that strength. On projected PP1, his power-play minutes rose from 2:58 to 3:55 per game. Carolina generated 9.24 xG per 60 at five-on-four against a kill allowing 7.80. Only three of his last 12 points required that route."
+        ],
+        [
+          "Power plays and penalty kills",
+          "CAR scored on 7 of 30 power plays in its last 10 games. DET conceded 5 goals in 30 chances, a 83.3% kill. It gave up at least one in 3 of those 10 games."
+        ]
+      ],
+      "sources": [
+        [
+          "NHL log",
+          "https://api-web.nhle.com/v1/player/8482809/game-log/20262027/2"
+        ],
+        [
+          "MoneyPuck",
+          "https://moneypuck.com/data.htm"
+        ],
+        [
+          "Price",
+          "https://betsharp.com/nhl/props?m=hockey_points"
+        ],
+        [
+          "Lines",
+          "https://www.rotowire.com/hockey/nhl-lineups.php"
+        ],
+        [
+          "Goalies",
+          "https://www.dailyfaceoff.com/starting-goalies/2026-12-31"
+        ],
+        [
+          "NHL schedule",
+          "https://api-web.nhle.com/v1/schedule/2026-12-31"
+        ]
+      ],
+      "tag": "Carolina can get him there two ways",
+      "test": "The season check uses all 39 appearances through 2026-12-29 against the same line. The last 10 and the prior 10 are disjoint. These rates describe past games. No historical odds or projected win rate were used.",
+      "trend": [
+        [
+          "Hits",
+          "9/10",
+          "8/10"
+        ],
+        [
+          "5v5 minutes/game",
+          "13.45",
+          "13.58"
+        ],
+        [
+          "5v5 shots/game",
+          "2.00",
+          "1.60"
+        ],
+        [
+          "5v5 individual xG/game",
+          "0.34",
+          "0.19"
+        ],
+        [
+          "5v5 on-ice xGF/game",
+          "1.12",
+          "0.69"
+        ],
+        [
+          "5v4 minutes/game",
+          "4.01",
+          "3.27"
+        ],
+        [
+          "5v4 on-ice xGF/game",
+          "0.64",
+          "0.50"
+        ],
+        [
+          "All attempts/game",
+          "5.00",
+          "4.00"
+        ],
+        [
+          "All primary assists",
+          "2.00",
+          "5.00"
+        ]
+      ]
+    },
+    {
+      "book": "BetMGM",
+      "forms": [
+        [
+          "L5",
+          "5/5",
+          "100.0%",
+          "1.40"
+        ],
+        [
+          "L10",
+          "9/10",
+          "90.0%",
+          "1.40"
+        ],
+        [
+          "L20",
+          "13/20",
+          "65.0%",
+          "1.05"
+        ],
+        [
+          "Season",
+          "26/41",
+          "63.4%",
+          "0.98"
+        ]
+      ],
+      "game": "MTL@TBL",
+      "game_id": 2026020644,
+      "id": "2026-12-31-02",
+      "intro": "Lane Hutson has a point in 5 of 5, 9 of 10 and 13 of 20 games, with 26 hits in 41 this season. Montreal converted just one of ten power plays over the last five. Hutson still had seven points, six outside the power play.",
+      "line": 0.5,
+      "log": [
+        [
+          "2026-12-29",
+          "CBJ",
+          1,
+          "28:28"
+        ],
+        [
+          "2026-12-27",
+          "DAL",
+          1,
+          "28:03"
+        ],
+        [
+          "2026-12-26",
+          "TOR",
+          2,
+          "26:35"
+        ],
+        [
+          "2026-12-22",
+          "CBJ",
+          2,
+          "27:42"
+        ],
+        [
+          "2026-12-19",
+          "MIN",
+          1,
+          "24:34"
+        ],
+        [
+          "2026-12-18",
+          "BUF",
+          1,
+          "24:15"
+        ],
+        [
+          "2026-12-14",
+          "EDM",
+          0,
+          "23:41"
+        ],
+        [
+          "2026-12-12",
+          "CBJ",
+          3,
+          "20:44"
+        ],
+        [
+          "2026-12-10",
+          "ANA",
+          2,
+          "27:03"
+        ],
+        [
+          "2026-12-08",
+          "VGK",
+          1,
+          "25:59"
+        ],
+        [
+          "2026-12-06",
+          "OTT",
+          0,
+          "27:30"
+        ],
+        [
+          "2026-12-05",
+          "FLA",
+          1,
+          "23:37"
+        ],
+        [
+          "2026-12-02",
+          "TBL",
+          1,
+          "26:12"
+        ],
+        [
+          "2026-11-30",
+          "UTA",
+          0,
+          "28:15"
+        ],
+        [
+          "2026-11-28",
+          "VGK",
+          0,
+          "22:34"
+        ],
+        [
+          "2026-11-25",
+          "COL",
+          0,
+          "21:55"
+        ],
+        [
+          "2026-11-23",
+          "LAK",
+          0,
+          "29:31"
+        ],
+        [
+          "2026-11-21",
+          "PHI",
+          0,
+          "29:07"
+        ],
+        [
+          "2026-11-19",
+          "CAR",
+          2,
+          "27:39"
+        ],
+        [
+          "2026-11-18",
+          "NJD",
+          3,
+          "26:44"
+        ]
+      ],
+      "market": "Points",
+      "marketnote": "His recent workload is demanding. If it falls back, a Montreal offense averaging only 23.04 five-on-five shots per 60 over ten leaves little margin. Projected starter Andrei Vasilevskiy has saved 5.1 goals above expected despite an .897 save percentage.",
+      "matchup": [
+        [
+          "MTL 5v5 xGF",
+          "2.62",
+          "2.60",
+          "2.81",
+          "2.39",
+          "2.27"
+        ],
+        [
+          "TBL 5v5 xGA",
+          "2.38",
+          "2.48",
+          "2.21",
+          "2.76",
+          "2.76"
+        ],
+        [
+          "MTL 5v5 shots for",
+          "25.74",
+          "25.50",
+          "28.01",
+          "23.04",
+          "23.18"
+        ],
+        [
+          "TBL 5v5 shots against",
+          "24.14",
+          "24.90",
+          "22.34",
+          "27.55",
+          "30.19"
+        ],
+        [
+          "MTL PP xGF",
+          "7.33",
+          "7.74",
+          "7.75",
+          "7.73",
+          "5.63"
+        ],
+        [
+          "TBL PK xGA",
+          "6.90",
+          "6.26",
+          "5.96",
+          "6.45",
+          "8.16"
+        ]
+      ],
+      "origin": "Single",
+      "player": "Lane Hutson",
+      "player_id": 8483457,
+      "price": -140,
+      "price_text": "BetMGM -140 requires 58.3% to break even. At 58.3% break-even, the season rate of 63.4% matters more than a perfect week. The extra cost over his -105 assist buys coverage for a goal without an assist.",
+      "sections": [
+        [
+          "Where the offense moved",
+          "Hutson went from 19:45 to 23:44 per game at five-on-five between the prior five and latest five. Montreal generated 1.031 expected goals per game with him out there, up from 0.742. His attempts rose from 4.2 to 6.6 and his individual xG from 0.113 to 0.201. He can get a point from the first pass or his own shot."
+        ],
+        [
+          "Tampa Bay gives up chances",
+          "Over ten games Montreal generated only 2.39 five-on-five xG per 60, while Tampa allowed 2.76. The opening is shot volume. Tampa went from conceding 25.07 to 30.19 shots per 60 over the two five-game windows. Hutson projects on PP1, but his five-on-four on-ice xG fell from 0.547 to 0.238 per game even as Tampa conceded six goals on its last 23 kills."
+        ],
+        [
+          "Power plays and penalty kills",
+          "MTL scored on 8 of 29 power plays in its last 10 games. TBL conceded 8 goals in 38 chances, a 78.9% kill. It gave up at least one in 5 of those 10 games."
+        ]
+      ],
+      "sources": [
+        [
+          "NHL log",
+          "https://api-web.nhle.com/v1/player/8483457/game-log/20262027/2"
+        ],
+        [
+          "MoneyPuck",
+          "https://moneypuck.com/data.htm"
+        ],
+        [
+          "Price",
+          "https://betsharp.com/nhl/props?m=hockey_points"
+        ],
+        [
+          "Lines",
+          "https://www.rotowire.com/hockey/nhl-lineups.php"
+        ],
+        [
+          "Goalies",
+          "https://www.dailyfaceoff.com/starting-goalies/2026-12-31"
+        ],
+        [
+          "NHL schedule",
+          "https://api-web.nhle.com/v1/schedule/2026-12-31"
+        ]
+      ],
+      "tag": "The case is in his five-on-five minutes",
+      "test": "The season check uses all 41 appearances through 2026-12-29 against the same line. The last 10 and the prior 10 are disjoint. These rates describe past games. No historical odds or projected win rate were used.",
+      "trend": [
+        [
+          "Hits",
+          "4/10",
+          "9/10"
+        ],
+        [
+          "5v5 minutes/game",
+          "22.09",
+          "21.75"
+        ],
+        [
+          "5v5 shots/game",
+          "1.80",
+          "1.50"
+        ],
+        [
+          "5v5 individual xG/game",
+          "0.12",
+          "0.07"
+        ],
+        [
+          "5v5 on-ice xGF/game",
+          "1.21",
+          "0.89"
+        ],
+        [
+          "5v4 minutes/game",
+          "2.81",
+          "2.96"
+        ],
+        [
+          "5v4 on-ice xGF/game",
+          "0.38",
+          "0.39"
+        ],
+        [
+          "All attempts/game",
+          "6.00",
+          "5.40"
+        ],
+        [
+          "All primary assists",
+          "4.00",
+          "7.00"
+        ]
+      ]
+    },
+    {
+      "book": "BetMGM",
+      "forms": [
+        [
+          "L5",
+          "5/5",
+          "100.0%",
+          "1.60"
+        ],
+        [
+          "L10",
+          "6/10",
+          "60.0%",
+          "1.00"
+        ],
+        [
+          "L20",
+          "12/20",
+          "60.0%",
+          "0.90"
+        ],
+        [
+          "Season",
+          "15/36",
+          "41.7%",
+          "0.58"
+        ]
+      ],
+      "game": "NYR@DAL",
+      "game_id": 2026020649,
+      "id": "2026-12-31-03",
+      "intro": "Johnston has scored in 5 of 5, 6 of 10 and 12 of 20. His season mark is 15 of 36. The reason to consider +120 is the change in his chances. His individual expected goals per game rose from 0.362 to 0.926 across the two most recent five-game windows.",
+      "line": 0.5,
+      "log": [
+        [
+          "2026-12-29",
+          "OTT",
+          2,
+          "23:20"
+        ],
+        [
+          "2026-12-27",
+          "MTL",
+          2,
+          "21:38"
+        ],
+        [
+          "2026-12-22",
+          "CGY",
+          1,
+          "20:42"
+        ],
+        [
+          "2026-12-20",
+          "WPG",
+          1,
+          "20:26"
+        ],
+        [
+          "2026-12-19",
+          "WPG",
+          2,
+          "21:38"
+        ],
+        [
+          "2026-12-17",
+          "EDM",
+          0,
+          "17:40"
+        ],
+        [
+          "2026-12-15",
+          "WSH",
+          0,
+          "17:51"
+        ],
+        [
+          "2026-12-12",
+          "STL",
+          2,
+          "18:58"
+        ],
+        [
+          "2026-12-09",
+          "TOR",
+          0,
+          "17:09"
+        ],
+        [
+          "2026-12-05",
+          "VAN",
+          0,
+          "17:21"
+        ],
+        [
+          "2026-12-03",
+          "SEA",
+          0,
+          "22:02"
+        ],
+        [
+          "2026-12-01",
+          "SEA",
+          3,
+          "19:05"
+        ],
+        [
+          "2026-11-28",
+          "UTA",
+          0,
+          "17:59"
+        ],
+        [
+          "2026-11-27",
+          "STL",
+          0,
+          "19:06"
+        ],
+        [
+          "2026-11-25",
+          "NSH",
+          1,
+          "20:53"
+        ],
+        [
+          "2026-11-22",
+          "PIT",
+          0,
+          "18:59"
+        ],
+        [
+          "2026-11-19",
+          "VGK",
+          1,
+          "19:25"
+        ],
+        [
+          "2026-11-17",
+          "VGK",
+          1,
+          "20:40"
+        ],
+        [
+          "2026-11-15",
+          "FLA",
+          1,
+          "21:04"
+        ],
+        [
+          "2026-11-14",
+          "BUF",
+          1,
+          "17:05"
+        ]
+      ],
+      "market": "Goal",
+      "marketnote": "New York allowed just one power-play goal on 14 opportunities in five games. A quieter power play or fewer minutes would leave this pick depending on five-on-five finishing.",
+      "matchup": [
+        [
+          "DAL 5v5 xGF",
+          "2.48",
+          "2.62",
+          "2.32",
+          "2.92",
+          "3.31"
+        ],
+        [
+          "NYR 5v5 xGA",
+          "2.45",
+          "2.49",
+          "2.54",
+          "2.43",
+          "2.08"
+        ],
+        [
+          "DAL 5v5 shots for",
+          "24.57",
+          "25.29",
+          "23.50",
+          "27.07",
+          "27.11"
+        ],
+        [
+          "NYR 5v5 shots against",
+          "26.50",
+          "27.05",
+          "28.57",
+          "25.45",
+          "24.24"
+        ],
+        [
+          "DAL PP xGF",
+          "10.55",
+          "10.13",
+          "8.99",
+          "11.37",
+          "13.29"
+        ],
+        [
+          "NYR PK xGA",
+          "7.52",
+          "8.64",
+          "7.67",
+          "9.49",
+          "6.63"
+        ]
+      ],
+      "origin": "Single",
+      "player": "Wyatt Johnston",
+      "player_id": 8482740,
+      "price": 120,
+      "price_text": "BetMGM +120 requires 45.5% to break even. The 45.5% break-even rate is above his 41.7% season rate. This is the one single that needs his increased workload to persist. The morning FanDuel price of +100 would require 50%.",
+      "sections": [
+        [
+          "How much of the streak is repeatable",
+          "Johnston scored eight goals on 22 shots in five games. That finishing rate is a poor forecast. The stronger evidence is 8.6 attempts per game, up from 6.6, along with 21:33 of ice time, up from 17:48. His five-on-five shots held at 2.8 per game. The extra opportunity comes in part from projected PP1, where his five-on-four time rose from 2:30 to 3:39."
+        ],
+        [
+          "Dallas against the Rangers",
+          "Dallas generated 2.92 five-on-five xG per 60 over ten against a defense allowing 2.43. At five-on-four Dallas generated 11.37 xG per 60 against a kill allowing 9.49. Johnston was involved in all three Dallas power-play goals over the last five. His on-ice xG at five-on-four rose from 0.312 to 0.991 per game. Projected Rangers starter Joonas Korpisalo has an .893 save percentage in 13 appearances."
+        ],
+        [
+          "Power plays and penalty kills",
+          "DAL scored on 7 of 27 power plays in its last 10 games. NYR conceded 6 goals in 35 chances, a 82.9% kill. It gave up at least one in 5 of those 10 games."
+        ]
+      ],
+      "sources": [
+        [
+          "NHL log",
+          "https://api-web.nhle.com/v1/player/8482740/game-log/20262027/2"
+        ],
+        [
+          "MoneyPuck",
+          "https://moneypuck.com/data.htm"
+        ],
+        [
+          "Price",
+          "https://betsharp.com/nhl/player/wyatt-johnston"
+        ],
+        [
+          "Lines",
+          "https://www.rotowire.com/hockey/nhl-lineups.php"
+        ],
+        [
+          "Goalies",
+          "https://www.dailyfaceoff.com/starting-goalies/2026-12-31"
+        ],
+        [
+          "NHL schedule",
+          "https://api-web.nhle.com/v1/schedule/2026-12-31"
+        ]
+      ],
+      "tag": "The change in chance quality matters more than the streak",
+      "test": "The season check uses all 36 appearances through 2026-12-29 against the same line. The last 10 and the prior 10 are disjoint. These rates describe past games. No historical odds or projected win rate were used.",
+      "trend": [
+        [
+          "Hits",
+          "6/10",
+          "6/10"
+        ],
+        [
+          "5v5 minutes/game",
+          "14.75",
+          "15.33"
+        ],
+        [
+          "5v5 shots/game",
+          "1.30",
+          "2.80"
+        ],
+        [
+          "5v5 individual xG/game",
+          "0.20",
+          "0.31"
+        ],
+        [
+          "5v5 on-ice xGF/game",
+          "0.67",
+          "0.89"
+        ],
+        [
+          "5v4 minutes/game",
+          "3.57",
+          "3.08"
+        ],
+        [
+          "5v4 on-ice xGF/game",
+          "0.60",
+          "0.65"
+        ],
+        [
+          "All attempts/game",
+          "5.00",
+          "7.60"
+        ],
+        [
+          "All primary assists",
+          "2.00",
+          "4.00"
+        ]
+      ]
+    },
+    {
+      "book": "BetRivers",
+      "forms": [
+        [
+          "L5",
+          "3/5",
+          "60.0%",
+          "0.60"
+        ],
+        [
+          "L10",
+          "4/10",
+          "40.0%",
+          "0.50"
+        ],
+        [
+          "L20",
+          "10/20",
+          "50.0%",
+          "0.60"
+        ],
+        [
+          "Season",
+          "14/37",
+          "37.8%",
+          "0.43"
+        ]
+      ],
+      "game": "WSH@CBJ",
+      "game_id": 2026020645,
+      "id": "2026-12-31-04",
+      "intro": "Cole Hutson recorded a power-play point in 3 of 5, 4 of 10 and 10 of 20 games, with 14 hits in 37 this season. He had a hand in five of Washington’s seven power-play goals over ten. Columbus allowed at least one in six of ten games.",
+      "line": 0.5,
+      "log": [
+        [
+          "2026-12-30",
+          "NYI",
+          1,
+          "20:54"
+        ],
+        [
+          "2026-12-28",
+          "EDM",
+          0,
+          "18:24"
+        ],
+        [
+          "2026-12-26",
+          "CBJ",
+          1,
+          "17:09"
+        ],
+        [
+          "2026-12-21",
+          "TOR",
+          0,
+          "20:42"
+        ],
+        [
+          "2026-12-19",
+          "STL",
+          1,
+          "20:43"
+        ],
+        [
+          "2026-12-17",
+          "DET",
+          0,
+          "23:40"
+        ],
+        [
+          "2026-12-15",
+          "DAL",
+          0,
+          "18:31"
+        ],
+        [
+          "2026-12-12",
+          "COL",
+          0,
+          "20:20"
+        ],
+        [
+          "2026-12-10",
+          "SEA",
+          0,
+          "22:06"
+        ],
+        [
+          "2026-12-07",
+          "VAN",
+          2,
+          "16:46"
+        ],
+        [
+          "2026-12-05",
+          "CGY",
+          2,
+          "18:20"
+        ],
+        [
+          "2026-12-03",
+          "EDM",
+          1,
+          "24:03"
+        ],
+        [
+          "2026-12-01",
+          "VAN",
+          0,
+          "19:21"
+        ],
+        [
+          "2026-11-28",
+          "STL",
+          1,
+          "21:44"
+        ],
+        [
+          "2026-11-27",
+          "FLA",
+          1,
+          "16:45"
+        ],
+        [
+          "2026-11-25",
+          "PHI",
+          1,
+          "19:27"
+        ],
+        [
+          "2026-11-21",
+          "BOS",
+          0,
+          "21:43"
+        ],
+        [
+          "2026-11-19",
+          "BUF",
+          0,
+          "18:49"
+        ],
+        [
+          "2026-11-17",
+          "TBL",
+          0,
+          "21:28"
+        ],
+        [
+          "2026-11-14",
+          "NJD",
+          1,
+          "21:29"
+        ]
+      ],
+      "market": "PPP",
+      "marketnote": "The limiting factor is opportunities. Columbus went shorthanded only 1.9 times per game over ten. Washington played yesterday, and a short or penalty-free game could erase this opportunity entirely.",
+      "matchup": [
+        [
+          "WSH 5v5 xGF",
+          "3.10",
+          "3.19",
+          "3.20",
+          "3.18",
+          "3.50"
+        ],
+        [
+          "CBJ 5v5 xGA",
+          "2.72",
+          "2.71",
+          "2.79",
+          "2.64",
+          "2.56"
+        ],
+        [
+          "WSH 5v5 shots for",
+          "28.64",
+          "30.43",
+          "31.16",
+          "29.73",
+          "32.64"
+        ],
+        [
+          "CBJ 5v5 shots against",
+          "26.59",
+          "26.43",
+          "26.28",
+          "26.58",
+          "24.66"
+        ],
+        [
+          "WSH PP xGF",
+          "7.05",
+          "7.98",
+          "9.29",
+          "6.70",
+          "8.18"
+        ],
+        [
+          "CBJ PK xGA",
+          "6.74",
+          "6.20",
+          "7.33",
+          "4.48",
+          "5.24"
+        ]
+      ],
+      "origin": "Longshot",
+      "player": "Cole Hutson",
+      "player_id": 8484873,
+      "price": 265,
+      "price_text": "BetRivers +265 requires 27.4% to break even. At +265 he needs a power-play point in 27.4% of games to break even. His 37.8% season hit rate covers a longer stretch than the recent three assists. Only one game had verified PPP quotes this morning.",
+      "sections": [
+        [
+          "What changed on PP1",
+          "Hutson projects on the third defense pair and first power-play unit. He averaged 3:02 on the power play and 2:52 specifically at five-on-four over ten. His five-on-four on-ice xG per game climbed from 0.222 to 0.434 despite nearly flat minutes. His individual xG at that strength fell to 0.039, but he assisted on three of four Washington power-play goals in the latest five."
+        ],
+        [
+          "What the Columbus kill actually allowed",
+          "Washington scored on 7 of 26 chances over ten. Columbus conceded 6 on 19, including 4 on its most recent 9. Projected starter Jet Greaves has an .887 save percentage and -3.5 goals saved above expected. The scoring results look inviting, but Washington generated 6.70 five-on-four xG per 60 and Columbus allowed just 4.48 at four-on-five. A repeat of those conversion rates is far from assured."
+        ],
+        [
+          "Why this gets the longshot slot",
+          "His three-shot line ranks third overall. Washington generated 3.18 expected goals per 60 at five-on-five against 2.64 allowed by Columbus. That helps explain the shots case, but those minutes cannot cash this ticket. I kept one Cole Hutson selection and chose the bigger price for the longshot."
+        ],
+        [
+          "Power plays and penalty kills",
+          "WSH scored on 7 of 26 power plays in its last 10 games. CBJ conceded 6 goals in 19 chances, a 68.4% kill. It gave up at least one in 6 of those 10 games."
+        ]
+      ],
+      "sources": [
+        [
+          "NHL log",
+          "https://api-web.nhle.com/v1/player/8484873/game-log/20262027/2"
+        ],
+        [
+          "MoneyPuck",
+          "https://moneypuck.com/data.htm"
+        ],
+        [
+          "Price",
+          "https://betsharp.com/nhl/props?m=pp_points"
+        ],
+        [
+          "Lines",
+          "https://www.rotowire.com/hockey/nhl-lineups.php"
+        ],
+        [
+          "Goalies",
+          "https://www.dailyfaceoff.com/starting-goalies/2026-12-31"
+        ],
+        [
+          "NHL schedule",
+          "https://api-web.nhle.com/v1/schedule/2026-12-31"
+        ]
+      ],
+      "tag": "Cole Hutson has been involved when Washington converts",
+      "test": "The season check uses all 37 appearances through 2026-12-30 against the same line. The last 10 and the prior 10 are disjoint. These rates describe past games. No historical odds or projected win rate were used.",
+      "trend": [
+        [
+          "Hits",
+          "6/10",
+          "4/10"
+        ],
+        [
+          "5v5 minutes/game",
+          "16.33",
+          "16.37"
+        ],
+        [
+          "5v5 shots/game",
+          "2.20",
+          "2.00"
+        ],
+        [
+          "5v5 individual xG/game",
+          "0.18",
+          "0.25"
+        ],
+        [
+          "5v5 on-ice xGF/game",
+          "1.03",
+          "1.14"
+        ],
+        [
+          "5v4 minutes/game",
+          "2.92",
+          "2.88"
+        ],
+        [
+          "5v4 on-ice xGF/game",
+          "0.51",
+          "0.33"
+        ],
+        [
+          "All attempts/game",
+          "5.90",
+          "5.70"
+        ],
+        [
+          "All primary assists",
+          "6.00",
+          "3.00"
+        ]
+      ]
+    }
+  ],
+  "written_utc": "2026-12-31T14:22:14Z"
+}
