@@ -175,6 +175,8 @@ def _card(t, story=None):
             parts = ([_leg(leg)] if len(t["legs"]) > 1 else []) + [leg["game"], _time(leg["start_utc"])]
             if actual is not None:
                 parts.append(f'Final {actual} {_MARKET[leg["market"]]}')
+            elif result.get("status") == "VOID":
+                parts.append(result["reason"])
             st.caption(" · ".join(parts))
         if story:
             _evidence(story)
@@ -409,6 +411,8 @@ def _reports(record):
         kind = ticket["kind"]
         with st.container(border=True):
             st.markdown(f'**{kind} · {ticket["title"]}** &nbsp; · &nbsp; {outcomes[kind]}')
+            if outcomes[kind] in ("Hit", "Miss") and any(refs[k]["status"] == "VOID" for k in ticket["refs"]):
+                st.caption("Official scratch removed · Graded on two remaining legs · No units or ROI")
             for key in ticket["refs"]:
                 t, ref = by_id[key], refs[key]
                 leg = t["legs"][0]

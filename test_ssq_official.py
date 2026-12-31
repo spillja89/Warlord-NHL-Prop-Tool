@@ -55,7 +55,7 @@ class Official(unittest.TestCase):
         self.assertEqual([r.get("Actual_PPP") for r in results], [1, 1, 0, None])
         self.assertEqual([r["Actual_Points"] for r in results[:3]], [1, 1, 0])
         self.assertEqual([r["Actual_SOG"] for r in results[:3]], [2, 1, 1])
-        self.assertEqual(self.read.call_count, 2)
+        self.assertEqual(self.read.call_count, 3)
 
     def test_zero_and_unverifiable_ice_time_stay_pending(self):
         ticket = dict(id="one", date=DAY, category="Single", book="Test", odds=150,

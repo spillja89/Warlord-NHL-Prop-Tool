@@ -1476,10 +1476,14 @@
           {
             "Date": "2026-12-22",
             "Game_ID": 2026020599,
-            "Grade_Status": "NO_PLAYER",
+            "Grade_Status": "VOID",
             "Player_ID": 8486103,
             "Resolved_Game_ID": 2026020599,
-            "StartTimeUTC": "2026-12-23T02:40:00+00:00"
+            "Resolved_Player_ID": 8486103,
+            "Scratch_Source": "https://api-web.nhle.com/v1/gamecenter/2026020599/right-rail",
+            "Scratch_Team": "SJS",
+            "StartTimeUTC": "2026-12-23T02:40:00+00:00",
+            "Void_Reason": "Official NHL scratch"
           },
           {
             "Actual_Assists": 1,
@@ -1803,14 +1807,14 @@
       },
       "outcomes": {
         "Parlay": "Miss",
-        "SGP": "Pending",
-        "SGP+": "Pending"
+        "SGP": "Hit",
+        "SGP+": "Miss"
       },
       "props": {
         "boldy": "LOSS",
         "hughes": "LOSS",
-        "ivarG": "PENDING",
-        "ivarP": "PENDING",
+        "ivarG": "VOID",
+        "ivarP": "VOID",
         "mack": "WIN",
         "mack2": "WIN",
         "robA": "LOSS",
@@ -4552,10 +4556,14 @@
           {
             "Date": "2026-12-22",
             "Game_ID": 2026020599,
-            "Grade_Status": "NO_PLAYER",
+            "Grade_Status": "VOID",
             "Player_ID": 8486103,
             "Resolved_Game_ID": 2026020599,
-            "StartTimeUTC": "2026-12-23T02:40:00+00:00"
+            "Resolved_Player_ID": 8486103,
+            "Scratch_Source": "https://api-web.nhle.com/v1/gamecenter/2026020599/right-rail",
+            "Scratch_Team": "SJS",
+            "StartTimeUTC": "2026-12-23T02:40:00+00:00",
+            "Void_Reason": "Official NHL scratch"
           }
         ]
       },
@@ -5440,10 +5448,10 @@
       "hit_pct": 25.0,
       "invalid": 0,
       "losses": 6,
-      "pending": 1,
+      "pending": 0,
       "roi_pct": -19.375000000000004,
       "units": -1.5500000000000003,
-      "void": 0,
+      "void": 1,
       "wins": 2
     },
     {
@@ -5466,10 +5474,10 @@
       "hit_pct": 51.515151515151516,
       "invalid": 0,
       "losses": 16,
-      "pending": 1,
+      "pending": 0,
       "roi_pct": 4.960869707016627,
       "units": 1.637087003315487,
-      "void": 0,
+      "void": 1,
       "wins": 17
     }
   ]

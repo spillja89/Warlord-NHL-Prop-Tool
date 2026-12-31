@@ -85,6 +85,7 @@ def _grade_leg(ticket, leg, index):
     game, player = _integer(leg["game_id"]), _integer(leg["player_id"])
     records = index.get((ticket["date"], game, player), ())
     settled = set()
+    scratch = False
     for row in records:
         try:
             status = row["Grade_Status"]
@@ -95,6 +96,10 @@ def _grade_leg(ticket, leg, index):
             if _utc(row["StartTimeUTC"]) <= _utc(ticket["locked_utc"]):
                 return _leg("INVALID", reason="Lock not before official start")
             if status == "VOID":
+                if row.get("Void_Reason") == "Official NHL scratch":
+                    if row.get("Resolved_Player_ID") != player or row.get("Scratch_Team") != leg["team"]:
+                        return _leg("PENDING", reason="Scratch identity mismatch")
+                    scratch = True
                 settled.add(None)
                 continue
             if _integer(row["Resolved_Player_ID"]) != player:
@@ -111,7 +116,7 @@ def _grade_leg(ticket, leg, index):
         return _leg("PENDING", reason="Conflicting final data")
     actual = settled.pop()
     if actual is None:
-        return _leg("VOID", reason="Explicit void")
+        return _leg("VOID", reason="Official NHL scratch" if scratch else "Explicit void")
     return _leg("WIN" if actual > _line(leg["line"]) else "LOSS", actual)
 
 

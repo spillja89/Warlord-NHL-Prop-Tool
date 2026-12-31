@@ -63,8 +63,16 @@ def evaluate(doc, entry=None):
     graded, _ = replay(state, {day: doc})
     refs = {t["id"]: {k: t[k] for k in ("status", "be_pct", "leg_results")} for t in graded}
     outcomes = {}
+    tickets = {t["id"]: t for t in doc["tickets"]}
     for s in doc["combos"]:
         states = {refs[k]["status"] for k in s["refs"]}
+        # BetMGM NHL SGPs are repriced on surviving legs. These reports
+        # only track outcomes, never a reconstructed price or profit.
+        voids = [k for k in s["refs"] if refs[k]["status"] == "VOID"]
+        if (s["kind"] in ("SGP", "SGP+") and len(voids) == 1
+                and all(tickets[k]["book"] == "BetMGM" for k in s["refs"])
+                and refs[voids[0]]["leg_results"][0]["reason"] == "Official NHL scratch"):
+            states.discard("VOID")
         outcomes[s["kind"]] = ("Review" if "INVALID" in states or "VOID" in states else
                                "Pending" if "PENDING" in states else
                                "Hit" if states == {"WIN"} else "Miss")

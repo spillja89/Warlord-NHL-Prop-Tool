@@ -90,6 +90,25 @@ def _scoring(box, landing, teams):
     return goals, assists, ppg, ppa
 
 
+def _scratches(day, game, teams, start, read):
+    """Only the final game's own, unambiguous team scratch list is proof."""
+    try:
+        rail = read(game, "right-rail")
+        match, = [g for g in rail["seasonSeries"] if _id(g["id"]) == game]
+        if match["gameState"] not in _FINAL or _identity(match, day, game) != (teams, start):
+            return {}
+        found = {}
+        for side, team in zip(_SIDES, teams):
+            for item in rail["gameInfo"][side]["scratches"]:
+                pid = _id(item["id"])
+                if pid in found:
+                    return {}
+                found[pid] = team
+        return found
+    except (RuntimeError, OSError, KeyError, TypeError, AttributeError, ValueError, InvalidOperation):
+        return {}
+
+
 def _rows(day, game, legs, read):
     box = read(game, "boxscore")
     teams, start = _identity(box, day, game)
@@ -118,12 +137,17 @@ def _rows(day, game, legs, read):
                 _require(_count(skater["powerPlayGoals"]) == ppg[team, pid],
                          f"Power-play scoring disagreement for NHL player {pid}")
                 players[pid] = team, skater
+    scratches = _scratches(day, game, teams, start, read) if requested.keys() - players.keys() else {}
     rows = []
     for pid, team in requested.items():
         row = dict(Date=day, Game_ID=game, Player_ID=pid, Resolved_Game_ID=game,
                    StartTimeUTC=start.isoformat(), Grade_Status="NO_PLAYER")
         rows.append(row)
         if pid not in players:
+            if scratches.get(pid) == team:
+                row.update(Grade_Status="VOID", Resolved_Player_ID=pid,
+                           Void_Reason="Official NHL scratch", Scratch_Team=team,
+                           Scratch_Source=f"https://api-web.nhle.com/v1/gamecenter/{game}/right-rail")
             continue
         actual_team, skater = players[pid]
         _require(actual_team == team, f"Team mismatch for NHL player {pid}")
