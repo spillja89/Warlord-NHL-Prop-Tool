@@ -1,5 +1,5 @@
 {
-  "graded_on_ct": "2026-12-31",
+  "graded_on_ct": "2027-01-01",
   "reports": {
     "2026-12-19": {
       "games": {
@@ -3998,6 +3998,453 @@
         "mcdavid-goal": "LOSS"
       },
       "published_utc": "2026-12-30T08:28:10-06:00"
+    },
+    "2026-12-31": {
+      "games": {
+        "2026020643": [
+          {
+            "Actual_Assists": 0,
+            "Actual_Goal": 0,
+            "Actual_PPP": 0,
+            "Actual_Points": 0,
+            "Actual_SOG": 4,
+            "Date": "2026-12-31",
+            "Game_ID": 2026020643,
+            "Grade_Status": "FINAL",
+            "Player_ID": 8482809,
+            "Resolved_Game_ID": 2026020643,
+            "Resolved_Player_ID": 8482809,
+            "StartTimeUTC": "2026-12-31T19:00:00+00:00"
+          },
+          {
+            "Actual_Assists": 0,
+            "Actual_Goal": 1,
+            "Actual_PPP": 0,
+            "Actual_Points": 1,
+            "Actual_SOG": 3,
+            "Date": "2026-12-31",
+            "Game_ID": 2026020643,
+            "Grade_Status": "FINAL",
+            "Player_ID": 8478427,
+            "Resolved_Game_ID": 2026020643,
+            "Resolved_Player_ID": 8478427,
+            "StartTimeUTC": "2026-12-31T19:00:00+00:00"
+          },
+          {
+            "Actual_Assists": 0,
+            "Actual_Goal": 0,
+            "Actual_PPP": 0,
+            "Actual_Points": 0,
+            "Actual_SOG": 2,
+            "Date": "2026-12-31",
+            "Game_ID": 2026020643,
+            "Grade_Status": "FINAL",
+            "Player_ID": 8482093,
+            "Resolved_Game_ID": 2026020643,
+            "Resolved_Player_ID": 8482093,
+            "StartTimeUTC": "2026-12-31T19:00:00+00:00"
+          }
+        ],
+        "2026020644": [
+          {
+            "Actual_Assists": 1,
+            "Actual_Goal": 1,
+            "Actual_PPP": 1,
+            "Actual_Points": 2,
+            "Actual_SOG": 2,
+            "Date": "2026-12-31",
+            "Game_ID": 2026020644,
+            "Grade_Status": "FINAL",
+            "Player_ID": 8483457,
+            "Resolved_Game_ID": 2026020644,
+            "Resolved_Player_ID": 8483457,
+            "StartTimeUTC": "2026-12-31T19:00:00+00:00"
+          }
+        ],
+        "2026020645": [
+          {
+            "Actual_Assists": 0,
+            "Actual_Goal": 1,
+            "Actual_PPP": 0,
+            "Actual_Points": 1,
+            "Actual_SOG": 2,
+            "Date": "2026-12-31",
+            "Game_ID": 2026020645,
+            "Grade_Status": "FINAL",
+            "Player_ID": 8484873,
+            "Resolved_Game_ID": 2026020645,
+            "Resolved_Player_ID": 8484873,
+            "StartTimeUTC": "2026-12-31T19:00:00+00:00"
+          }
+        ],
+        "2026020647": [
+          {
+            "Actual_Assists": 1,
+            "Actual_Goal": 0,
+            "Actual_PPP": 1,
+            "Actual_Points": 1,
+            "Actual_SOG": 2,
+            "Date": "2026-12-31",
+            "Game_ID": 2026020647,
+            "Grade_Status": "FINAL",
+            "Player_ID": 8477492,
+            "Resolved_Game_ID": 2026020647,
+            "Resolved_Player_ID": 8477492,
+            "StartTimeUTC": "2026-12-31T23:00:00+00:00"
+          },
+          {
+            "Actual_Assists": 0,
+            "Actual_Goal": 0,
+            "Actual_PPP": 0,
+            "Actual_Points": 0,
+            "Actual_SOG": 5,
+            "Date": "2026-12-31",
+            "Game_ID": 2026020647,
+            "Grade_Status": "FINAL",
+            "Player_ID": 8480069,
+            "Resolved_Game_ID": 2026020647,
+            "Resolved_Player_ID": 8480069,
+            "StartTimeUTC": "2026-12-31T23:00:00+00:00"
+          }
+        ],
+        "2026020649": [
+          {
+            "Actual_Assists": 1,
+            "Actual_Goal": 2,
+            "Actual_PPP": 2,
+            "Actual_Points": 3,
+            "Actual_SOG": 3,
+            "Date": "2026-12-31",
+            "Game_ID": 2026020649,
+            "Grade_Status": "FINAL",
+            "Player_ID": 8482740,
+            "Resolved_Game_ID": 2026020649,
+            "Resolved_Player_ID": 8482740,
+            "StartTimeUTC": "2027-01-01T02:00:00+00:00"
+          }
+        ]
+      },
+      "lock": {
+        "combos": [
+          {
+            "kind": "Parlay",
+            "note": "BetMGM. Two skaters who can contribute via a pass plus one finisher. Johnston scoring is the most volatile leg. These overlap three singles. No combined quote.",
+            "refs": [
+              "blake",
+              "lane",
+              "wyatt"
+            ],
+            "title": "Three different games"
+          },
+          {
+            "kind": "SGP",
+            "note": "BetMGM. An Aho assist on a Blake or Jarvis goal can cover two legs. All three hit together in 5 of their last 10 shared games and 8 of 20, matched by NHL game ID. A strong Detroit start can sink all three. No combined quote.",
+            "refs": [
+              "blake",
+              "aho",
+              "jarvis"
+            ],
+            "title": "Carolina shares the scoring"
+          },
+          {
+            "kind": "SGP+",
+            "note": "FanDuel. MacKinnon 2+ and Makar 1+ points landed together in 6 of 10 and 9 of 20 shared appearances. Cole Hutson needs three shots in a different game. This option overlaps his official PPP exposure. No combined quote.",
+            "refs": [
+              "mack",
+              "makarfd",
+              "coleshots"
+            ],
+            "title": "Colorado scoring and Washington shot volume"
+          }
+        ],
+        "date": "2026-12-31",
+        "extra": [
+          "lane",
+          "jarvis",
+          "makarfd"
+        ],
+        "locked_utc": "2026-12-31T14:22:14Z",
+        "schema": 1,
+        "tickets": [
+          {
+            "book": "BetMGM",
+            "category": "Single",
+            "date": "2026-12-31",
+            "hits": [
+              4,
+              8,
+              17
+            ],
+            "id": "blake",
+            "legs": [
+              {
+                "game": "CAR@DET",
+                "game_id": 2026020643,
+                "line": 0.5,
+                "market": "Points",
+                "odds_utc": "2026-12-31T14:14:55+00:00",
+                "player": "Jackson Blake",
+                "player_id": 8482809,
+                "start_utc": "2026-12-31T19:00:00Z",
+                "team": "CAR"
+              }
+            ],
+            "locked_utc": "2026-12-31T14:22:14Z",
+            "odds": -160,
+            "rationale": "Blake recorded a point in 32 of 39 games, including 17 of 20, 8 of 10 and 4 of 5. Aho also cleared this line in 17 of 20. Blake costs -160 against -235 for Aho, and nine of his last 12 points came outside the power play.",
+            "source": "https://betsharp.com/nhl/props?m=hockey_points"
+          },
+          {
+            "book": "BetMGM",
+            "category": "Single",
+            "date": "2026-12-31",
+            "hits": [
+              5,
+              9,
+              13
+            ],
+            "id": "lane",
+            "legs": [
+              {
+                "game": "MTL@TBL",
+                "game_id": 2026020644,
+                "line": 0.5,
+                "market": "Points",
+                "odds_utc": "2026-12-31T14:14:55+00:00",
+                "player": "Lane Hutson",
+                "player_id": 8483457,
+                "start_utc": "2026-12-31T19:00:00Z",
+                "team": "MTL"
+              }
+            ],
+            "locked_utc": "2026-12-31T14:22:14Z",
+            "odds": -140,
+            "rationale": "Lane Hutson has a point in 5 of 5, 9 of 10 and 13 of 20 games, with 26 hits in 41 this season. Montreal converted just one of ten power plays over the last five. Hutson still had seven points, six outside the power play.",
+            "source": "https://betsharp.com/nhl/props?m=hockey_points"
+          },
+          {
+            "book": "BetMGM",
+            "category": "Single",
+            "date": "2026-12-31",
+            "hits": [
+              5,
+              6,
+              12
+            ],
+            "id": "wyatt",
+            "legs": [
+              {
+                "game": "NYR@DAL",
+                "game_id": 2026020649,
+                "line": 0.5,
+                "market": "Goal",
+                "odds_utc": "2026-12-31T14:15:16+00:00",
+                "player": "Wyatt Johnston",
+                "player_id": 8482740,
+                "start_utc": "2027-01-01T02:00:00Z",
+                "team": "DAL"
+              }
+            ],
+            "locked_utc": "2026-12-31T14:22:14Z",
+            "odds": 120,
+            "rationale": "Johnston has scored in 5 of 5, 6 of 10 and 12 of 20. His season mark is 15 of 36. The reason to consider +120 is the change in his chances. His individual expected goals per game rose from 0.362 to 0.926 across the two most recent five-game windows.",
+            "source": "https://betsharp.com/nhl/player/wyatt-johnston"
+          },
+          {
+            "book": "BetRivers",
+            "category": "Single",
+            "date": "2026-12-31",
+            "hits": [
+              3,
+              4,
+              10
+            ],
+            "id": "colepp",
+            "legs": [
+              {
+                "game": "WSH@CBJ",
+                "game_id": 2026020645,
+                "line": 0.5,
+                "market": "PPP",
+                "odds_utc": "2026-12-31T14:14:55+00:00",
+                "player": "Cole Hutson",
+                "player_id": 8484873,
+                "start_utc": "2026-12-31T19:00:00Z",
+                "team": "WSH"
+              }
+            ],
+            "locked_utc": "2026-12-31T14:22:14Z",
+            "odds": 265,
+            "rationale": "Cole Hutson recorded a power-play point in 3 of 5, 4 of 10 and 10 of 20 games, with 14 hits in 37 this season. He had a hand in five of Washington’s seven power-play goals over ten. Columbus allowed at least one in six of ten games.",
+            "source": "https://betsharp.com/nhl/props?m=pp_points"
+          },
+          {
+            "book": "FanDuel",
+            "category": "Single",
+            "date": "2026-12-31",
+            "hits": [
+              3,
+              6,
+              13
+            ],
+            "id": "coleshots",
+            "legs": [
+              {
+                "game": "WSH@CBJ",
+                "game_id": 2026020645,
+                "line": 2.5,
+                "market": "SOG",
+                "odds_utc": "2026-12-31T14:14:55+00:00",
+                "player": "Cole Hutson",
+                "player_id": 8484873,
+                "start_utc": "2026-12-31T19:00:00Z",
+                "team": "WSH"
+              }
+            ],
+            "locked_utc": "2026-12-31T14:22:14Z",
+            "odds": 175,
+            "rationale": "Cole Hutson had at least three shots in 13 of 20 games and averaged 5.7 attempts over ten. His attempts slipped from 6.4 to 5.0 per game in the latest five. The +175 quote needs 36.4%. This is an alternative to his power-play point.",
+            "source": "https://betsharp.com/nhl/props?m=shots"
+          },
+          {
+            "book": "BetMGM",
+            "category": "Single",
+            "date": "2026-12-31",
+            "hits": [
+              4,
+              7,
+              12
+            ],
+            "id": "aho",
+            "legs": [
+              {
+                "game": "CAR@DET",
+                "game_id": 2026020643,
+                "line": 0.5,
+                "market": "Assists",
+                "odds_utc": "2026-12-31T14:15:16+00:00",
+                "player": "Sebastian Aho",
+                "player_id": 8478427,
+                "start_utc": "2026-12-31T19:00:00Z",
+                "team": "CAR"
+              }
+            ],
+            "locked_utc": "2026-12-31T14:22:14Z",
+            "odds": -110,
+            "rationale": "Aho averaged 0.70 primary assists per game over ten and had an assist in seven. A projected PP1 role with Blake and Jarvis gives him two potential finishers, but Detroit has allowed a power-play goal in just three of ten.",
+            "source": "https://betsharp.com/nhl/player/sebastian-aho"
+          },
+          {
+            "book": "FanDuel",
+            "category": "Single",
+            "date": "2026-12-31",
+            "hits": [
+              3,
+              6,
+              11
+            ],
+            "id": "mack",
+            "legs": [
+              {
+                "game": "COL@UTA",
+                "game_id": 2026020647,
+                "line": 1.5,
+                "market": "Points",
+                "odds_utc": "2026-12-31T14:15:17+00:00",
+                "player": "Nathan MacKinnon",
+                "player_id": 8477492,
+                "start_utc": "2026-12-31T23:00:00Z",
+                "team": "COL"
+              }
+            ],
+            "locked_utc": "2026-12-31T14:22:14Z",
+            "odds": 148,
+            "rationale": "MacKinnon had two points in each of his three appearances since the long gap after Nov 12. His 11 of 20 includes games before that gap. He had a hand in seven of 11 Colorado power-play goals in his last ten appearances. Utah lists Karel Vejmelka as confirmed, but allowed only 2.37 five-on-five xG per 60 over ten.",
+            "source": "https://betsharp.com/nhl/player/nathan-mackinnon"
+          },
+          {
+            "book": "BetMGM",
+            "category": "Single",
+            "date": "2026-12-31",
+            "hits": [
+              5,
+              8,
+              13
+            ],
+            "id": "jarvis",
+            "legs": [
+              {
+                "game": "CAR@DET",
+                "game_id": 2026020643,
+                "line": 0.5,
+                "market": "Points",
+                "odds_utc": "2026-12-31T14:14:55+00:00",
+                "player": "Seth Jarvis",
+                "player_id": 8482093,
+                "start_utc": "2026-12-31T19:00:00Z",
+                "team": "CAR"
+              }
+            ],
+            "locked_utc": "2026-12-31T14:22:14Z",
+            "odds": -145,
+            "rationale": "Jarvis has five straight games with a point and projects on PP1. He averaged 0.65 on-ice five-on-five xG per game over ten. He shares much of the same team and goaltending risk as Blake and Aho.",
+            "source": "https://betsharp.com/nhl/props?m=hockey_points"
+          },
+          {
+            "book": "FanDuel",
+            "category": "Single",
+            "date": "2026-12-31",
+            "hits": [
+              5,
+              8,
+              14
+            ],
+            "id": "makarfd",
+            "legs": [
+              {
+                "game": "COL@UTA",
+                "game_id": 2026020647,
+                "line": 0.5,
+                "market": "Points",
+                "odds_utc": "2026-12-31T14:14:55+00:00",
+                "player": "Cale Makar",
+                "player_id": 8480069,
+                "start_utc": "2026-12-31T23:00:00Z",
+                "team": "COL"
+              }
+            ],
+            "locked_utc": "2026-12-31T14:22:14Z",
+            "odds": -184,
+            "rationale": "Makar scored a point in eight of ten, averaging 1.09 on-ice xG per game at five-on-five and 3:10 at five-on-four. FanDuel -184 is the same-book combo reference. The separate ranking uses BetRivers -177.",
+            "source": "https://betsharp.com/nhl/props?m=hockey_points"
+          }
+        ],
+        "top": [
+          "blake",
+          "mack",
+          "aho",
+          "wyatt",
+          "coleshots",
+          "colepp"
+        ]
+      },
+      "outcomes": {
+        "Parlay": "Miss",
+        "SGP": "Miss",
+        "SGP+": "Miss"
+      },
+      "props": {
+        "aho": "LOSS",
+        "blake": "LOSS",
+        "colepp": "LOSS",
+        "coleshots": "LOSS",
+        "jarvis": "LOSS",
+        "lane": "WIN",
+        "mack": "LOSS",
+        "makarfd": "LOSS",
+        "wyatt": "WIN"
+      },
+      "published_utc": "2026-12-31T08:23:42-06:00"
     }
   },
   "schema": 1,
@@ -5425,32 +5872,200 @@
         ]
       },
       "published_utc": "2026-12-30T08:28:10-06:00"
+    },
+    "2026-12-31": {
+      "games": {
+        "2026020643": [
+          {
+            "Actual_Assists": 0,
+            "Actual_Goal": 0,
+            "Actual_PPP": 0,
+            "Actual_Points": 0,
+            "Actual_SOG": 4,
+            "Date": "2026-12-31",
+            "Game_ID": 2026020643,
+            "Grade_Status": "FINAL",
+            "Player_ID": 8482809,
+            "Resolved_Game_ID": 2026020643,
+            "Resolved_Player_ID": 8482809,
+            "StartTimeUTC": "2026-12-31T19:00:00+00:00"
+          }
+        ],
+        "2026020644": [
+          {
+            "Actual_Assists": 1,
+            "Actual_Goal": 1,
+            "Actual_PPP": 1,
+            "Actual_Points": 2,
+            "Actual_SOG": 2,
+            "Date": "2026-12-31",
+            "Game_ID": 2026020644,
+            "Grade_Status": "FINAL",
+            "Player_ID": 8483457,
+            "Resolved_Game_ID": 2026020644,
+            "Resolved_Player_ID": 8483457,
+            "StartTimeUTC": "2026-12-31T19:00:00+00:00"
+          }
+        ],
+        "2026020645": [
+          {
+            "Actual_Assists": 0,
+            "Actual_Goal": 1,
+            "Actual_PPP": 0,
+            "Actual_Points": 1,
+            "Actual_SOG": 2,
+            "Date": "2026-12-31",
+            "Game_ID": 2026020645,
+            "Grade_Status": "FINAL",
+            "Player_ID": 8484873,
+            "Resolved_Game_ID": 2026020645,
+            "Resolved_Player_ID": 8484873,
+            "StartTimeUTC": "2026-12-31T19:00:00+00:00"
+          }
+        ],
+        "2026020649": [
+          {
+            "Actual_Assists": 1,
+            "Actual_Goal": 2,
+            "Actual_PPP": 2,
+            "Actual_Points": 3,
+            "Actual_SOG": 3,
+            "Date": "2026-12-31",
+            "Game_ID": 2026020649,
+            "Grade_Status": "FINAL",
+            "Player_ID": 8482740,
+            "Resolved_Game_ID": 2026020649,
+            "Resolved_Player_ID": 8482740,
+            "StartTimeUTC": "2027-01-01T02:00:00+00:00"
+          }
+        ]
+      },
+      "lock": {
+        "date": "2026-12-31",
+        "locked_utc": "2026-12-31T14:22:13Z",
+        "schema": 1,
+        "tickets": [
+          {
+            "book": "BetMGM",
+            "category": "Single",
+            "date": "2026-12-31",
+            "id": "2026-12-31-01",
+            "legs": [
+              {
+                "game": "CAR@DET",
+                "game_id": 2026020643,
+                "line": 0.5,
+                "market": "Points",
+                "odds_utc": "2026-12-31T14:14:55+00:00",
+                "player": "Jackson Blake",
+                "player_id": 8482809,
+                "start_utc": "2026-12-31T19:00:00Z",
+                "team": "CAR"
+              }
+            ],
+            "locked_utc": "2026-12-31T14:22:13Z",
+            "odds": -160,
+            "rationale": "Blake recorded a point in 32 of 39 games, including 17 of 20, 8 of 10 and 4 of 5. Aho also cleared this line in 17 of 20. Blake costs -160 against -235 for Aho, and nine of his last 12 points came outside the power play.",
+            "source": "https://betsharp.com/nhl/props?m=hockey_points"
+          },
+          {
+            "book": "BetMGM",
+            "category": "Single",
+            "date": "2026-12-31",
+            "id": "2026-12-31-02",
+            "legs": [
+              {
+                "game": "MTL@TBL",
+                "game_id": 2026020644,
+                "line": 0.5,
+                "market": "Points",
+                "odds_utc": "2026-12-31T14:14:55+00:00",
+                "player": "Lane Hutson",
+                "player_id": 8483457,
+                "start_utc": "2026-12-31T19:00:00Z",
+                "team": "MTL"
+              }
+            ],
+            "locked_utc": "2026-12-31T14:22:13Z",
+            "odds": -140,
+            "rationale": "Lane Hutson has a point in 5 of 5, 9 of 10 and 13 of 20 games, with 26 hits in 41 this season. Montreal converted just one of ten power plays over the last five. Hutson still had seven points, six outside the power play.",
+            "source": "https://betsharp.com/nhl/props?m=hockey_points"
+          },
+          {
+            "book": "BetMGM",
+            "category": "Single",
+            "date": "2026-12-31",
+            "id": "2026-12-31-03",
+            "legs": [
+              {
+                "game": "NYR@DAL",
+                "game_id": 2026020649,
+                "line": 0.5,
+                "market": "Goal",
+                "odds_utc": "2026-12-31T14:15:16+00:00",
+                "player": "Wyatt Johnston",
+                "player_id": 8482740,
+                "start_utc": "2027-01-01T02:00:00Z",
+                "team": "DAL"
+              }
+            ],
+            "locked_utc": "2026-12-31T14:22:13Z",
+            "odds": 120,
+            "rationale": "Johnston has scored in 5 of 5, 6 of 10 and 12 of 20. His season mark is 15 of 36. The reason to consider +120 is the change in his chances. His individual expected goals per game rose from 0.362 to 0.926 across the two most recent five-game windows.",
+            "source": "https://betsharp.com/nhl/player/wyatt-johnston"
+          },
+          {
+            "book": "BetRivers",
+            "category": "Longshot",
+            "date": "2026-12-31",
+            "id": "2026-12-31-04",
+            "legs": [
+              {
+                "game": "WSH@CBJ",
+                "game_id": 2026020645,
+                "line": 0.5,
+                "market": "PPP",
+                "odds_utc": "2026-12-31T14:14:55+00:00",
+                "player": "Cole Hutson",
+                "player_id": 8484873,
+                "start_utc": "2026-12-31T19:00:00Z",
+                "team": "WSH"
+              }
+            ],
+            "locked_utc": "2026-12-31T14:22:13Z",
+            "odds": 265,
+            "rationale": "Cole Hutson recorded a power-play point in 3 of 5, 4 of 10 and 10 of 20 games, with 14 hits in 37 this season. He had a hand in five of Washington’s seven power-play goals over ten. Columbus allowed at least one in six of ten games.",
+            "source": "https://betsharp.com/nhl/props?m=pp_points"
+          }
+        ]
+      },
+      "published_utc": "2026-12-31T08:23:42-06:00"
     }
   },
   "totals": [
     {
-      "be_pct": 53.754339909478205,
-      "bets": 25,
+      "be_pct": 53.89945850226055,
+      "bets": 28,
       "category": "Single",
-      "hit_pct": 60.0,
+      "hit_pct": 60.714285714285715,
       "invalid": 0,
-      "losses": 10,
+      "losses": 11,
       "pending": 0,
-      "roi_pct": 12.748348013261948,
-      "units": 3.187087003315487,
+      "roi_pct": 14.647759705718576,
+      "units": 4.101372717601201,
       "void": 0,
-      "wins": 15
+      "wins": 17
     },
     {
-      "be_pct": 29.765870060681927,
-      "bets": 8,
+      "be_pct": 29.502691195492005,
+      "bets": 9,
       "category": "Longshot",
-      "hit_pct": 25.0,
+      "hit_pct": 22.22222222222222,
       "invalid": 0,
-      "losses": 6,
+      "losses": 7,
       "pending": 0,
-      "roi_pct": -19.375000000000004,
-      "units": -1.5500000000000003,
+      "roi_pct": -28.333333333333336,
+      "units": -2.5500000000000003,
       "void": 1,
       "wins": 2
     },
@@ -5468,17 +6083,17 @@
       "wins": 0
     },
     {
-      "be_pct": 47.93895327946699,
-      "bets": 33,
+      "be_pct": 47.96510969791145,
+      "bets": 37,
       "category": "Overall",
-      "hit_pct": 51.515151515151516,
+      "hit_pct": 51.351351351351354,
       "invalid": 0,
-      "losses": 16,
+      "losses": 18,
       "pending": 0,
-      "roi_pct": 4.960869707016627,
-      "units": 1.637087003315487,
+      "roi_pct": 4.192899236760003,
+      "units": 1.551372717601201,
       "void": 1,
-      "wins": 17
+      "wins": 19
     }
   ]
 }
