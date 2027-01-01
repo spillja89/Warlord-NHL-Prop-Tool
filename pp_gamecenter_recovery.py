@@ -5,6 +5,7 @@ from functools import lru_cache
 import json
 from pathlib import Path
 import re
+import time
 
 import pandas as pd
 import requests
@@ -20,9 +21,30 @@ POWER_PLAY = re.compile(
 
 
 def _get(url):
-    response = requests.get(url, timeout=(5, 12))
-    response.raise_for_status()
-    return response
+    """Retry a transient read once, without repeating the entire history."""
+    for attempt in range(2):
+        delay = 0.6
+        try:
+            response = requests.get(url, timeout=(5, 12))
+            response.raise_for_status()
+            return response
+        except requests.HTTPError as exc:
+            if attempt or exc.response is None or exc.response.status_code not in {
+                408, 429, 500, 502, 503, 504
+            }:
+                raise
+            # Do not shorten a server-specified wait or block a whole slate on it.
+            after = exc.response.headers.get("Retry-After")
+            if after is not None:
+                if not after.isdigit() or int(after) > 3:
+                    raise
+                delay = max(delay, int(after))
+        except requests.exceptions.SSLError:
+            raise
+        except (requests.Timeout, requests.ConnectionError, requests.exceptions.ChunkedEncodingError):
+            if attempt:
+                raise
+        time.sleep(delay)
 
 
 @lru_cache(maxsize=1)
@@ -38,7 +60,10 @@ def _schedule(team, season):
 def _game(game_id, season):
     resource = f"GS{game_id % 1000000:06}.HTM"
     summary = _get(f"https://www.nhl.com/scores/htmlreports/{season}/{resource}")
-    entries = POWER_PLAY.findall(summary.content.decode("latin1"))
+    text = summary.content.decode("latin1")
+    if not re.search(r">Game\s+0*" + str(game_id % 10000) + r"\s*<", text):
+        raise ValueError(f"Wrong NHL game summary for {game_id}")
+    entries = POWER_PLAY.findall(text)
     if len(entries) != 2:
         raise ValueError(f"NHL game report missing PP counts for {game_id}")
 

@@ -12,7 +12,7 @@ from pathlib import Path
 import re
 
 import pandas as pd
-import requests
+from pp_gamecenter_recovery import _get
 
 
 _SEASON = 20262027
@@ -129,12 +129,6 @@ def _validate(game, rows):
             seen.add(pid)
         if sum(r[2] for r in side) != pp[0] or sum(r[3] for r in side) > 2 * pp[0]:
             raise ValueError(f"Skater PP credits disagree with team report for {gid}")
-
-
-def _get(url):
-    response = requests.get(url, timeout=(5, 12))
-    response.raise_for_status()
-    return response
 
 
 @lru_cache(maxsize=1024)

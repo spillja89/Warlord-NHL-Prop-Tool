@@ -13,6 +13,7 @@ import json
 from pathlib import Path
 
 import pandas as pd
+import requests
 
 import pp_gamecenter_recovery as gc
 
@@ -53,6 +54,22 @@ def summary_row(box):
             away["sog"], home["sog"], ga, gb, 2 if a > b else loser, 2 if b > a else loser]
 
 
+@lru_cache(maxsize=1400)
+def _team_summary(game_id):
+    """A final Gamecenter landing page has team totals, never a skater box."""
+    try:
+        box = boxscore(game_id)
+    except requests.RequestException:
+        # Only substitute for a failed read. Never override conflicting results.
+        doc = gc._get(f"{gc.API}/gamecenter/{game_id}/landing").json()
+        if (doc["id"] != game_id or doc["season"] != SEASON or doc["gameType"] != 2
+                or doc["gameState"] not in gc.FINAL or doc.get("limitedScoring")):
+            raise ValueError(f"Invalid NHL game summary for {game_id}")
+        box = dict(doc, gameOutcome={"lastPeriodType": doc["periodDescriptor"]["periodType"]})
+        print(f"[Integrity] Used final NHL landing team totals for {game_id}")
+    return summary_row(box)
+
+
 def _scheduled(start, before):
     """Require every calendar day, including off-days. One request per week."""
     while start < before:
@@ -75,8 +92,7 @@ def _scheduled(start, before):
 
 def _extension(row):
     # Check dates and both team identities before accepting mirrored PP/PK rows.
-    box = boxscore(row[0])
-    if summary_row(box)[:4] != row:
+    if _team_summary(row[0])[:4] != row:
         raise ValueError(f"NHL schedule and game disagree for {row[0]}")
     return [*row, *gc._game(row[0], SEASON)]
 
@@ -112,7 +128,7 @@ def team_reports(history, before):
                 or not "2026-09-29" <= day < before.isoformat()):
             raise ValueError(f"Invalid prior game {gid}")
         seen.add(gid)
-        stats = summary[gid] if gid in summary else summary_row(boxscore(gid))
+        stats = summary[gid] if gid in summary else _team_summary(gid)
         if tuple(stats[:4]) != (gid, day, away, home):
             raise ValueError(f"Conflicting NHL game identities for {gid}")
         sa, sb, ga, gb, pa, pb = stats[4:]
@@ -136,6 +152,25 @@ def team_reports(history, before):
     return {name: pd.DataFrame(data) for name, data in rows.items()}, codes
 
 
+def _expected_sides(before):
+    """Three equally truncated reports must not pass as a complete season."""
+    archive = gc._archive()
+    through = date.fromisoformat(archive["through"])
+    if archive["season"] != SEASON or not date(2026, 9, 29) < before < date(2027, 7, 1):
+        raise ValueError("Outside NHL archive season")
+    prior = [row for row in _summaries().values()
+             if row[1] <= archive["through"] and row[1] < before.isoformat()]
+    prior.extend(_scheduled(through + DAY, before))
+    return {(row[0], row[1], team) for row in prior for team in row[2:4]}
+
+
+def _reason(error):
+    # Limit dashboard diagnostics to public status codes and error types.
+    if isinstance(error, requests.HTTPError) and error.response is not None:
+        return f"HTTP {error.response.status_code}"
+    return type(error).__name__
+
+
 def load_reports(session, before):
     """Use verified game reports, retaining the old feed as independent backup."""
     try:
@@ -146,20 +181,25 @@ def load_reports(session, before):
         from points_context import fetch_reports
         try:
             reports, codes = fetch_reports(session, SEASON)
-            identities = None
+            expected = _expected_sides(before)
             for key in ("summary", "powerplay", "penaltykill"):
                 rows = reports[key]
                 prior = rows.loc[rows.gameDate.astype(str).str[:10].lt(before.isoformat())]
-                keys = set(zip(prior.gameId, prior.teamId, prior.gameDate))
-                if (not keys or len(keys) != len(prior) or not set(prior.teamId).issubset(codes)
-                        or (identities is not None and identities != keys)
+                keys = set(zip(prior.gameId, prior.gameDate.astype(str).str[:10], prior.teamId.map(codes)))
+                if (not keys or len(keys) != len(prior) or keys != expected
                         or not prior.groupby("gameId").size().eq(2).all()):
                     raise ValueError("Incomplete alternate NHL source")
-                identities = keys
                 reports[key] = prior.copy()
+            if "skater_powerplay" in reports:
+                skaters = reports["skater_powerplay"]
+                reports["skater_powerplay"] = skaters.loc[
+                    skaters.gameDate.astype(str).str[:10].lt(before.isoformat())].copy()
         except Exception as backup_error:
-            raise RuntimeError("Official matchup history unavailable from both NHL sources. "
-                               "The last tracker has been preserved.") from backup_error
+            raise RuntimeError(
+                f"Official matchup history unavailable for {before} "
+                f"(NHL game reports: {_reason(error)}, NHL Stats: {_reason(backup_error)}). "
+                "The last tracker has been preserved."
+            ) from backup_error
         return reports, codes, None, "NHL Stats"
     try:
         from official_skater_history import skater_report
