@@ -133,6 +133,7 @@ jobs:
           PY
 
       - name: Save graded results and updated card returns
+        id: save_grades
         shell: bash
         run: |
           set -euo pipefail
@@ -215,3 +216,18 @@ jobs:
         run: |
           echo "::error::Secure pregame archive recovery was not confirmed; available Git captures were still processed. Check the pregame recovery step."
           exit 1
+
+      - name: Refresh verified matchup archives through yesterday Central
+        if: ${{ !cancelled() && steps.save_grades.outcome == 'success' }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          python update_matchup_archives.py | tee -a "$GITHUB_STEP_SUMMARY"
+          files=(pp_official_game_history.json official_team_summaries.json official_skater_history.json official_display_history.json)
+          git add -- "${files[@]}"
+          if git diff --cached --quiet -- "${files[@]}"; then
+            echo 'Matchup archives already current'
+            exit 0
+          fi
+          git commit -m 'Refresh verified NHL matchup archives' -- "${files[@]}"
+          git push origin HEAD:launch/2026-warlord-readiness
