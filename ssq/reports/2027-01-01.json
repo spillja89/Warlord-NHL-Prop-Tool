@@ -1,0 +1,391 @@
+{
+  "combos": [
+    {
+      "kind": "Parlay",
+      "note": "BetMGM. Hughes can score or assist, Josi needs volume and Celebrini needs a finisher. His primary assists fell from 1.40 to 0.40 per game across the last two five-game windows. No combined price recorded.",
+      "refs": [
+        "pick1",
+        "pick4",
+        "pick6"
+      ],
+      "title": "Three different games"
+    },
+    {
+      "kind": "SGP",
+      "note": "BetMGM. Tkachuk and Reinhart can share one scoring play. A Florida lead would give Nashville a reason to keep Josi attacking. A quiet Panthers night puts two legs at risk. No combined price recorded.",
+      "refs": [
+        "pick9",
+        "pick15",
+        "pick6"
+      ],
+      "title": "Florida creates, Nashville answers"
+    },
+    {
+      "kind": "SGP+",
+      "note": "BetMGM. A Celebrini pass to Stenberg can settle both San Jose legs. The Flyers have limited chances on the kill, so this may need an even-strength goal. No combined price recorded.",
+      "refs": [
+        "pick4",
+        "pick19",
+        "pick1"
+      ],
+      "title": "Two San Jose legs and a Minnesota point"
+    }
+  ],
+  "date": "2027-01-01",
+  "extra": [
+    "pick5",
+    "pick18",
+    "pick4",
+    "pick9",
+    "pick15",
+    "pick19"
+  ],
+  "locked_utc": "2027-01-01T14:28:52Z",
+  "schema": 1,
+  "tickets": [
+    {
+      "book": "BetMGM",
+      "category": "Single",
+      "date": "2027-01-01",
+      "hits": [
+        5,
+        8,
+        18
+      ],
+      "id": "pick1",
+      "legs": [
+        {
+          "game": "MIN@PIT",
+          "game_id": 2026020654,
+          "line": 0.5,
+          "market": "Points",
+          "odds_utc": "2027-01-01T14:23:56+00:00",
+          "player": "Quinn Hughes",
+          "player_id": 8480800,
+          "start_utc": "2027-01-01T23:00:00Z",
+          "team": "MIN"
+        }
+      ],
+      "locked_utc": "2027-01-01T14:28:52Z",
+      "odds": -225,
+      "rationale": "Hughes recorded a point in 31 of 35 games. Minnesota gave him 28:42 a night over ten. He can finish the play himself or set it up. L5 5/5, L10 8/10, L20 18/20.",
+      "source": "https://betsharp.com/nhl/props?m=hockey_points"
+    },
+    {
+      "book": "FanDuel",
+      "category": "Single",
+      "date": "2027-01-01",
+      "hits": [
+        4,
+        8,
+        14
+      ],
+      "id": "pick5",
+      "legs": [
+        {
+          "game": "FLA@NSH",
+          "game_id": 2026020650,
+          "line": 0.5,
+          "market": "Points",
+          "odds_utc": "2027-01-01T14:23:56+00:00",
+          "player": "Seth Jones",
+          "player_id": 8477495,
+          "start_utc": "2027-01-01T19:00:00Z",
+          "team": "FLA"
+        }
+      ],
+      "locked_utc": "2027-01-01T14:28:52Z",
+      "odds": 108,
+      "rationale": "Jones had a point in 27 of 40. Florida generated nearly one expected goal per game with him on the ice at 5v5 over ten. L5 4/5, L10 8/10, L20 14/20.",
+      "source": "https://betsharp.com/nhl/props?m=hockey_points"
+    },
+    {
+      "book": "BetMGM",
+      "category": "Single",
+      "date": "2027-01-01",
+      "hits": [
+        5,
+        9,
+        14
+      ],
+      "id": "pick6",
+      "legs": [
+        {
+          "game": "FLA@NSH",
+          "game_id": 2026020650,
+          "line": 2.5,
+          "market": "SOG",
+          "odds_utc": "2027-01-01T14:23:56+00:00",
+          "player": "Roman Josi",
+          "player_id": 8474600,
+          "start_utc": "2027-01-01T19:00:00Z",
+          "team": "NSH"
+        }
+      ],
+      "locked_utc": "2027-01-01T14:28:52Z",
+      "odds": -135,
+      "rationale": "Josi put three on target in 22 of 40 games. His current streak comes with a real increase in attempts. L5 5/5, L10 9/10, L20 14/20.",
+      "source": "https://betsharp.com/nhl/props?m=shots"
+    },
+    {
+      "book": "FanDuel",
+      "category": "Single",
+      "date": "2027-01-01",
+      "hits": [
+        4,
+        8,
+        10
+      ],
+      "id": "pick18",
+      "legs": [
+        {
+          "game": "PHI@SJS",
+          "game_id": 2026020653,
+          "line": 0.5,
+          "market": "Goal",
+          "odds_utc": "2027-01-01T14:23:56+00:00",
+          "player": "Will Smith",
+          "player_id": 8484227,
+          "start_utc": "2027-01-01T21:00:00Z",
+          "team": "SJS"
+        }
+      ],
+      "locked_utc": "2027-01-01T14:28:52Z",
+      "odds": 230,
+      "rationale": "Smith scored in 16 of 43 games. His season rate of 37.2% is the useful comparison at +230. Eight of ten is unlikely to hold. L5 4/5, L10 8/10, L20 10/20.",
+      "source": "https://betsharp.com/nhl/props?m=anytime_goal"
+    },
+    {
+      "book": "BetMGM",
+      "category": "Single",
+      "date": "2027-01-01",
+      "hits": [
+        3,
+        6,
+        15
+      ],
+      "id": "pick3",
+      "legs": [
+        {
+          "game": "MIN@PIT",
+          "game_id": 2026020654,
+          "line": 0.5,
+          "market": "Assists",
+          "odds_utc": "2027-01-01T14:23:56+00:00",
+          "player": "Quinn Hughes",
+          "player_id": 8480800,
+          "start_utc": "2027-01-01T23:00:00Z",
+          "team": "MIN"
+        }
+      ],
+      "locked_utc": "2027-01-01T14:28:52Z",
+      "odds": -165,
+      "rationale": "0.50 primary assists per game and 2:49 of 5v4 time over ten. At 5v5, MIN generated 2.70 xGF/60 and PIT allowed 2.79 xGA/60. On the power play, MIN generated 8.91 xGF/60 against a kill allowing 8.63. The last 20 hit rate was 75.0% versus 62.3% break-even. Five-game primary assists per game moved from 0.40 to 0.60. The pass still needs a teammate to finish. The opposing starter is unconfirmed.",
+      "source": "https://betsharp.com/nhl/props?m=hockey_assists"
+    },
+    {
+      "book": "BetMGM",
+      "category": "Single",
+      "date": "2027-01-01",
+      "hits": [
+        5,
+        10,
+        16
+      ],
+      "id": "pick4",
+      "legs": [
+        {
+          "game": "PHI@SJS",
+          "game_id": 2026020653,
+          "line": 0.5,
+          "market": "Assists",
+          "odds_utc": "2027-01-01T14:23:56+00:00",
+          "player": "Macklin Celebrini",
+          "player_id": 8484801,
+          "start_utc": "2027-01-01T21:00:00Z",
+          "team": "SJS"
+        }
+      ],
+      "locked_utc": "2027-01-01T14:28:52Z",
+      "odds": -155,
+      "rationale": "0.90 primary assists per game and 3:12 of 5v4 time over ten. At 5v5, SJS generated 2.13 xGF/60 and PHI allowed 2.41 xGA/60. On the power play, SJS generated 7.53 xGF/60 against a kill allowing 4.09. The last 20 hit rate was 80.0% versus 60.8% break-even. Five-game primary assists per game moved from 1.40 to 0.40. The pass still needs a teammate to finish. The opposing starter is unconfirmed.",
+      "source": "https://betsharp.com/nhl/props?m=hockey_assists"
+    },
+    {
+      "book": "BetMGM",
+      "category": "Single",
+      "date": "2027-01-01",
+      "hits": [
+        4,
+        6,
+        14
+      ],
+      "id": "pick9",
+      "legs": [
+        {
+          "game": "FLA@NSH",
+          "game_id": 2026020650,
+          "line": 0.5,
+          "market": "Points",
+          "odds_utc": "2027-01-01T14:23:56+00:00",
+          "player": "Matthew Tkachuk",
+          "player_id": 8479314,
+          "start_utc": "2027-01-01T19:00:00Z",
+          "team": "FLA"
+        }
+      ],
+      "locked_utc": "2027-01-01T14:28:52Z",
+      "odds": -185,
+      "rationale": "0.77 5v5 on-ice xGF per game and 3:42 of 5v4 time over ten. At 5v5, FLA generated 3.04 xGF/60 and NSH allowed 2.70 xGA/60. On the power play, FLA generated 9.33 xGF/60 against a kill allowing 4.54. The last 20 hit rate was 70.0% versus 64.9% break-even. Five-game 5v5 on-ice xGF per game moved from 0.60 to 0.94. On-ice chances can bypass this player. The opposing starter is unconfirmed.",
+      "source": "https://betsharp.com/nhl/props?m=hockey_points"
+    },
+    {
+      "book": "BetMGM",
+      "category": "Single",
+      "date": "2027-01-01",
+      "hits": [
+        5,
+        8,
+        13
+      ],
+      "id": "pick15",
+      "legs": [
+        {
+          "game": "FLA@NSH",
+          "game_id": 2026020650,
+          "line": 0.5,
+          "market": "Points",
+          "odds_utc": "2027-01-01T14:23:56+00:00",
+          "player": "Sam Reinhart",
+          "player_id": 8477933,
+          "start_utc": "2027-01-01T19:00:00Z",
+          "team": "FLA"
+        }
+      ],
+      "locked_utc": "2027-01-01T14:28:52Z",
+      "odds": -155,
+      "rationale": "0.60 5v5 on-ice xGF per game and 3:49 of 5v4 time over ten. At 5v5, FLA generated 3.04 xGF/60 and NSH allowed 2.70 xGA/60. On the power play, FLA generated 9.33 xGF/60 against a kill allowing 4.54. The last 20 hit rate was 65.0% versus 60.8% break-even. Five-game 5v5 on-ice xGF per game moved from 0.60 to 0.59. On-ice chances can bypass this player. The opposing starter is unconfirmed.",
+      "source": "https://betsharp.com/nhl/props?m=hockey_points"
+    },
+    {
+      "book": "BetRivers",
+      "category": "Single",
+      "date": "2027-01-01",
+      "hits": [
+        3,
+        5,
+        6
+      ],
+      "id": "pick16",
+      "legs": [
+        {
+          "game": "FLA@NSH",
+          "game_id": 2026020650,
+          "line": 0.5,
+          "market": "PPP",
+          "odds_utc": "2027-01-01T14:23:57+00:00",
+          "player": "Seth Jones",
+          "player_id": 8477495,
+          "start_utc": "2027-01-01T19:00:00Z",
+          "team": "FLA"
+        }
+      ],
+      "locked_utc": "2027-01-01T14:28:52Z",
+      "odds": 250,
+      "rationale": "3:45 per game at 5v4 over ten games. On-ice xGF/game went from 0.291 in the prior five to 0.987 in the last five. He was involved in 5 of 11 team PP goals in those appearances. FLA generated 9.33 xGF/60 against a NSH kill allowing 4.54 xGA/60 and killing 81.8% over ten games. The last 20 hit rate was 30.0% versus 28.6% break-even. NSH faced 2.20 shorthanded chances per game over ten. A first-unit goal can still go through other skaters. The opposing starter is unconfirmed.",
+      "source": "https://betsharp.com/nhl/props?m=pp_points"
+    },
+    {
+      "book": "DraftKings",
+      "category": "Single",
+      "date": "2027-01-01",
+      "hits": [
+        4,
+        6,
+        8
+      ],
+      "id": "pick17",
+      "legs": [
+        {
+          "game": "FLA@NSH",
+          "game_id": 2026020650,
+          "line": 0.5,
+          "market": "Goal",
+          "odds_utc": "2027-01-01T14:23:56+00:00",
+          "player": "Sam Reinhart",
+          "player_id": 8477933,
+          "start_utc": "2027-01-01T19:00:00Z",
+          "team": "FLA"
+        }
+      ],
+      "locked_utc": "2027-01-01T14:28:52Z",
+      "odds": 170,
+      "rationale": "0.48 individual xG per game and 3:49 of 5v4 time over ten. At 5v5, FLA generated 3.04 xGF/60 and NSH allowed 2.70 xGA/60. On the power play, FLA generated 9.33 xGF/60 against a kill allowing 4.54. The last 20 hit rate was 40.0% versus 37.0% break-even. Five-game individual xG per game moved from 0.41 to 0.54. Shot quality can fluctuate even with stable minutes. The opposing starter is unconfirmed.",
+      "source": "https://betsharp.com/nhl/props?m=anytime_goal"
+    },
+    {
+      "book": "BetMGM",
+      "category": "Single",
+      "date": "2027-01-01",
+      "hits": [
+        4,
+        9,
+        16
+      ],
+      "id": "pick19",
+      "legs": [
+        {
+          "game": "PHI@SJS",
+          "game_id": 2026020653,
+          "line": 0.5,
+          "market": "Points",
+          "odds_utc": "2027-01-01T14:23:56+00:00",
+          "player": "Ivar Stenberg",
+          "player_id": 8486103,
+          "start_utc": "2027-01-01T21:00:00Z",
+          "team": "SJS"
+        }
+      ],
+      "locked_utc": "2027-01-01T14:28:52Z",
+      "odds": -155,
+      "rationale": "0.76 5v5 on-ice xGF per game and 2:45 of 5v4 time over ten. At 5v5, SJS generated 2.13 xGF/60 and PHI allowed 2.41 xGA/60. On the power play, SJS generated 7.53 xGF/60 against a kill allowing 4.09. The last 20 hit rate was 80.0% versus 60.8% break-even. Five-game 5v5 on-ice xGF per game moved from 0.85 to 0.66. On-ice chances can bypass this player. The opposing starter is unconfirmed.",
+      "source": "https://betsharp.com/nhl/props?m=hockey_points"
+    },
+    {
+      "book": "BetRivers",
+      "category": "Single",
+      "date": "2027-01-01",
+      "hits": [
+        2,
+        5,
+        11
+      ],
+      "id": "pick27",
+      "legs": [
+        {
+          "game": "PHI@SJS",
+          "game_id": 2026020653,
+          "line": 1.5,
+          "market": "Points",
+          "odds_utc": "2027-01-01T14:23:56+00:00",
+          "player": "Macklin Celebrini",
+          "player_id": 8484801,
+          "start_utc": "2027-01-01T21:00:00Z",
+          "team": "SJS"
+        }
+      ],
+      "locked_utc": "2027-01-01T14:28:52Z",
+      "odds": 145,
+      "rationale": "0.86 5v5 on-ice xGF per game and 3:12 of 5v4 time over ten. At 5v5, SJS generated 2.13 xGF/60 and PHI allowed 2.41 xGA/60. On the power play, SJS generated 7.53 xGF/60 against a kill allowing 4.09. The last 20 hit rate was 55.0% versus 40.8% break-even. Five-game 5v5 on-ice xGF per game moved from 1.01 to 0.72. One scoring play cannot cover two points. The opposing starter is unconfirmed.",
+      "source": "https://betsharp.com/nhl/props?m=hockey_points"
+    }
+  ],
+  "top": [
+    "pick1",
+    "pick27",
+    "pick3",
+    "pick17",
+    "pick6",
+    "pick16"
+  ]
+}

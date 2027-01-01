@@ -1,0 +1,99 @@
+{
+  "date": "2027-01-01",
+  "locked_utc": "2027-01-01T14:28:51Z",
+  "schema": 1,
+  "tickets": [
+    {
+      "book": "BetMGM",
+      "category": "Single",
+      "date": "2027-01-01",
+      "id": "2027-01-01-01",
+      "legs": [
+        {
+          "game": "MIN@PIT",
+          "game_id": 2026020654,
+          "line": 0.5,
+          "market": "Points",
+          "odds_utc": "2027-01-01T14:23:56+00:00",
+          "player": "Quinn Hughes",
+          "player_id": 8480800,
+          "start_utc": "2027-01-01T23:00:00Z",
+          "team": "MIN"
+        }
+      ],
+      "locked_utc": "2027-01-01T14:28:51Z",
+      "odds": -225,
+      "rationale": "Hughes recorded a point in 31 of 35 games. Minnesota gave him 28:42 a night over ten. He can finish the play himself or set it up. L5 5/5, L10 8/10, L20 18/20.",
+      "source": "https://betsharp.com/nhl/props?m=hockey_points"
+    },
+    {
+      "book": "FanDuel",
+      "category": "Single",
+      "date": "2027-01-01",
+      "id": "2027-01-01-02",
+      "legs": [
+        {
+          "game": "FLA@NSH",
+          "game_id": 2026020650,
+          "line": 0.5,
+          "market": "Points",
+          "odds_utc": "2027-01-01T14:23:56+00:00",
+          "player": "Seth Jones",
+          "player_id": 8477495,
+          "start_utc": "2027-01-01T19:00:00Z",
+          "team": "FLA"
+        }
+      ],
+      "locked_utc": "2027-01-01T14:28:51Z",
+      "odds": 108,
+      "rationale": "Jones had a point in 27 of 40. Florida generated nearly one expected goal per game with him on the ice at 5v5 over ten. L5 4/5, L10 8/10, L20 14/20.",
+      "source": "https://betsharp.com/nhl/props?m=hockey_points"
+    },
+    {
+      "book": "BetMGM",
+      "category": "Single",
+      "date": "2027-01-01",
+      "id": "2027-01-01-03",
+      "legs": [
+        {
+          "game": "FLA@NSH",
+          "game_id": 2026020650,
+          "line": 2.5,
+          "market": "SOG",
+          "odds_utc": "2027-01-01T14:23:56+00:00",
+          "player": "Roman Josi",
+          "player_id": 8474600,
+          "start_utc": "2027-01-01T19:00:00Z",
+          "team": "NSH"
+        }
+      ],
+      "locked_utc": "2027-01-01T14:28:51Z",
+      "odds": -135,
+      "rationale": "Josi put three on target in 22 of 40 games. His current streak comes with a real increase in attempts. L5 5/5, L10 9/10, L20 14/20.",
+      "source": "https://betsharp.com/nhl/props?m=shots"
+    },
+    {
+      "book": "FanDuel",
+      "category": "Longshot",
+      "date": "2027-01-01",
+      "id": "2027-01-01-04",
+      "legs": [
+        {
+          "game": "PHI@SJS",
+          "game_id": 2026020653,
+          "line": 0.5,
+          "market": "Goal",
+          "odds_utc": "2027-01-01T14:23:56+00:00",
+          "player": "Will Smith",
+          "player_id": 8484227,
+          "start_utc": "2027-01-01T21:00:00Z",
+          "team": "SJS"
+        }
+      ],
+      "locked_utc": "2027-01-01T14:28:51Z",
+      "odds": 230,
+      "rationale": "Smith scored in 16 of 43 games. His season rate of 37.2% is the useful comparison at +230. Eight of ten is unlikely to hold. L5 4/5, L10 8/10, L20 10/20.",
+      "source": "https://betsharp.com/nhl/props?m=anytime_goal"
+    }
+  ]
+}

@@ -1,0 +1,1215 @@
+{
+  "date": "2027-01-01",
+  "locked_utc": "2027-01-01T14:28:51Z",
+  "stories": [
+    {
+      "book": "BetMGM",
+      "forms": [
+        [
+          "L5",
+          "5/5",
+          "100.0%",
+          "1.20"
+        ],
+        [
+          "L10",
+          "8/10",
+          "80.0%",
+          "0.90"
+        ],
+        [
+          "L20",
+          "18/20",
+          "90.0%",
+          "1.20"
+        ],
+        [
+          "Season",
+          "31/35",
+          "88.6%",
+          "1.26"
+        ]
+      ],
+      "game": "MIN@PIT",
+      "game_id": 2026020654,
+      "id": "2027-01-01-01",
+      "intro": "Hughes recorded a point in 31 of 35 games. Minnesota gave him 28:42 a night over ten. He can finish the play himself or set it up. L5 5/5, L10 8/10, L20 18/20.",
+      "line": 0.5,
+      "log": [
+        [
+          "2026-12-28",
+          "VGK",
+          1,
+          "26:20"
+        ],
+        [
+          "2026-12-26",
+          "WPG",
+          1,
+          "30:16"
+        ],
+        [
+          "2026-12-22",
+          "LAK",
+          1,
+          "25:45"
+        ],
+        [
+          "2026-12-19",
+          "MTL",
+          2,
+          "30:20"
+        ],
+        [
+          "2026-12-18",
+          "ANA",
+          1,
+          "29:04"
+        ],
+        [
+          "2026-12-15",
+          "TOR",
+          1,
+          "31:51"
+        ],
+        [
+          "2026-12-12",
+          "WPG",
+          1,
+          "27:44"
+        ],
+        [
+          "2026-12-10",
+          "CBJ",
+          0,
+          "30:54"
+        ],
+        [
+          "2026-12-08",
+          "EDM",
+          0,
+          "27:50"
+        ],
+        [
+          "2026-12-05",
+          "PHI",
+          1,
+          "26:54"
+        ],
+        [
+          "2026-12-03",
+          "LAK",
+          1,
+          "28:35"
+        ],
+        [
+          "2026-11-19",
+          "CGY",
+          2,
+          "23:42"
+        ],
+        [
+          "2026-11-17",
+          "NSH",
+          2,
+          "26:30"
+        ],
+        [
+          "2026-11-14",
+          "BOS",
+          2,
+          "25:12"
+        ],
+        [
+          "2026-11-12",
+          "TOR",
+          1,
+          "28:29"
+        ],
+        [
+          "2026-11-10",
+          "MTL",
+          1,
+          "29:28"
+        ],
+        [
+          "2026-11-07",
+          "TBL",
+          1,
+          "29:29"
+        ],
+        [
+          "2026-11-06",
+          "SJS",
+          3,
+          "31:00"
+        ],
+        [
+          "2026-11-03",
+          "PHI",
+          1,
+          "29:47"
+        ],
+        [
+          "2026-11-01",
+          "WSH",
+          1,
+          "29:41"
+        ]
+      ],
+      "market": "Points",
+      "marketnote": "Pittsburgh killed all 11 penalties over five games. Minnesota converted one of nine in that span. The 5v5 minutes matter here. Goalie projection only. PIT · Sergei Murashov · Projected · SV% 0.888 · GAA 3.28 · GSAx -4.4.",
+      "matchup": [
+        [
+          "MIN 5v5 xGF",
+          "2.57",
+          "2.46",
+          "2.21",
+          "2.70",
+          "2.61"
+        ],
+        [
+          "PIT 5v5 xGA",
+          "2.58",
+          "2.55",
+          "2.33",
+          "2.79",
+          "3.11"
+        ],
+        [
+          "MIN 5v5 shots for",
+          "27.53",
+          "28.14",
+          "25.96",
+          "30.17",
+          "31.12"
+        ],
+        [
+          "PIT 5v5 shots against",
+          "26.00",
+          "25.93",
+          "25.75",
+          "26.11",
+          "27.79"
+        ],
+        [
+          "MIN PP xGF",
+          "8.16",
+          "7.54",
+          "6.58",
+          "8.91",
+          "8.78"
+        ],
+        [
+          "PIT PK xGA",
+          "8.11",
+          "8.10",
+          "7.54",
+          "8.63",
+          "7.25"
+        ]
+      ],
+      "origin": "Single",
+      "player": "Quinn Hughes",
+      "player_id": 8480800,
+      "price": -225,
+      "price_text": "BetMGM -225 requires 69.2% to break even. The assist alone hit six of ten at a price requiring 62.3%. Paying for the point keeps his own shot in play.",
+      "sections": [
+        [
+          "How the role changed",
+          "His 5v5 on-ice expected goals held around 1.08 per game while his PP time rose from 2:06 to 3:48 across the two five-game samples. Primary assists rose from 0.40 to 0.60 a night."
+        ],
+        [
+          "Where chances come from",
+          "Projected · PP1. Over ten games, MIN 5v5 xGF / 60 was 2.70 and PIT 5v5 xGA / 60 was 2.79. MIN PP xGF / 60 was 8.91 against 8.63 for the opposing kill. Minnesota can generate chances at both strengths. The softer path may be even strength given the recent shortage of penalties."
+        ],
+        [
+          "Power plays and penalty kills",
+          "MIN scored on 7 of 24 power plays in its last 10 games. PIT conceded 4 goals in 24 chances, a 83.3% kill. It gave up at least one in 3 of those 10 games."
+        ]
+      ],
+      "sources": [
+        [
+          "NHL log",
+          "https://api-web.nhle.com/v1/player/8480800/game-log/20262027/2"
+        ],
+        [
+          "MoneyPuck",
+          "https://moneypuck.com/data.htm"
+        ],
+        [
+          "Price",
+          "https://betsharp.com/nhl/props?m=hockey_points"
+        ],
+        [
+          "Lines",
+          "https://www.rotowire.com/hockey/nhl-lineups.php"
+        ],
+        [
+          "Goalies",
+          "https://www.dailyfaceoff.com/starting-goalies/2027-01-01"
+        ],
+        [
+          "NHL schedule",
+          "https://api-web.nhle.com/v1/schedule/2027-01-01"
+        ]
+      ],
+      "tag": "Two paths to the scoresheet",
+      "test": "The season check uses all 35 appearances through 2026-12-28 against the same line. The last 10 and the prior 10 are disjoint. These rates describe past games. No historical odds or projected win rate were used.",
+      "trend": [
+        [
+          "Hits",
+          "10/10",
+          "8/10"
+        ],
+        [
+          "5v5 minutes/game",
+          "22.66",
+          "24.78"
+        ],
+        [
+          "5v5 shots/game",
+          "1.50",
+          "2.80"
+        ],
+        [
+          "5v5 individual xG/game",
+          "0.10",
+          "0.16"
+        ],
+        [
+          "5v5 on-ice xGF/game",
+          "1.09",
+          "1.08"
+        ],
+        [
+          "5v4 minutes/game",
+          "4.50",
+          "2.82"
+        ],
+        [
+          "5v4 on-ice xGF/game",
+          "0.53",
+          "0.38"
+        ],
+        [
+          "All attempts/game",
+          "4.70",
+          "7.30"
+        ],
+        [
+          "All primary assists",
+          "5.00",
+          "5.00"
+        ]
+      ]
+    },
+    {
+      "book": "FanDuel",
+      "forms": [
+        [
+          "L5",
+          "4/5",
+          "80.0%",
+          "1.00"
+        ],
+        [
+          "L10",
+          "8/10",
+          "80.0%",
+          "0.90"
+        ],
+        [
+          "L20",
+          "14/20",
+          "70.0%",
+          "0.80"
+        ],
+        [
+          "Season",
+          "27/40",
+          "67.5%",
+          "0.95"
+        ]
+      ],
+      "game": "FLA@NSH",
+      "game_id": 2026020650,
+      "id": "2027-01-01-02",
+      "intro": "Jones had a point in 27 of 40. Florida generated nearly one expected goal per game with him on the ice at 5v5 over ten. L5 4/5, L10 8/10, L20 14/20.",
+      "line": 0.5,
+      "log": [
+        [
+          "2026-12-30",
+          "BUF",
+          0,
+          "23:21"
+        ],
+        [
+          "2026-12-28",
+          "NSH",
+          1,
+          "22:24"
+        ],
+        [
+          "2026-12-26",
+          "TBL",
+          1,
+          "24:00"
+        ],
+        [
+          "2026-12-21",
+          "STL",
+          1,
+          "27:26"
+        ],
+        [
+          "2026-12-19",
+          "CGY",
+          2,
+          "21:53"
+        ],
+        [
+          "2026-12-15",
+          "BOS",
+          0,
+          "27:58"
+        ],
+        [
+          "2026-12-14",
+          "PHI",
+          1,
+          "26:59"
+        ],
+        [
+          "2026-12-12",
+          "DET",
+          1,
+          "25:39"
+        ],
+        [
+          "2026-12-10",
+          "PIT",
+          1,
+          "22:33"
+        ],
+        [
+          "2026-12-08",
+          "BOS",
+          1,
+          "23:21"
+        ],
+        [
+          "2026-12-05",
+          "MTL",
+          1,
+          "26:05"
+        ],
+        [
+          "2026-12-03",
+          "TOR",
+          1,
+          "24:39"
+        ],
+        [
+          "2026-12-01",
+          "NYI",
+          1,
+          "21:42"
+        ],
+        [
+          "2026-11-28",
+          "TBL",
+          0,
+          "23:50"
+        ],
+        [
+          "2026-11-27",
+          "WSH",
+          0,
+          "22:22"
+        ],
+        [
+          "2026-11-25",
+          "OTT",
+          1,
+          "27:08"
+        ],
+        [
+          "2026-11-21",
+          "BUF",
+          2,
+          "22:16"
+        ],
+        [
+          "2026-11-17",
+          "EDM",
+          0,
+          "24:27"
+        ],
+        [
+          "2026-11-15",
+          "DAL",
+          1,
+          "23:54"
+        ],
+        [
+          "2026-11-14",
+          "STL",
+          0,
+          "22:30"
+        ]
+      ],
+      "market": "Points",
+      "marketnote": "Nashville faced just 22 chances in ten games. His individual xG fell from 0.324 to 0.189. Much of this rests on the finishers. Goalie projection only. NSH · Juuse Saros · Projected · SV% 0.909 · GAA 2.58 · GSAx 8.0.",
+      "matchup": [
+        [
+          "FLA 5v5 xGF",
+          "2.46",
+          "2.52",
+          "2.01",
+          "3.04",
+          "3.36"
+        ],
+        [
+          "NSH 5v5 xGA",
+          "2.69",
+          "2.63",
+          "2.57",
+          "2.70",
+          "2.98"
+        ],
+        [
+          "FLA 5v5 shots for",
+          "26.80",
+          "27.70",
+          "24.43",
+          "30.97",
+          "34.64"
+        ],
+        [
+          "NSH 5v5 shots against",
+          "28.41",
+          "28.44",
+          "28.03",
+          "28.84",
+          "30.22"
+        ],
+        [
+          "FLA PP xGF",
+          "9.78",
+          "8.74",
+          "8.06",
+          "9.33",
+          "10.07"
+        ],
+        [
+          "NSH PK xGA",
+          "5.78",
+          "4.85",
+          "5.13",
+          "4.54",
+          "3.23"
+        ]
+      ],
+      "origin": "Single",
+      "player": "Seth Jones",
+      "player_id": 8477495,
+      "price": 108,
+      "price_text": "FanDuel +108 requires 48.1% to break even. At +108 the season hit rate of 67.5% leaves room above 48.1%. A point also lets him cash at even strength if Nashville stays out of the box.",
+      "sections": [
+        [
+          "How the role changed",
+          "His average power-play time climbed from 2:37 to 5:53 over the last two five-game stretches. At 5v4 his on-ice xG rose from 0.291 to 0.987. He contributed to five of 11 team PP goals over ten."
+        ],
+        [
+          "Where chances come from",
+          "Projected · PP1. Over ten games, FLA 5v5 xGF / 60 was 3.04 and NSH 5v5 xGA / 60 was 2.70. FLA PP xGF / 60 was 9.33 against 4.54 for the opposing kill. Florida has been creating enough at even strength to keep Jones involved if the penalty kill suppresses the man advantage."
+        ],
+        [
+          "Power plays and penalty kills",
+          "FLA scored on 11 of 39 power plays in its last 10 games. NSH conceded 4 goals in 22 chances, a 81.8% kill. It gave up at least one in 4 of those 10 games."
+        ]
+      ],
+      "sources": [
+        [
+          "NHL log",
+          "https://api-web.nhle.com/v1/player/8477495/game-log/20262027/2"
+        ],
+        [
+          "MoneyPuck",
+          "https://moneypuck.com/data.htm"
+        ],
+        [
+          "Price",
+          "https://betsharp.com/nhl/props?m=hockey_points"
+        ],
+        [
+          "Lines",
+          "https://www.rotowire.com/hockey/nhl-lineups.php"
+        ],
+        [
+          "Goalies",
+          "https://www.dailyfaceoff.com/starting-goalies/2027-01-01"
+        ],
+        [
+          "NHL schedule",
+          "https://api-web.nhle.com/v1/schedule/2027-01-01"
+        ]
+      ],
+      "tag": "Both scoring routes at plus money",
+      "test": "The season check uses all 40 appearances through 2026-12-30 against the same line. The last 10 and the prior 10 are disjoint. These rates describe past games. No historical odds or projected win rate were used.",
+      "trend": [
+        [
+          "Hits",
+          "6/10",
+          "8/10"
+        ],
+        [
+          "5v5 minutes/game",
+          "17.75",
+          "17.44"
+        ],
+        [
+          "5v5 shots/game",
+          "0.70",
+          "1.30"
+        ],
+        [
+          "5v5 individual xG/game",
+          "0.05",
+          "0.13"
+        ],
+        [
+          "5v5 on-ice xGF/game",
+          "0.62",
+          "1.00"
+        ],
+        [
+          "5v4 minutes/game",
+          "3.15",
+          "3.75"
+        ],
+        [
+          "5v4 on-ice xGF/game",
+          "0.41",
+          "0.64"
+        ],
+        [
+          "All attempts/game",
+          "3.90",
+          "5.00"
+        ],
+        [
+          "All primary assists",
+          "2.00",
+          "2.00"
+        ]
+      ]
+    },
+    {
+      "book": "BetMGM",
+      "forms": [
+        [
+          "L5",
+          "5/5",
+          "100.0%",
+          "4.20"
+        ],
+        [
+          "L10",
+          "9/10",
+          "90.0%",
+          "3.70"
+        ],
+        [
+          "L20",
+          "14/20",
+          "70.0%",
+          "3.45"
+        ],
+        [
+          "Season",
+          "22/40",
+          "55.0%",
+          "3.08"
+        ]
+      ],
+      "game": "FLA@NSH",
+      "game_id": 2026020650,
+      "id": "2027-01-01-03",
+      "intro": "Josi put three on target in 22 of 40 games. His current streak comes with a real increase in attempts. L5 5/5, L10 9/10, L20 14/20.",
+      "line": 2.5,
+      "log": [
+        [
+          "2026-12-29",
+          "TBL",
+          3,
+          "29:29"
+        ],
+        [
+          "2026-12-28",
+          "FLA",
+          6,
+          "23:36"
+        ],
+        [
+          "2026-12-26",
+          "DET",
+          5,
+          "24:59"
+        ],
+        [
+          "2026-12-22",
+          "WPG",
+          4,
+          "28:41"
+        ],
+        [
+          "2026-12-20",
+          "NJD",
+          3,
+          "27:36"
+        ],
+        [
+          "2026-12-18",
+          "NYR",
+          3,
+          "22:08"
+        ],
+        [
+          "2026-12-15",
+          "SEA",
+          5,
+          "23:11"
+        ],
+        [
+          "2026-12-12",
+          "SEA",
+          1,
+          "24:32"
+        ],
+        [
+          "2026-12-10",
+          "VAN",
+          3,
+          "20:53"
+        ],
+        [
+          "2026-12-08",
+          "CGY",
+          4,
+          "26:47"
+        ],
+        [
+          "2026-12-06",
+          "STL",
+          8,
+          "29:19"
+        ],
+        [
+          "2026-12-05",
+          "CBJ",
+          2,
+          "27:13"
+        ],
+        [
+          "2026-12-03",
+          "CHI",
+          2,
+          "22:32"
+        ],
+        [
+          "2026-11-30",
+          "OTT",
+          5,
+          "23:51"
+        ],
+        [
+          "2026-11-28",
+          "DET",
+          2,
+          "21:16"
+        ],
+        [
+          "2026-11-27",
+          "UTA",
+          1,
+          "23:56"
+        ],
+        [
+          "2026-11-25",
+          "DAL",
+          3,
+          "21:16"
+        ],
+        [
+          "2026-11-21",
+          "PIT",
+          2,
+          "24:44"
+        ],
+        [
+          "2026-11-17",
+          "MIN",
+          3,
+          "20:27"
+        ],
+        [
+          "2026-11-15",
+          "SJS",
+          4,
+          "27:19"
+        ]
+      ],
+      "market": "SOG",
+      "marketnote": "Florida allowed only 24.90 shots per 60 at 5v5. Blocks and misses can erase a busy night. Both this pick and Jones depend on the pace of the same game. Goalie projection only. FLA · Jacob Markstrom · Projected · SV% 0.902 · GAA 2.57 · GSAx 8.8.",
+      "matchup": [
+        [
+          "NSH 5v5 xGF",
+          "2.53",
+          "2.54",
+          "2.56",
+          "2.52",
+          "2.63"
+        ],
+        [
+          "FLA 5v5 xGA",
+          "2.38",
+          "2.49",
+          "2.66",
+          "2.32",
+          "2.33"
+        ],
+        [
+          "NSH 5v5 shots for",
+          "25.22",
+          "27.07",
+          "25.99",
+          "28.14",
+          "29.03"
+        ],
+        [
+          "FLA 5v5 shots against",
+          "24.18",
+          "24.11",
+          "23.31",
+          "24.90",
+          "25.00"
+        ],
+        [
+          "NSH PP xGF",
+          "7.63",
+          "7.78",
+          "7.07",
+          "8.42",
+          "7.62"
+        ],
+        [
+          "FLA PK xGA",
+          "6.98",
+          "8.09",
+          "9.77",
+          "6.81",
+          "8.68"
+        ]
+      ],
+      "origin": "Single",
+      "player": "Roman Josi",
+      "player_id": 8474600,
+      "price": -135,
+      "price_text": "BetMGM -135 requires 57.4% to break even. The season rate is 55%, just under the asking price. The case at -135 depends on keeping the larger role.",
+      "sections": [
+        [
+          "How the role changed",
+          "Attempts jumped from 7.0 to 10.4 a night and shots from 3.2 to 4.2 across the last two five-game periods. Ice time increased by 3:22. He can miss half his attempts and still clear this number at that pace."
+        ],
+        [
+          "Where chances come from",
+          "Projected · PP1. Over ten games, NSH 5v5 xGF / 60 was 2.52 and FLA 5v5 xGA / 60 was 2.32. NSH PP xGF / 60 was 8.42 against 6.81 for the opposing kill. Florida gave opponents 39 power plays in ten games. Those extra minutes on the first unit give him another way to accumulate shots."
+        ],
+        [
+          "Power plays and penalty kills",
+          "NSH scored on 6 of 35 power plays in its last 10 games. FLA conceded 9 goals in 39 chances, a 76.9% kill. It gave up at least one in 7 of those 10 games."
+        ]
+      ],
+      "sources": [
+        [
+          "NHL log",
+          "https://api-web.nhle.com/v1/player/8474600/game-log/20262027/2"
+        ],
+        [
+          "MoneyPuck",
+          "https://moneypuck.com/data.htm"
+        ],
+        [
+          "Price",
+          "https://betsharp.com/nhl/props?m=shots"
+        ],
+        [
+          "Lines",
+          "https://www.rotowire.com/hockey/nhl-lineups.php"
+        ],
+        [
+          "Goalies",
+          "https://www.dailyfaceoff.com/starting-goalies/2027-01-01"
+        ],
+        [
+          "NHL schedule",
+          "https://api-web.nhle.com/v1/schedule/2027-01-01"
+        ]
+      ],
+      "tag": "Three shots on rising volume",
+      "test": "The season check uses all 40 appearances through 2026-12-29 against the same line. The last 10 and the prior 10 are disjoint. These rates describe past games. No historical odds or projected win rate were used.",
+      "trend": [
+        [
+          "Hits",
+          "5/10",
+          "9/10"
+        ],
+        [
+          "5v5 minutes/game",
+          "18.00",
+          "18.70"
+        ],
+        [
+          "5v5 shots/game",
+          "2.30",
+          "2.00"
+        ],
+        [
+          "5v5 individual xG/game",
+          "0.11",
+          "0.16"
+        ],
+        [
+          "5v5 on-ice xGF/game",
+          "0.76",
+          "0.87"
+        ],
+        [
+          "5v4 minutes/game",
+          "3.26",
+          "4.46"
+        ],
+        [
+          "5v4 on-ice xGF/game",
+          "0.45",
+          "0.65"
+        ],
+        [
+          "All attempts/game",
+          "6.00",
+          "8.70"
+        ],
+        [
+          "All primary assists",
+          "1.00",
+          "5.00"
+        ]
+      ]
+    },
+    {
+      "book": "FanDuel",
+      "forms": [
+        [
+          "L5",
+          "4/5",
+          "80.0%",
+          "0.80"
+        ],
+        [
+          "L10",
+          "8/10",
+          "80.0%",
+          "0.90"
+        ],
+        [
+          "L20",
+          "10/20",
+          "50.0%",
+          "0.55"
+        ],
+        [
+          "Season",
+          "16/43",
+          "37.2%",
+          "0.44"
+        ]
+      ],
+      "game": "PHI@SJS",
+      "game_id": 2026020653,
+      "id": "2027-01-01-04",
+      "intro": "Smith scored in 16 of 43 games. His season rate of 37.2% is the useful comparison at +230. Eight of ten is unlikely to hold. L5 4/5, L10 8/10, L20 10/20.",
+      "line": 0.5,
+      "log": [
+        [
+          "2026-12-29",
+          "CGY",
+          1,
+          "15:50"
+        ],
+        [
+          "2026-12-28",
+          "WPG",
+          1,
+          "14:47"
+        ],
+        [
+          "2026-12-26",
+          "VGK",
+          1,
+          "22:27"
+        ],
+        [
+          "2026-12-22",
+          "SEA",
+          1,
+          "19:14"
+        ],
+        [
+          "2026-12-19",
+          "VAN",
+          0,
+          "19:22"
+        ],
+        [
+          "2026-12-16",
+          "VGK",
+          1,
+          "18:01"
+        ],
+        [
+          "2026-12-14",
+          "VAN",
+          2,
+          "16:14"
+        ],
+        [
+          "2026-12-11",
+          "LAK",
+          1,
+          "17:39"
+        ],
+        [
+          "2026-12-09",
+          "LAK",
+          0,
+          "17:41"
+        ],
+        [
+          "2026-12-08",
+          "SEA",
+          1,
+          "16:27"
+        ],
+        [
+          "2026-12-06",
+          "PIT",
+          1,
+          "16:00"
+        ],
+        [
+          "2026-12-04",
+          "NYI",
+          0,
+          "15:46"
+        ],
+        [
+          "2026-12-03",
+          "NYR",
+          0,
+          "18:52"
+        ],
+        [
+          "2026-12-01",
+          "NJD",
+          0,
+          "17:04"
+        ],
+        [
+          "2026-11-28",
+          "COL",
+          1,
+          "10:01"
+        ],
+        [
+          "2026-11-27",
+          "VGK",
+          0,
+          "14:20"
+        ],
+        [
+          "2026-11-25",
+          "ANA",
+          0,
+          "14:53"
+        ],
+        [
+          "2026-11-23",
+          "MIN",
+          0,
+          "19:40"
+        ],
+        [
+          "2026-11-21",
+          "SEA",
+          0,
+          "17:12"
+        ],
+        [
+          "2026-11-17",
+          "CGY",
+          0,
+          "18:21"
+        ]
+      ],
+      "market": "Goal",
+      "marketnote": "Philadelphia allowed 2.41 xGA per 60 at 5v5. His 5v5 on-ice xG fell from 0.942 to 0.643. His finishing is running ahead of his chances. Goalie projection only. PHI · Joseph Woll · Projected · SV% 0.896 · GAA 2.92 · GSAx -0.3.",
+      "matchup": [
+        [
+          "SJS 5v5 xGF",
+          "2.30",
+          "2.37",
+          "2.62",
+          "2.13",
+          "2.26"
+        ],
+        [
+          "PHI 5v5 xGA",
+          "2.59",
+          "2.41",
+          "2.40",
+          "2.41",
+          "2.17"
+        ],
+        [
+          "SJS 5v5 shots for",
+          "25.07",
+          "25.15",
+          "26.71",
+          "23.62",
+          "19.07"
+        ],
+        [
+          "PHI 5v5 shots against",
+          "26.85",
+          "26.88",
+          "26.08",
+          "27.62",
+          "27.79"
+        ],
+        [
+          "SJS PP xGF",
+          "6.41",
+          "6.95",
+          "6.32",
+          "7.53",
+          "6.83"
+        ],
+        [
+          "PHI PK xGA",
+          "6.40",
+          "5.76",
+          "7.04",
+          "4.09",
+          "5.20"
+        ]
+      ],
+      "origin": "Longshot",
+      "player": "Will Smith",
+      "player_id": 8484227,
+      "price": 230,
+      "price_text": "FanDuel +230 requires 30.3% to break even. The extra payout over Reinhart at +170 lowers the required rate by 6.7 points. Smith gets the longshot spot for the price even though Reinhart leads the goal rankings.",
+      "sections": [
+        [
+          "How the role changed",
+          "Minutes climbed from 17:12 to 18:20, including 3:29 on the power play in the latest five. His individual xG held up better than his volume, moving from 0.390 to 0.362 as shots slipped from 3.0 to 2.2."
+        ],
+        [
+          "Where chances come from",
+          "Projected · PP1. Over ten games, SJS 5v5 xGF / 60 was 2.13 and PHI 5v5 xGA / 60 was 2.41. SJS PP xGF / 60 was 7.53 against 4.09 for the opposing kill. The Flyers allowed six power-play goals in 22 chances despite giving up little expected offense. Banking on that conversion rate continuing would be a stretch."
+        ],
+        [
+          "Power plays and penalty kills",
+          "SJS scored on 8 of 30 power plays in its last 10 games. PHI conceded 6 goals in 22 chances, a 72.7% kill. It gave up at least one in 4 of those 10 games."
+        ]
+      ],
+      "sources": [
+        [
+          "NHL log",
+          "https://api-web.nhle.com/v1/player/8484227/game-log/20262027/2"
+        ],
+        [
+          "MoneyPuck",
+          "https://moneypuck.com/data.htm"
+        ],
+        [
+          "Price",
+          "https://betsharp.com/nhl/props?m=anytime_goal"
+        ],
+        [
+          "Lines",
+          "https://www.rotowire.com/hockey/nhl-lineups.php"
+        ],
+        [
+          "Goalies",
+          "https://www.dailyfaceoff.com/starting-goalies/2027-01-01"
+        ],
+        [
+          "NHL schedule",
+          "https://api-web.nhle.com/v1/schedule/2027-01-01"
+        ]
+      ],
+      "tag": "A finishing streak with a price limit",
+      "test": "The season check uses all 43 appearances through 2026-12-29 against the same line. The last 10 and the prior 10 are disjoint. These rates describe past games. No historical odds or projected win rate were used.",
+      "trend": [
+        [
+          "Hits",
+          "2/10",
+          "8/10"
+        ],
+        [
+          "5v5 minutes/game",
+          "12.83",
+          "14.15"
+        ],
+        [
+          "5v5 shots/game",
+          "0.80",
+          "2.10"
+        ],
+        [
+          "5v5 individual xG/game",
+          "0.14",
+          "0.26"
+        ],
+        [
+          "5v5 on-ice xGF/game",
+          "0.59",
+          "0.79"
+        ],
+        [
+          "5v4 minutes/game",
+          "2.19",
+          "2.68"
+        ],
+        [
+          "5v4 on-ice xGF/game",
+          "0.22",
+          "0.30"
+        ],
+        [
+          "All attempts/game",
+          "4.30",
+          "4.80"
+        ],
+        [
+          "All primary assists",
+          "0.00",
+          "4.00"
+        ]
+      ]
+    }
+  ],
+  "written_utc": "2027-01-01T14:28:52Z"
+}
